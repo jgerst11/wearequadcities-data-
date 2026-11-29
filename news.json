@@ -1,6 +1,72 @@
 {
-  "updated": "2026-11-28T16:40:36.719611+00:00",
+  "updated": "2026-11-29T01:03:21.817292+00:00",
   "items": [
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Bettendorf firefighters rescue two cats after house fire",
+      "summary": "Firefighters quickly extinguished a Bettendorf house fire and rescued two cats from the home. No injuries were reported.",
+      "url": "https://www.wqad.com/article/news/local/bettendorf-firefighters-rescue-two-cats-after-house-fire/526-44a0ee2d-a7a1-48d1-b5ae-6183fb66b81c",
+      "time": "3 h ago",
+      "image": "https://media.tegna-media.com/assets/WTOL/images/c3fa4bd2-0ffb-4583-9037-f091e687a1e8/c3fa4bd2-0ffb-4583-9037-f091e687a1e8_750x422.jpg",
+      "category": "local"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Join WQAD's '10 Days of Christmas' Contest for Exciting Prizes Starting Nov. 30",
+      "summary": "WQAD News 8 invites viewers to join the 10 Days of Christmas, offering daily chances to win gifts.",
+      "url": "https://www.wqad.com/article/news/local/contests/join-wqads-10-days-of-christmas-contest-for-exciting-prizes-starting-nov-30/526-e2419dc6-5e8b-418c-b0f6-8c5c1564af43",
+      "time": "4 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/c153708b-99b0-41d0-b834-a5a6f436900d/20261125T170705/c153708b-99b0-41d0-b834-a5a6f436900d_750x422.jpg",
+      "category": "contests"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+      "summary": "Initial tests show the U.S. Army's detonation of 5 tons of lead azide in southeastern Iowa has not increased lead levels in local drinking water, the EPA said.",
+      "url": "https://www.wqad.com/article/news/local/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa/526-fba16127-a91c-4260-8f97-a14f63a9b0a5",
+      "time": "4 h ago",
+      "image": "https://media.tegna-media.com/assets/CCT/images/eea9bfa6-a937-4dd7-b0af-961b18aac850/20261128T145717/eea9bfa6-a937-4dd7-b0af-961b18aac850_750x422.jpg",
+      "category": "local"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Davenport police arrest man charged with murder in Minnesota shooting",
+      "summary": "A Minnesota man charged in a fatal shooting in Rochester has waived extradition after being arrested by Davenport police, according to court documents.",
+      "url": "https://www.kwqc.com/2026/11/28/davenport-police-arrest-man-charged-with-murder-minnesota-shooting/",
+      "time": "5 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//CVUBGXKD7VDFLM7MRYKPQ7CFBQ.jpg?auth=2544dffcd63fd64b171185726bd7dfa55bbcc94458894bc837fac4afa66c0444&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "No injuries, two cats rescued after Bettendorf fire",
+      "summary": "No injuries were reported following a Bettendorf fire. According to a release, the Bettendorf Fire Department was dispatched to a report of a structure fire in …",
+      "url": "https://www.ourquadcities.com/news/local-news/no-injuries-two-cats-rescued-after-bettendorf-fire/",
+      "time": "7 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2022/09/fire-GENERIC.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "No drinking water contamination detected after Iowa lead detonation: EPA",
+      "summary": "Initial lab results from the Environmental Protection Agency (EPA) showed the U.S. Army's controlled munitions detonation in Iowa did not lead to elevated lead …",
+      "url": "https://www.ourquadcities.com/news/local-news/no-drinking-water-contamination-detected-after-iowa-lead-detonation-epa/",
+      "time": "9 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/iowadetonation_11252026getty.jpg?w=900",
+      "category": "Local News"
+    },
     {
       "source": "KWQC TV6",
       "badge": "6",
@@ -8,8 +74,19 @@
       "headline": "EPA releases initial water test results following lead azide detonation",
       "summary": "The U.S. Environmental Protection Agency released initial drinking water lab results after Wednesday’s lead azide detonation at the Iowa Army Ammunition Plant i…",
       "url": "https://www.kwqc.com/2026/11/28/epa-releases-initial-water-test-results-following-lead-azide-detonation/",
-      "time": "1 h ago",
+      "time": "9 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//RZGTIPEAZJHW5F7CU5VMU67ZFM.jpg?auth=65ab0e3906ac498dc30beeba217657f8eb6f075da752f7d904d3f0e12ab2222e&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Family mourns Rockford-native killed in Iowa bar shooting",
+      "summary": "A Rockford family seeks answers after Colton Haffey was killed by a stray bullet in Iowa just days before his 29th birthday.",
+      "url": "https://www.kwqc.com/2026/11/28/family-mourns-rockford-native-killed-iowa-bar-shooting/",
+      "time": "19 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//3YCZ5IGQHVHJBEQNDZ6PSICVR4.png?auth=1b323dcc9ab93034d2b7ecad3a2a9462297b8144b08f79a7d5a0ffc5884c5207&smart=false",
       "category": ""
     },
     {
@@ -19,41 +96,8 @@
       "headline": "From inside Georgia prisons, 6 inmates ran scam targeting victims in southern Illinois, feds allege",
       "summary": "The men targeted people in Belleville, Du Quoin and across the U.S. by claiming they’d missed federal jury duty and threatening their arrest.",
       "url": "https://www.wqad.com/article/news/crime/from-inside-georgia-prisons-6-inmates-ran-scam-targeting-victims-in-southern-illinois-feds-allege/526-4390848a-a379-4cf4-9a5a-8c3da13fe62a",
-      "time": "11 h ago",
+      "time": "20 h ago",
       "image": "https://media.tegna-media.com/assets/KENS/images/f7c7b9b4-2efb-436a-8788-8d474e946533/20260509T145423/f7c7b9b4-2efb-436a-8788-8d474e946533_750x422.jpg",
-      "category": "crime"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "ICC approves $74 million rate hike for Illinois American Water Co. Customers",
-      "summary": "The rate is 41% less than the $127 million the utility requested.",
-      "url": "https://www.wqad.com/article/money/consumer/illinois-american-water-rate-hike-approved-illinois-commerce-commission/526-b332e0fe-902f-47e2-8c59-0234bfda0757",
-      "time": "11 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/d01c4b0b-97a2-428f-ae53-fe1df5099651/20260707T193945/d01c4b0b-97a2-428f-ae53-fe1df5099651_750x422.jpg",
-      "category": "consumer"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "'That Dam Shopping Trip' encourages shoppers to support small businesses in Davenport, Rock Island",
-      "summary": "\"That Dam Shopping Trip\" returns, inviting shoppers to explore small businesses in Davenport and Rock Island for a chance to win $1,000 in gift cards.",
-      "url": "https://www.wqad.com/article/money/business/small-business/that-dam-shopping-trip-support-small-business-holiday-gifts-rock-island-davenport/526-3ced80a5-9827-40d0-8dc9-ab22dab81e83",
-      "time": "12 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/9478a46a-f91f-43bd-a854-9cae3496c1d5/20261128T042940/9478a46a-f91f-43bd-a854-9cae3496c1d5_750x422.jpg",
-      "category": "small-business"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "7-year-old boy wounded after gunfire strikes Rock Island home",
-      "summary": "A 7-year-old boy was shot in the arm after heavy gunfire hit a Rock Island home early Friday.",
-      "url": "https://www.wqad.com/article/news/crime/7-year-old-boy-wounded-after-gunfire/526-4c92bf5d-fc9a-4e78-a3f8-898aae8e2eb6",
-      "time": "16 h ago",
-      "image": "https://media.tegna-media.com/assets/WTOL/images/c701fb53-4bb0-498c-bc0c-728dba96489a/c701fb53-4bb0-498c-bc0c-728dba96489a_750x422.jpg",
       "category": "crime"
     },
     {
@@ -63,7 +107,7 @@
       "headline": "Enjoy a weekend of holiday fun at Christmas at the Commons",
       "summary": "Five communities are working together for a weekend of holiday fun to give back to the organizations that make a difference in our communities! Taylor Quick joi…",
       "url": "https://www.ourquadcities.com/news/local-news/enjoy-a-weekend-of-holiday-fun-at-christmas-at-the-commons/",
-      "time": "18 h ago",
+      "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_f5830b.png?w=900",
       "category": "Local News"
     },
@@ -74,7 +118,7 @@
       "headline": "Hawkeyes reach 10 wins for 8th time under Kirk Ferentz",
       "summary": "Iowa quarterback Hank Brown ran for three touchdowns and threw for another, and the No. 13 Hawkeyes defeated Nebraska 31-7 on Friday. The Hawkeyes (10-2, 7-2 Bi…",
       "url": "https://www.ourquadcities.com/sports/hawkeye-headquarters/hawkeyes-reach-10-wins-for-8th-time-under-kirk-ferentz/",
-      "time": "18 h ago",
+      "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/AP26331638131917.jpg?w=900",
       "category": "Hawkeye Headquarters"
     },
@@ -85,53 +129,9 @@
       "headline": "The Landing Ice Rink in Bettendorf opens for the season",
       "summary": "This year marks the ice rink’s third year at Middle Park.",
       "url": "https://www.kwqc.com/2026/11/27/landing-ice-rink-bettendorf-opens-season/",
-      "time": "19 h ago",
+      "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//IRYYBXBGVZCC3NO4ZAFYYAQS5Y.png?auth=2717ed78fb9455079792b79cf4c8da089d919a6cca4e06ab9c9b65670bf859b5&smart=false",
       "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Iowa keeps playoff and Big Ten Title chances alive with win over Nebraska",
-      "summary": "The stakes had never been higher at Kinnick Stadium and the Hawkeyes met the moment.",
-      "url": "https://www.kwqc.com/2026/11/27/iowa-keeps-playoff-big-ten-title-chances-alive-with-win-over-nebraska/",
-      "time": "20 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//FFXIBEA6JNBPRBNPIDEEQDMPME.jpg?auth=7a2c5851b55545a595bb1e5d769cc9f797c3aee3018da4c81b00e11dc55545b0&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Muscatine offering free downtown parking throughout holiday season",
-      "summary": "Through Jan. 4, motorists can park free once per day in any downtown two-hour metered parking space, the city said.",
-      "url": "https://www.kwqc.com/2026/11/27/muscatine-offering-free-downtown-parking-throughout-holiday-season/",
-      "time": "21 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//Z252MIMQFJBBNKVYAYGSYNCGUE.png?auth=dba2ee9efa2e92c84998bacde36b88847805b1c1835fd65cdf7c29801e059bc8&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Police respond to Rock Island shots-fired incident",
-      "summary": "UPDATE: According to a release, on November 27 at approximately 4:09 a.m, the Rock Island Police Department received a Raven Gun Shot Detection alert of shots b…",
-      "url": "https://www.ourquadcities.com/news/local-news/large-police-presence-outside-rock-island-home/",
-      "time": "1d ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_51a9e2.png?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "The Heart of the Story: Sharing her story",
-      "summary": "Our Quad Cities News is partnering with award-winning journalist Gary Metivier for The Heart of the Story. Each week, Gary showcases inspiring stories of everyd…",
-      "url": "https://www.ourquadcities.com/the-heart-of-the-story/the-heart-of-the-story-sharing-her-story/",
-      "time": "1d ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/01/The-Heart-of-the-Story-Bringing-history-alive.jpg?w=900",
-      "category": "The Heart of the Story"
     }
   ]
 }
