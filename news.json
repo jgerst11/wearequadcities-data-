@@ -1,6 +1,17 @@
 {
-  "updated": "2026-11-30T06:45:11.507657+00:00",
+  "updated": "2026-11-30T11:09:41.096864+00:00",
   "items": [
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Bishop Hill celebrates the holidays with Julmarknad",
+      "summary": "It's been a tradition for generation for families to visit Bishop Hill to celebrate holidays through traditional Swedish heritage and culture. Our Quad Cities N…",
+      "url": "https://www.ourquadcities.com/news/local-news/bishop-hill-celebrates-the-holidays-with-julmarknad/",
+      "time": "2 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_8dda13.png?w=900",
+      "category": "Local News"
+    },
     {
       "source": "KWQC TV6",
       "badge": "6",
@@ -8,7 +19,7 @@
       "headline": "Muscatine native Whitney Estabrook wins Division III triathlon national title after two crashes",
       "summary": "Muscatine native Whitney Estabrook overcame two crashes in her freshman triathlon season and became a Division III individual national champion.",
       "url": "https://www.kwqc.com/2026/11/30/muscatine-native-whitney-estabrook-wins-division-iii-triathlon-national-title-after-two-crashes/",
-      "time": "1 h ago",
+      "time": "5 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//5QOHWUT5VVG23FF73JUFCFADPI.png?auth=c127dedd899e96561bed642e918fbd922c135f816283ec9fb71d70db887a80e8&smart=false",
       "category": ""
     },
@@ -19,7 +30,7 @@
       "headline": "Heavy holiday travel amid air traffic control issues: What to know",
       "summary": "Millions of Americans are heading home from the Thanksgiving holiday with busy airports and severe weather threatening to complicate travel plans. Our Quad Citi…",
       "url": "https://www.ourquadcities.com/news/local-news/heavy-holiday-travel-amid-air-traffic-control-issues-what-to-know/",
-      "time": "7 h ago",
+      "time": "11 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_d786eb.png?w=900",
       "category": "Local News"
     },
@@ -30,7 +41,7 @@
       "headline": "Real Conversations: Anthony “AC” Collins finds his sound",
       "summary": "Quad Cities saxophonist Anthony “AC” Collins shares how a childhood introduction to the instrument grew into a passion and a professional pursuit. He discusses …",
       "url": "https://www.kwqc.com/2026/11/29/real-conversations-anthony-ac-collins-finds-his-sound/",
-      "time": "13 h ago",
+      "time": "17 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//B6ZLXATHBJHDXP6Z6TBWXW2BSU.png?auth=e9588e48d4647aada9cef91f063e6875a026eebb4949e7200f9e99de94370f93&smart=false",
       "category": ""
     },
@@ -121,17 +132,6 @@
       "time": "2d ago",
       "image": "https://media.tegna-media.com/assets/KENS/images/f7c7b9b4-2efb-436a-8788-8d474e946533/20260509T145423/f7c7b9b4-2efb-436a-8788-8d474e946533_750x422.jpg",
       "category": "crime"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Enjoy a weekend of holiday fun at Christmas at the Commons",
-      "summary": "Five communities are working together for a weekend of holiday fun to give back to the organizations that make a difference in our communities! Taylor Quick joi…",
-      "url": "https://www.ourquadcities.com/news/local-news/enjoy-a-weekend-of-holiday-fun-at-christmas-at-the-commons/",
-      "time": "2d ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_f5830b.png?w=900",
-      "category": "Local News"
     }
   ]
 }
