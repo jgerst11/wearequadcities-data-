@@ -1,6 +1,105 @@
 {
-  "updated": "2026-11-30T11:09:41.096864+00:00",
+  "updated": "2026-11-30T20:53:58.645854+00:00",
   "items": [
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "District documents outline accusations that led to Rock Island High School principal's suspension",
+      "summary": "Principal Dr. Patricia Ulrich returned to her position last week after a five-day, unpaid suspension. Newly obtained documents outline why the action was taken.",
+      "url": "https://www.wqad.com/article/news/education/rock-island-high-school-principal-unpaid-suspension-district-records-obtained/526-c6e90a35-6be6-4321-b3b8-120797dcd30c",
+      "time": "7 min ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/16f20bb9-ea91-45ce-8b13-9444675d41e1/20261130T203503/16f20bb9-ea91-45ce-8b13-9444675d41e1_750x422.jpg",
+      "category": "education"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Donate new, unused toys for local kids at WQAD's annual Toys for Tots drive on Tuesday",
+      "summary": "WQAD and the U.S. Marine Corps will be gathering toys from community members from 5 a.m. to 7 p.m. on Giving Tuesday, Dec. 1.",
+      "url": "https://www.wqad.com/article/news/community/wqad-toys-for-tots-2026-drive/526-120d52e4-dde4-4027-9eae-ad764a53a445",
+      "time": "27 min ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/d30e2c20-f969-427e-b10f-7c6189c62af6/d30e2c20-f969-427e-b10f-7c6189c62af6_750x422.jpg",
+      "category": "community"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Lawyer warns Iowa residents over munitions blast risks",
+      "summary": "It’s been less than a week since the Army detonated barrels of lead azide at the Iowa Ammunition Plant in Middletown. The Environmental Protection Agency (EPA) …",
+      "url": "https://www.ourquadcities.com/news/local-news/lawyer-warns-iowa-residents-over-munitions-blast-risks/",
+      "time": "35 min ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_4f789a.png?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Iowa Democrat elected to statehouse despite dropping out of race beforehand has resigned from seat",
+      "summary": "Eric Armstrong won Iowa House District 20 with 55.15% of the vote.",
+      "url": "https://www.wqad.com/article/news/politics/iowa-politics/eric-armstrong-resigns-iowa-house-seat-midterm-election/524-8596622e-211b-43aa-849f-448431586748",
+      "time": "2 h ago",
+      "image": "https://media.tegna-media.com/assets/WOI/images/b8ea354f-37b1-45f2-84da-ba6dc7ff6735/20261105T012014/b8ea354f-37b1-45f2-84da-ba6dc7ff6735_750x422.jpg",
+      "category": "iowa-politics"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Atrazine, imidacloprid found in water, air, household samples says University of Iowa study",
+      "summary": "A University of Iowa study has found pesticides in water, air and homes across the state.",
+      "url": "https://www.wqad.com/article/tech/science/environment/atrazine-imidacloprid-found-in-water-air-household-samples-says-university-of-iowa-study/524-ac456d8d-d2e4-4687-b8fa-66a9d89dd584",
+      "time": "2 h ago",
+      "image": "https://media.tegna-media.com/assets/WOI/images/dac5bc76-a447-4d4d-9587-6339b10d87e7/dac5bc76-a447-4d4d-9587-6339b10d87e7_750x422.jpg",
+      "category": "environment"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "This Iowa town is home to hundreds of holiday animatronics",
+      "summary": "If you’re looking to get into the Christmas spirit, here's one spot in Iowa you can put on your radar.",
+      "url": "https://www.kwqc.com/2026/11/30/this-iowa-town-is-home-hundreds-holiday-animatronics/",
+      "time": "5 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//5RO7OHYMFFD4PEBDKNFA2JTKQA.jpg?auth=8b0441c18ba93648d82a55f1590f8a1b01fc78968d353a4135b5bac84487fe91&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "3 women charged after fight at NorthPark Mall food court",
+      "summary": "Three women are facing charges after a fight at the NorthPark Mall food court Saturday, Davenport police said.",
+      "url": "https://www.kwqc.com/2026/11/30/3-women-charged-after-fight-northpark-mall-food-court/",
+      "time": "7 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//6BMYNR3CGZBY7FF3XKBK3VXDN4.jpg?auth=ddbbbff01ad3122a6958134b08888ac7494e24815de0363800d08820aca6ee9e&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Two drivers dead from crash during chase in Black Hawk County",
+      "summary": "Two people have died from a crash following a weekend chase in Black Hawk County, Iowa State Patrol shared in an updated crash report.",
+      "url": "https://www.kwqc.com/2026/11/30/two-drivers-dead-crash-during-chase-black-hawk-county/",
+      "time": "7 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//S3GFQ7EQKFFTJBSGJPDL7PLJ5A.png?auth=caa182ee11082926779ac052060453b745207795e90319ddf895ceef85009149&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Davenport man charged with burglary, assault after apartment break-in",
+      "summary": "A Davenport man faces burglary and assault charges after police say he followed a woman into an apartment building, assaulted her and another man, and stole a p…",
+      "url": "https://www.kwqc.com/2026/11/30/davenport-man-charged-with-burglary-assault-after-apartment-break-in/",
+      "time": "8 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//RDRALK6N7NBY7EE34DYEXWSBBY.jpg?auth=d846b34f576270ff342125dc9a1c47caa36a1fc97c033d13df487fee3c59963e&smart=false",
+      "category": ""
+    },
     {
       "source": "WHBF / OurQuadCities",
       "badge": "QC",
@@ -8,20 +107,9 @@
       "headline": "Bishop Hill celebrates the holidays with Julmarknad",
       "summary": "It's been a tradition for generation for families to visit Bishop Hill to celebrate holidays through traditional Swedish heritage and culture. Our Quad Cities N…",
       "url": "https://www.ourquadcities.com/news/local-news/bishop-hill-celebrates-the-holidays-with-julmarknad/",
-      "time": "2 h ago",
+      "time": "12 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_8dda13.png?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Muscatine native Whitney Estabrook wins Division III triathlon national title after two crashes",
-      "summary": "Muscatine native Whitney Estabrook overcame two crashes in her freshman triathlon season and became a Division III individual national champion.",
-      "url": "https://www.kwqc.com/2026/11/30/muscatine-native-whitney-estabrook-wins-division-iii-triathlon-national-title-after-two-crashes/",
-      "time": "5 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//5QOHWUT5VVG23FF73JUFCFADPI.png?auth=c127dedd899e96561bed642e918fbd922c135f816283ec9fb71d70db887a80e8&smart=false",
-      "category": ""
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -30,64 +118,9 @@
       "headline": "Heavy holiday travel amid air traffic control issues: What to know",
       "summary": "Millions of Americans are heading home from the Thanksgiving holiday with busy airports and severe weather threatening to complicate travel plans. Our Quad Citi…",
       "url": "https://www.ourquadcities.com/news/local-news/heavy-holiday-travel-amid-air-traffic-control-issues-what-to-know/",
-      "time": "11 h ago",
+      "time": "21 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_d786eb.png?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Real Conversations: Anthony “AC” Collins finds his sound",
-      "summary": "Quad Cities saxophonist Anthony “AC” Collins shares how a childhood introduction to the instrument grew into a passion and a professional pursuit. He discusses …",
-      "url": "https://www.kwqc.com/2026/11/29/real-conversations-anthony-ac-collins-finds-his-sound/",
-      "time": "17 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//B6ZLXATHBJHDXP6Z6TBWXW2BSU.png?auth=e9588e48d4647aada9cef91f063e6875a026eebb4949e7200f9e99de94370f93&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Bettendorf firefighters rescue two cats after house fire",
-      "summary": "Firefighters quickly extinguished a Bettendorf house fire and rescued two cats from the home. No injuries were reported.",
-      "url": "https://www.wqad.com/article/news/local/bettendorf-firefighters-rescue-two-cats-after-house-fire/526-44a0ee2d-a7a1-48d1-b5ae-6183fb66b81c",
-      "time": "1d ago",
-      "image": "https://media.tegna-media.com/assets/WTOL/images/c3fa4bd2-0ffb-4583-9037-f091e687a1e8/c3fa4bd2-0ffb-4583-9037-f091e687a1e8_750x422.jpg",
-      "category": "local"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Join WQAD's '10 Days of Christmas' Contest for Exciting Prizes Starting Nov. 30",
-      "summary": "WQAD News 8 invites viewers to join the 10 Days of Christmas, offering daily chances to win gifts.",
-      "url": "https://www.wqad.com/article/news/local/contests/join-wqads-10-days-of-christmas-contest-for-exciting-prizes-starting-nov-30/526-e2419dc6-5e8b-418c-b0f6-8c5c1564af43",
-      "time": "1d ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/c153708b-99b0-41d0-b834-a5a6f436900d/20261125T170705/c153708b-99b0-41d0-b834-a5a6f436900d_750x422.jpg",
-      "category": "contests"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
-      "summary": "Initial tests show the U.S. Army's detonation of 5 tons of lead azide in southeastern Iowa has not increased lead levels in local drinking water, the EPA said.",
-      "url": "https://www.wqad.com/article/news/local/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa/526-fba16127-a91c-4260-8f97-a14f63a9b0a5",
-      "time": "1d ago",
-      "image": "https://media.tegna-media.com/assets/CCT/images/eea9bfa6-a937-4dd7-b0af-961b18aac850/20261128T145717/eea9bfa6-a937-4dd7-b0af-961b18aac850_750x422.jpg",
-      "category": "local"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Davenport police arrest man charged with murder in Minnesota shooting",
-      "summary": "A Minnesota man charged in a fatal shooting in Rochester has waived extradition after being arrested by Davenport police, according to court documents.",
-      "url": "https://www.kwqc.com/2026/11/28/davenport-police-arrest-man-charged-with-murder-minnesota-shooting/",
-      "time": "1d ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//CVUBGXKD7VDFLM7MRYKPQ7CFBQ.jpg?auth=2544dffcd63fd64b171185726bd7dfa55bbcc94458894bc837fac4afa66c0444&smart=false",
-      "category": ""
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -96,42 +129,9 @@
       "headline": "No injuries, two cats rescued after Bettendorf fire",
       "summary": "No injuries were reported following a Bettendorf fire. According to a release, the Bettendorf Fire Department was dispatched to a report of a structure fire in …",
       "url": "https://www.ourquadcities.com/news/local-news/no-injuries-two-cats-rescued-after-bettendorf-fire/",
-      "time": "1d ago",
+      "time": "2d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2022/09/fire-GENERIC.jpg?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "No drinking water contamination detected after Iowa lead detonation: EPA",
-      "summary": "Initial lab results from the Environmental Protection Agency (EPA) showed the U.S. Army's controlled munitions detonation in Iowa did not lead to elevated lead …",
-      "url": "https://www.ourquadcities.com/news/local-news/no-drinking-water-contamination-detected-after-iowa-lead-detonation-epa/",
-      "time": "1d ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/iowadetonation_11252026getty.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "EPA releases initial water test results following lead azide detonation",
-      "summary": "The U.S. Environmental Protection Agency released initial drinking water lab results after Wednesday’s lead azide detonation at the Iowa Army Ammunition Plant i…",
-      "url": "https://www.kwqc.com/2026/11/28/epa-releases-initial-water-test-results-following-lead-azide-detonation/",
-      "time": "1d ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//RZGTIPEAZJHW5F7CU5VMU67ZFM.jpg?auth=65ab0e3906ac498dc30beeba217657f8eb6f075da752f7d904d3f0e12ab2222e&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "From inside Georgia prisons, 6 inmates ran scam targeting victims in southern Illinois, feds allege",
-      "summary": "The men targeted people in Belleville, Du Quoin and across the U.S. by claiming they’d missed federal jury duty and threatening their arrest.",
-      "url": "https://www.wqad.com/article/news/crime/from-inside-georgia-prisons-6-inmates-ran-scam-targeting-victims-in-southern-illinois-feds-allege/526-4390848a-a379-4cf4-9a5a-8c3da13fe62a",
-      "time": "2d ago",
-      "image": "https://media.tegna-media.com/assets/KENS/images/f7c7b9b4-2efb-436a-8788-8d474e946533/20260509T145423/f7c7b9b4-2efb-436a-8788-8d474e946533_750x422.jpg",
-      "category": "crime"
     }
   ]
 }
