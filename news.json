@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-03T08:00:59.445963+00:00",
+  "updated": "2026-12-03T17:54:50.125515+00:00",
   "items": [
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "2 law enforcement officers charged with misusing Flock systems in Winnebago County",
+      "summary": "Illinois State Police are investigating two cases in Winnebago County involving police officers allegedly misusing automated license plate reader, or Flock, sys…",
+      "url": "https://www.kwqc.com/2026/12/03/2-law-enforcement-officers-charged-with-misusing-flock-systems-winnebago-county/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//4PRUQ54QVBG67FJ4XZ3X3FBOJA.png?auth=c81f19b28088a1f12e4e815f1f29db0f8ef587eb5e71b75329770e240ba619cc&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Family Museum to host annual Reindeer Day featuring live reindeer, holiday activities and toy drive",
+      "summary": "Families can enjoy live reindeer, holiday crafts, games, dance performances and a community toy drive during Reindeer Day from noon to 5 p.m. Saturday, Dec. 5, …",
+      "url": "https://www.kwqc.com/2026/12/03/family-museum-host-annual-reindeer-day-featuring-live-reindeer-holiday-activities-toy-drive/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//GBGNULC535HKDN5YNAROHS4DM4.jpg?auth=3b8fa5a76fcfe93477407018783d8b97fc758ae74f45ecd32b3b5d877ae63ec9&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Enjoy cookies at Cops & Cocoa event in Davenport",
+      "summary": "Enjoy cookies and cocoa while meeting members of the Davenport Police Department at the sixth annual Cops &#38; Cocoa holiday event on Tuesday, Dec. 8 from 5 – …",
+      "url": "https://www.ourquadcities.com/news/local-news/enjoy-cookies-at-cops-cocoa-event-in-davenport/",
+      "time": "2 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2022/11/cops-and-cocoa.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Salvation Army Quad Cities receives $2.5M from Bezos Day 1 Families Fund to fight homelessness",
+      "summary": "The Salvation Army of the Quad Cities has received a $2.5 million leadership award from Jeff Bezos and Lauren Sánchez Bezos through the Bezos Day 1 Families Fun…",
+      "url": "https://www.ourquadcities.com/news/local-news/salvation-army-quad-cities-receives-2-5m-from-bezos-day-1-families-fund-to-fight-homelessness/",
+      "time": "2 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Salvation-Army-featured-image.png?w=464",
+      "category": "Local News"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Barrel House reopening in downtown Davenport after fire forces closure in 2025",
+      "summary": "A nearly $2 million dollar restoration investment to 2nd Street is bringing the restaurant back.",
+      "url": "https://www.wqad.com/article/entertainment/dining/barrel-house-reopening-in-downtown-davenport-after-fire-forces-closure-in-2025/526-628cb8c5-c70b-4e6b-923a-d1e625ac2f33",
+      "time": "3 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/da623ca5-c69f-4a06-b0a2-4c005f318369/20251217T152505/da623ca5-c69f-4a06-b0a2-4c005f318369_750x422.jpg",
+      "category": "dining"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Metropolitan Community Church, Davenport, presents wreath designs",
+      "summary": "Wreath designer Sara Meyer will meet the public after the 11 a.m. worship service on Sunday, Dec. 6, featured during December on the Art Wall at the Metropolita…",
+      "url": "https://www.ourquadcities.com/news/local-news/metropolitan-community-church-davenport-presents-wreath-designs/",
+      "time": "3 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/06/Metropolitan-Community-Church-of-the-Quad-Cities.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Rainy, warm weather for the Quad Cities",
+      "summary": "Two very warm days are in the forecast today and tomorrow. We'll be seeing two good chances of rain over the next few days. Here's your 7-day forecast.",
+      "url": "https://www.ourquadcities.com/news/local-news/rainy-warm-weather-for-the-quad-cities/",
+      "time": "5 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2024/09/chance-of-rain-GENERIC.jpg?w=900",
+      "category": "Local News"
+    },
     {
       "source": "WQAD",
       "badge": "8",
@@ -8,7 +85,7 @@
       "headline": "Bears support latest Illinois stadium bill ahead of Thursday vote",
       "summary": "The bill allows local governments to establish a municipal stadium authority for a publicly owned stadium that could be privately paid for.",
       "url": "https://www.wqad.com/article/news/politics/illinois-politics/chicago-bears-stadium-illinois-veto-session-bill/526-b52dd600-581b-4660-a51d-7d89bf1eb54b",
-      "time": "1 h ago",
+      "time": "11 h ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/a6c2a461-b6d2-45c2-85f1-06464cf022c3/20260601T204308/a6c2a461-b6d2-45c2-85f1-06464cf022c3_750x422.jpg",
       "category": "illinois-politics"
     },
@@ -19,7 +96,7 @@
       "headline": "Augustana College shares first results in its study of Rock Island's wetlands",
       "summary": "Students and faculty found more than a dozen threatened and endangered species of birds frequent the wetlands.",
       "url": "https://www.wqad.com/article/tech/science/environment/milan-bottoms-wetlands-augustana-college-study-results-released/526-b12d9568-87bb-459a-973b-1d5bec6e486a",
-      "time": "3 h ago",
+      "time": "12 h ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/bdd8f4b3-7386-4e8d-b6a1-43ef85b68abd/20261203T045551/bdd8f4b3-7386-4e8d-b6a1-43ef85b68abd_750x422.jpg",
       "category": "environment"
     },
@@ -30,20 +107,9 @@
       "headline": "Iowa auditor finds $19.3 million in undisclosed lease liabilities at EICC",
       "summary": "A state re-audit found 8 years of financial reporting omissions at EICC's downtown Davenport campus from the college's previous administration.",
       "url": "https://www.wqad.com/article/news/education/eicc-downtown-davenport-urban-campus-rob-sand-iowa-state-auditor-findings-report-financial-undisclosed-millions-lease-liabilities/526-9b29804b-b31c-48f4-8fba-57c4e0429142",
-      "time": "3 h ago",
+      "time": "13 h ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/dd10c97c-1c77-47ed-877b-d55b1fbf4125/20260325T220700/dd10c97c-1c77-47ed-877b-d55b1fbf4125_750x422.jpg",
       "category": "education"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "How a federal hemp law could change what you can buy at stores",
-      "summary": "A federal hemp law adopted in 2025 is set to take effect next week, changing what can be sold at stores. Our Quad Cities News Iowa Capitol Bureau correspondent …",
-      "url": "https://www.ourquadcities.com/news/local-news/how-a-federal-hemp-law-could-change-what-you-can-buy-at-stores/",
-      "time": "4 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_85d6fe.png?w=900",
-      "category": "Local News"
     },
     {
       "source": "KWQC TV6",
@@ -52,20 +118,9 @@
       "headline": "Iowa lawmakers diverge: Let tax policy settle, or figure out tweaks this session",
       "summary": "At the end of the 2026 legislative session, lawmakers finalized a bill to lower Iowan’s property tax costs by capping revenue growth at the local government lev…",
       "url": "https://www.kwqc.com/2026/12/03/iowa-lawmakers-diverge-let-tax-policy-settle-or-figure-out-tweaks-this-session/",
-      "time": "4 h ago",
+      "time": "14 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//FEU54D2AANB5JMWC2EP6UIU5SY.jpg?auth=07fa1c3304480a93ec36e399221b8ae9245734be9836598feda051f5e02e6925&smart=false",
       "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Lead azide detonation in Iowa shows no toxic plume, says independent team",
-      "summary": "Testing by the University of Iowa has detected no toxic plume from the detonation of a stockpile of lead azide in Iowa.",
-      "url": "https://www.wqad.com/article/news/nation-world/lead-azide-detonation-iowa-shows-no-toxic-plume/507-1f964269-bb33-4a40-b823-952c95a18196",
-      "time": "6 h ago",
-      "image": "https://media.tegna-media.com/assets/CCT/images/dc7a9b19-49ad-419a-ad37-700031310105/20261202T173154/dc7a9b19-49ad-419a-ad37-700031310105_750x422.jpg",
-      "category": "nation-world"
     },
     {
       "source": "KWQC TV6",
@@ -74,64 +129,9 @@
       "headline": "Man pleads guilty to murder in shooting of Milan teen",
       "summary": "A man pleaded guilty to first-degree murder in the shooting of a Milan teen Wednesday.",
       "url": "https://www.kwqc.com/2026/12/03/man-pleads-guilty-murder-shooting-milan-teen/",
-      "time": "7 h ago",
+      "time": "17 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//HFAVD2JKBFH6HAEFMSU7TYUMEQ.png?auth=7be96f5cb279325b06fd38a0cfba15721cd3936dce0af18bfb05079e173b6b0f&smart=false",
       "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "I-74 East reopens after 5-vehicle crash",
-      "summary": "Bettendorf Police said the crash was between five vehicles.",
-      "url": "https://www.kwqc.com/2026/12/03/i-74-east-reopens-after-5-vehicle-crash/",
-      "time": "7 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//DOMFUKOBCFDWNAWF7JZVIDCTUE.jpg?auth=5c3b6818ad8893d551f66640da85cbaec1dabe90a579aff0599650ac34fab1a3&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Road closure in place this week in Clinton",
-      "summary": "Because of road work, 19th Avenue North was closed to eastbound traffic just east of Springdale Drive in Clinton beginning at 8:30 a.m. on Wednesday, Dec. 2. De…",
-      "url": "https://www.ourquadcities.com/news/local-news/road-closure-in-place-this-week-in-clinton/",
-      "time": "8 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/08/road-work-ahead-GENERIC.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Federal judge rules in favor of Rock Island, Police Chief in discrimination, retaliation lawsuit",
-      "summary": "A discrimination and retaliation lawsuit brought against Rock Island and Police Chief Tim McCloud won’t go to trial.",
-      "url": "https://www.kwqc.com/2026/12/02/federal-judge-rules-favor-rock-island-police-chief-discrimination-retaliation-lawsuit/",
-      "time": "8 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//L5ZJVVU3EVGPRDFH2PHQXQBNU4.jpg?auth=5847b5d8ea2eb7a0118f8ab6452fec55dcbd3176606d1b45d8c63242433c7c27&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Muscatine council votes to demolish buildings on 200 block of E. 2nd Street",
-      "summary": "The Muscatine City Council on Tuesday voted unanimously to approve demolition of buildings on the east 200 block of 2nd Street, according to a statement from Mu…",
-      "url": "https://www.ourquadcities.com/news/local-news/muscatine-council-votes-to-demolish-buildings-on-200-block-of-e-2nd-street/",
-      "time": "9 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/08/Buildings-collapse-in-Muscatine.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Have you seen these suspects? Crime Stoppers wants to know!",
-      "summary": "Crime Stoppers of the Quad Cities wants your help catching two fugitives.  It’s an Our Quad Cities News exclusive. You can get an elevated reward for informatio…",
-      "url": "https://www.ourquadcities.com/news/crime/have-you-seen-these-suspects-crime-stoppers-wants-to-know-235/",
-      "time": "10 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Anthony-Patrick-Pedro-Ruiz-Urbina-Crime-Stoppers.jpg?w=900",
-      "category": "Crime"
     }
   ]
 }
