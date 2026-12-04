@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-03T13:18:28+00:00",
+ "generated": "2026-12-04T19:41:28+00:00",
  "sources": [
   {
    "employer": "John Deere",
    "careers": "https://jobs.deere.com/",
-   "count": 32,
+   "count": 35,
    "ok": true
   },
   {
    "employer": "Hy-Vee",
    "careers": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers",
-   "count": 0,
-   "ok": false
+   "count": 38,
+   "ok": true
   },
   {
    "employer": "KONE",
@@ -22,20 +22,20 @@
   {
    "employer": "City of Davenport",
    "careers": "https://www.governmentjobs.com/careers/davenport",
-   "count": 0,
-   "ok": false
+   "count": 10,
+   "ok": true
   },
   {
    "employer": "Scott County",
    "careers": "https://www.governmentjobs.com/careers/scottco",
-   "count": 0,
-   "ok": false
+   "count": 1,
+   "ok": true
   },
   {
    "employer": "City of Rock Island",
    "careers": "https://www.governmentjobs.com/careers/rockisland",
-   "count": 0,
-   "ok": false
+   "count": 10,
+   "ok": true
   }
  ],
  "jobs": [
@@ -49,7 +49,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "Citibus Transit Driver | Part-Time",
@@ -61,7 +61,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "Civil Rights Housing Analyst",
@@ -73,31 +73,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-02"
-  },
-  {
-   "title": "Civil Rights Intake Specialist",
-   "location": "Davenport, IA",
-   "url": "https://www.governmentjobs.com/careers/davenport/jobs/5131962/civil-rights-intake-specialist",
-   "posted": "",
-   "detail": "Full-Time · $60,905.73–$79,897.79 Annually",
-   "id": "dbe266cb5aa8",
-   "employer": "City of Davenport",
-   "city": "Davenport",
-   "source": "neogov",
-   "collected": "2026-12-02"
-  },
-  {
-   "title": "Civil Rights Mediator | On-Call/Temporary",
-   "location": "Davenport, IA",
-   "url": "https://www.governmentjobs.com/careers/davenport/jobs/5112983/civil-rights-mediator-on-call-temporary",
-   "posted": "",
-   "detail": "Temporary · $40.00–$60.00 Hourly",
-   "id": "40c2a92b61f4",
-   "employer": "City of Davenport",
-   "city": "Davenport",
-   "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "Custodial/Assistant Caretaker",
@@ -109,7 +85,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "POLICE OFFICER - SPRING 2027",
@@ -121,7 +97,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "Residential Appraiser I",
@@ -133,7 +109,19 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Senior Bus Mechanic | 2nd Shift",
+   "location": "Davenport, IA",
+   "url": "https://www.governmentjobs.com/careers/davenport/jobs/5567187/senior-bus-mechanic-2nd-shift",
+   "posted": "",
+   "detail": "Full-Time · $29.77–$36.13 Hourly",
+   "id": "37dd04a9ca03",
+   "employer": "City of Davenport",
+   "city": "Davenport",
+   "source": "neogov",
+   "collected": "2026-12-04"
   },
   {
    "title": "Senior Civil Rights Analyst | Part-Time/On-Call",
@@ -145,7 +133,19 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Sewer Maintenance Worker",
+   "location": "Davenport, IA",
+   "url": "https://www.governmentjobs.com/careers/davenport/jobs/5568738/sewer-maintenance-worker",
+   "posted": "",
+   "detail": "Full-Time · $21.76–$27.20 Hourly",
+   "id": "13e97d862918",
+   "employer": "City of Davenport",
+   "city": "Davenport",
+   "source": "neogov",
+   "collected": "2026-12-04"
   },
   {
    "title": "Welder",
@@ -157,7 +157,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "ASP Tutor",
@@ -169,7 +169,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "Administrative Records Management Intern",
@@ -181,7 +181,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "Aerobic Instructor",
@@ -193,7 +193,19 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Equipment Operator",
+   "location": "Rock Island, IL",
+   "url": "https://www.governmentjobs.com/careers/rockisland/jobs/5567340/equipment-operator",
+   "posted": "",
+   "detail": "Full-Time · $54,410.00–$82,100.00 Annually",
+   "id": "f737dc3339ca",
+   "employer": "City of Rock Island",
+   "city": "Rock Island",
+   "source": "neogov",
+   "collected": "2026-12-04"
   },
   {
    "title": "Greenskeeper",
@@ -205,7 +217,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "Information Systems Specialist I",
@@ -217,7 +229,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "MLK After-School Program Van Driver",
@@ -229,7 +241,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "Parks and Recreation Intern",
@@ -241,19 +253,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-02"
-  },
-  {
-   "title": "Police Officer",
-   "location": "Rock Island, IL",
-   "url": "https://www.governmentjobs.com/careers/rockisland/jobs/3671121/police-officer",
-   "posted": "",
-   "detail": "Full-Time · $67,850.00–$82,472.00 Annually",
-   "id": "66383b771f3c",
-   "employer": "City of Rock Island",
-   "city": "Rock Island",
-   "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "Telecommunicator - Lateral Transfers",
@@ -265,7 +265,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "WWJ/RIFAC Lifeguard",
@@ -277,128 +277,150 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-02"
+   "collected": "2026-12-04"
   },
   {
    "title": "Aisles Online Shopper",
-   "location": "Moline #1, Ave of the Cities, Moline, IL",
-   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Moline-1-Ave-of-the-Cities-Moline-IL/Aisles-Online-Shopper_R263686",
-   "posted": "Posted Yesterday",
-   "id": "500f33e12e85",
+   "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Aisles-Online-Shopper_R264072",
+   "posted": "Posted 3 Days Ago",
+   "id": "7219a33a9aaf",
    "employer": "Hy-Vee",
-   "city": "Moline",
+   "city": "Bettendorf",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Aisles Online Shopper",
    "location": "Eldridge, 425 E Le Claire Rd., Eldridge, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Eldridge-425-E-Le-Claire-Rd-Eldridge-IA/Aisles-Online-Shopper_R262250",
-   "posted": "Posted 14 Days Ago",
+   "posted": "Posted 18 Days Ago",
    "id": "ee2c5f374dfb",
    "employer": "Hy-Vee",
    "city": "Eldridge",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Bakery Clerk",
+   "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Bakery-Clerk_R264358-1",
+   "posted": "Posted Yesterday",
+   "id": "121f81a0201f",
+   "employer": "Hy-Vee",
+   "city": "Bettendorf",
+   "source": "workday",
+   "collected": "2026-12-04"
   },
   {
    "title": "Certified Pharmacy Technician",
    "location": "Davenport #2, W Kimberly Road, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-2-W-Kimberly-Road-Davenport-IA/Certified-Pharmacy-Technician_R263648",
-   "posted": "Posted Yesterday",
+   "posted": "Posted 5 Days Ago",
    "id": "49ec93493f29",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Checker",
    "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Checker_R263698",
-   "posted": "Posted Today",
+   "posted": "Posted 4 Days Ago",
    "id": "29c7c64111c6",
    "employer": "Hy-Vee",
    "city": "Bettendorf",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Coffee Shop Barista",
    "location": "Davenport #4, E 53rd Street, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-4-E-53rd-Street-Davenport-IA/Coffee-Shop-Barista_R263194",
-   "posted": "Posted 7 Days Ago",
+   "posted": "Posted 11 Days Ago",
    "id": "db7309b2e8c2",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
-   "title": "Coffee Shop Department Manager",
+   "title": "Coffee Shop Barista",
    "location": "Davenport #4, E 53rd Street, Davenport, IA",
-   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-4-E-53rd-Street-Davenport-IA/Coffee-Shop-Department-Manager_R262400",
-   "posted": "Posted 13 Days Ago",
-   "id": "102e7f8bdb61",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-4-E-53rd-Street-Davenport-IA/Coffee-Shop-Barista_R264440-1",
+   "posted": "Posted Yesterday",
+   "id": "e7affa65fa85",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Courtesy Clerk",
    "location": "Davenport #3, E Kimberly Road, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-3-E-Kimberly-Road-Davenport-IA/Courtesy-Clerk_R263894",
-   "posted": "Posted Today",
+   "posted": "Posted 4 Days Ago",
    "id": "56f992b66489",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Courtesy Clerk",
+   "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Courtesy-Clerk_R264108-1",
+   "posted": "Posted 3 Days Ago",
+   "id": "1a1f8323ecb6",
+   "employer": "Hy-Vee",
+   "city": "Bettendorf",
+   "source": "workday",
+   "collected": "2026-12-04"
   },
   {
    "title": "Dairy Clerk",
    "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Dairy-Clerk_R262657",
-   "posted": "Posted 12 Days Ago",
+   "posted": "Posted 16 Days Ago",
    "id": "afd54e19eb17",
    "employer": "Hy-Vee",
    "city": "Bettendorf",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Delicatessen Clerk",
    "location": "Davenport #4, E 53rd Street, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-4-E-53rd-Street-Davenport-IA/Delicatessen-Clerk_R263799",
-   "posted": "Posted Today",
+   "posted": "Posted 4 Days Ago",
    "id": "8ad3dbe8d807",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Delicatessen Department Manager",
    "location": "Eldridge, 425 E Le Claire Rd., Eldridge, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Eldridge-425-E-Le-Claire-Rd-Eldridge-IA/Delicatessen-Department-Manager_R262325",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 17 Days Ago",
    "id": "c2c8e585d56f",
    "employer": "Hy-Vee",
    "city": "Eldridge",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Floral Clerk",
    "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Floral-Clerk_R262375",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 17 Days Ago",
    "id": "78235e1efcc3",
    "employer": "Hy-Vee",
    "city": "Bettendorf",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Floral Designer",
@@ -409,172 +431,139 @@
    "employer": "Hy-Vee",
    "city": "Bettendorf",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Food Service Manager",
    "location": "Eldridge, 425 E Le Claire Rd., Eldridge, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Eldridge-425-E-Le-Claire-Rd-Eldridge-IA/Food-Service-Manager_R262127",
-   "posted": "Posted 14 Days Ago",
+   "posted": "Posted 18 Days Ago",
    "id": "b71f79d2d165",
    "employer": "Hy-Vee",
    "city": "Eldridge",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Hy-Chi Cook",
    "location": "Davenport #4, E 53rd Street, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-4-E-53rd-Street-Davenport-IA/Hy-Chi-Cook_R260610",
-   "posted": "Posted 26 Days Ago",
+   "posted": "Posted 30 Days Ago",
    "id": "c59463aec911",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Hy-Chi Cook",
    "location": "Davenport #5, W Locust Street, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-5-W-Locust-Street-Davenport-IA/Hy-Chi-Cook_R262433",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 17 Days Ago",
    "id": "daee92799b2d",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
-  },
-  {
-   "title": "Market Grille Assistant Department Manager",
-   "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
-   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Market-Grille-Assistant-Department-Manager_R261618",
-   "posted": "Posted 19 Days Ago",
-   "id": "cae6a70ceb69",
-   "employer": "Hy-Vee",
-   "city": "Bettendorf",
-   "source": "workday",
-   "collected": "2026-12-01"
-  },
-  {
-   "title": "Market Grille Clerk",
-   "location": "Davenport #3, E Kimberly Road, Davenport, IA",
-   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-3-E-Kimberly-Road-Davenport-IA/Market-Grille-Clerk_R263785",
-   "posted": "Posted Today",
-   "id": "82090f75ba07",
-   "employer": "Hy-Vee",
-   "city": "Davenport",
-   "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Market Grille Clerk",
    "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Market-Grille-Clerk_R261616",
-   "posted": "Posted 19 Days Ago",
+   "posted": "Posted 23 Days Ago",
    "id": "dfce3c7a619a",
    "employer": "Hy-Vee",
    "city": "Bettendorf",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Market Grille Cook",
    "location": "Davenport #4, E 53rd Street, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-4-E-53rd-Street-Davenport-IA/Market-Grille-Cook_R263611",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "id": "41d7be0f9bc4",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Market Grille Cook",
+   "location": "Davenport #5, W Locust Street, Davenport, IA",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-5-W-Locust-Street-Davenport-IA/Market-Grille-Cook_R264416",
+   "posted": "Posted Yesterday",
+   "id": "586675d2f6ef",
+   "employer": "Hy-Vee",
+   "city": "Davenport",
+   "source": "workday",
+   "collected": "2026-12-04"
   },
   {
    "title": "Meat Assistant Department Manager",
    "location": "Davenport #3, E Kimberly Road, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-3-E-Kimberly-Road-Davenport-IA/Meat-Assistant-Department-Manager_R249216-1",
-   "posted": "Posted Today",
+   "posted": "Posted 4 Days Ago",
    "id": "4f96a9dabbbe",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Meat Clerk",
    "location": "Davenport #4, E 53rd Street, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-4-E-53rd-Street-Davenport-IA/Meat-Clerk_R260623",
-   "posted": "Posted 26 Days Ago",
+   "posted": "Posted 30 Days Ago",
    "id": "a0eab87f8a4e",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Meat Cutter",
    "location": "Davenport #5, W Locust Street, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-5-W-Locust-Street-Davenport-IA/Meat-Cutter_R261694",
-   "posted": "Posted 18 Days Ago",
+   "posted": "Posted 22 Days Ago",
    "id": "107460cb7572",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Mia Italian Clerk",
    "location": "Davenport #4, E 53rd Street, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-4-E-53rd-Street-Davenport-IA/Mia-Italian-Clerk_R263614",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 6 Days Ago",
    "id": "efedc99c4c2a",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Mia Italian Clerk",
    "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Mia-Italian-Clerk_R262850",
-   "posted": "Posted 10 Days Ago",
+   "posted": "Posted 14 Days Ago",
    "id": "42ba78b4aca6",
    "employer": "Hy-Vee",
    "city": "Bettendorf",
    "source": "workday",
-   "collected": "2026-12-01"
-  },
-  {
-   "title": "Overnight Stocker",
-   "location": "Davenport #3, E Kimberly Road, Davenport, IA",
-   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-3-E-Kimberly-Road-Davenport-IA/Overnight-Stocker_R252947",
-   "posted": "Posted Today",
-   "id": "5e0ddbb527eb",
-   "employer": "Hy-Vee",
-   "city": "Davenport",
-   "source": "workday",
-   "collected": "2026-12-01"
-  },
-  {
-   "title": "Overnight Stocker",
-   "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
-   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Overnight-Stocker_R261579",
-   "posted": "Posted 19 Days Ago",
-   "id": "a4a8c21bebf6",
-   "employer": "Hy-Vee",
-   "city": "Bettendorf",
-   "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Produce Assistant Department Manager",
    "location": "Eldridge, 425 E Le Claire Rd., Eldridge, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Eldridge-425-E-Le-Claire-Rd-Eldridge-IA/Produce-Assistant-Department-Manager_R262144",
-   "posted": "Posted 14 Days Ago",
+   "posted": "Posted 18 Days Ago",
    "id": "1fbfaf5b71ba",
    "employer": "Hy-Vee",
    "city": "Eldridge",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Registered Pharmacist",
@@ -585,73 +574,128 @@
    "employer": "Hy-Vee",
    "city": "Bettendorf",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
-   "title": "Service Manager",
-   "location": "Davenport #3, E Kimberly Road, Davenport, IA",
-   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-3-E-Kimberly-Road-Davenport-IA/Service-Manager_R262846",
-   "posted": "Posted 10 Days Ago",
-   "id": "9e9f02378eee",
+   "title": "Registered Pharmacist",
+   "location": "Moline #1, Ave of the Cities, Moline, IL",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Moline-1-Ave-of-the-Cities-Moline-IL/Registered-Pharmacist_R260831",
+   "posted": "Posted 3 Days Ago",
+   "id": "5bba38ea3298",
+   "employer": "Hy-Vee",
+   "city": "Moline",
+   "source": "workday",
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Registered Pharmacist",
+   "location": "Moline #1, Ave of the Cities, Moline, IL",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Moline-1-Ave-of-the-Cities-Moline-IL/Registered-Pharmacist_R260832",
+   "posted": "Posted 3 Days Ago",
+   "id": "0830ae3c80cb",
+   "employer": "Hy-Vee",
+   "city": "Moline",
+   "source": "workday",
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Registered Pharmacist",
+   "location": "Moline #1, Ave of the Cities, Moline, IL",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Moline-1-Ave-of-the-Cities-Moline-IL/Registered-Pharmacist_R260833",
+   "posted": "Posted 3 Days Ago",
+   "id": "d66a28a38294",
+   "employer": "Hy-Vee",
+   "city": "Moline",
+   "source": "workday",
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Registered Pharmacist-Salary",
+   "location": "Davenport #2, W Kimberly Road, Davenport, IA",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-2-W-Kimberly-Road-Davenport-IA/Registered-Pharmacist-Salary_R263647",
+   "posted": "Posted Yesterday",
+   "id": "cf0de46eb33e",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Seafood Service/Meat Manager",
+   "location": "Moline #1, Ave of the Cities, Moline, IL",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Moline-1-Ave-of-the-Cities-Moline-IL/Seafood-Service-Meat-Manager_R264380",
+   "posted": "Posted Yesterday",
+   "id": "bb3d9db1a453",
+   "employer": "Hy-Vee",
+   "city": "Moline",
+   "source": "workday",
+   "collected": "2026-12-04"
   },
   {
    "title": "Service Manager",
    "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Service-Manager_R260180",
-   "posted": "Posted 27 Days Ago",
+   "posted": "Posted 30+ Days Ago",
    "id": "f8d00d3702e2",
    "employer": "Hy-Vee",
    "city": "Bettendorf",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Service Manager",
-   "location": "Milan, 10th Ave W, Milan, IL",
-   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Milan-10th-Ave-W-Milan-IL/Service-Manager_R259008",
-   "posted": "Posted 10 Days Ago",
-   "id": "923f0c780bd2",
+   "location": "Rock Island, 18th Ave, Rock Island, IL",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Rock-Island-18th-Ave-Rock-Island-IL/Service-Manager_R264103",
+   "posted": "Posted 2 Days Ago",
+   "id": "2022549aaaad",
    "employer": "Hy-Vee",
-   "city": "Milan",
+   "city": "Rock Island",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Service Manager",
+   "location": "Rock Island, 18th Ave, Rock Island, IL",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Rock-Island-18th-Ave-Rock-Island-IL/Service-Manager_R264099",
+   "posted": "Posted 2 Days Ago",
+   "id": "6396c733e0d9",
+   "employer": "Hy-Vee",
+   "city": "Rock Island",
+   "source": "workday",
+   "collected": "2026-12-04"
   },
   {
    "title": "Service Manager",
    "location": "Eldridge, 425 E Le Claire Rd., Eldridge, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Eldridge-425-E-Le-Claire-Rd-Eldridge-IA/Service-Manager_R261877",
-   "posted": "Posted 14 Days Ago",
+   "posted": "Posted 18 Days Ago",
    "id": "e4f8cd950e80",
    "employer": "Hy-Vee",
    "city": "Eldridge",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Sushi Clerk",
-   "location": "Bettendorf, Devil's Glen Road, Bettendorf, IA",
-   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Bettendorf-Devils-Glen-Road-Bettendorf-IA/Sushi-Clerk_R257698",
-   "posted": "Posted 30+ Days Ago",
-   "id": "a5a6e908d985",
+   "location": "Davenport #4, E 53rd Street, Davenport, IA",
+   "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-4-E-53rd-Street-Davenport-IA/Sushi-Clerk_R264411",
+   "posted": "Posted Yesterday",
+   "id": "31658d6f7b2f",
    "employer": "Hy-Vee",
-   "city": "Bettendorf",
+   "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "Wine and Spirits Clerk",
    "location": "Davenport #4, E 53rd Street, Davenport, IA",
    "url": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Davenport-4-E-53rd-Street-Davenport-IA/Wine-and-Spirits-Clerk_R263803-1",
-   "posted": "Posted Today",
+   "posted": "Posted 4 Days Ago",
    "id": "2b23c817dfee",
    "employer": "Hy-Vee",
    "city": "Davenport",
    "source": "workday",
-   "collected": "2026-12-01"
+   "collected": "2026-12-04"
   },
   {
    "title": "AI and Learning Technology Solutions Lead",
@@ -662,18 +706,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-03"
-  },
-  {
-   "title": "Assembly ME",
-   "location": "DAVENPORT, Iowa",
-   "url": "https://jobs.deere.com/eightfold/job/DAVENPORT-Assembly-ME-Iowa-52808-4918/1451475100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-17",
-   "id": "a051cbfcf8e3",
-   "employer": "John Deere",
-   "city": "Davenport",
-   "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Communications Specialist",
@@ -684,7 +717,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Design Engineer, Operator Station",
@@ -695,7 +728,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Engineer, Motor Grader Engine Application / Drivetrain",
@@ -706,7 +739,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Engineer, Software",
@@ -717,7 +750,18 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Engineering Development Program - Electrification",
+   "location": "Moline, Illinois",
+   "url": "https://jobs.deere.com/eightfold/job/Moline-Engineering-Development-Program-Electrification-Illi-61265/1427538700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-04",
+   "id": "bd3d3361e9c2",
+   "employer": "John Deere",
+   "city": "Moline",
+   "source": "rss",
+   "collected": "2026-12-04"
   },
   {
    "title": "Factory Quality Engineer",
@@ -728,7 +772,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "HR Representative",
@@ -739,29 +783,18 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
-   "title": "John Deere Cylinder Works - CNC Machinist",
+   "title": "John Deere Cylinder / Seeding - Mechanical Machine Maintenance",
    "location": "Moline, Illinois",
-   "url": "https://jobs.deere.com/successfactors/job/Moline-John-Deere-Cylinder-Works-CNC-Machinist-Illi-61265/1437199700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-03",
-   "id": "441d005c375d",
+   "url": "https://jobs.deere.com/successfactors/job/Moline-John-Deere-Cylinder-Seeding-Mechanical-Machine-Maintenance-Illi-61265/1451586800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-11-17",
+   "id": "ede7e9be1bca",
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-03"
-  },
-  {
-   "title": "John Deere Cylinder Works - Electrical Machine Maintenance",
-   "location": "Moline, Illinois",
-   "url": "https://jobs.deere.com/successfactors/job/Moline-John-Deere-Cylinder-Works-Electrical-Machine-Maintenance-Illi-61265/1433994300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-22",
-   "id": "65c8fe771e0f",
-   "employer": "John Deere",
-   "city": "Moline",
-   "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "John Deere Davenport Works - Production Assembly",
@@ -772,7 +805,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "John Deere Harvester Works - Electrical Machine Maintenance",
@@ -783,7 +816,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "John Deere Research & Development Center - Silvis: Engineering Technician",
@@ -794,7 +827,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Loader Module Hydraulic Design Engineer",
@@ -805,7 +838,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Packaging Engineer",
@@ -816,7 +849,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Part Time Student - Global Row Unit - Silvis, IL",
@@ -827,7 +860,18 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Part Time Student - Industrial Engineering - East Moline, IL",
+   "location": "EAST MOLINE, Illinois",
+   "url": "https://jobs.deere.com/eightfold/job/EAST-MOLINE-Part-Time-Student-Industrial-Engineering-East-Moline%2C-IL-Illi-61244-1455/1455800800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-03",
+   "id": "11a3bffbc7f2",
+   "employer": "John Deere",
+   "city": "East Moline",
+   "source": "rss",
+   "collected": "2026-12-04"
   },
   {
    "title": "Part-Time Student - Data Analytics - Moline, IL or Waterloo, IA or Des Moines, IA",
@@ -838,7 +882,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Part-Time Student - Engineering - East Moline, IL",
@@ -849,7 +893,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Part-Time Student - Factory Engineering - East Moline, IL",
@@ -860,7 +904,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Part-Time Student - Factory Engineering - East Moline,IL",
@@ -871,18 +915,18 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
-   "title": "Part-Time Student - Factory Manufacturing Engineering - East Moline, IL",
-   "location": "East Moline, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/East-Moline-Part-Time-Student-Factory-Manufacturing-Engineering-East-Moline%2C-IL-Illi-61244/1452670900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-20",
-   "id": "42063510c6ce",
+   "title": "Part-Time Student - Manufacturing Engineer - Moline, IL",
+   "location": "Moline, Illinois",
+   "url": "https://jobs.deere.com/eightfold/job/Moline-Part-Time-Student-Manufacturing-Engineer-Moline%2C-IL-Illi-61265/1437926700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-04",
+   "id": "d220177a4f4f",
    "employer": "John Deere",
-   "city": "East Moline",
+   "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Part-Time Student - Test Automation Engineering - Silvis, IL",
@@ -893,7 +937,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Part-Time Student - Warehouse Health Engineer - Milan, IL",
@@ -904,7 +948,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Product Consultant - Large Earthmoving Products",
@@ -915,7 +959,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Product Consultant - Large Earthmoving Products",
@@ -926,7 +970,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Product Delivery Process Weld Manufacturing Engineer",
@@ -937,7 +981,18 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Product Specialist - Grain Harvesting",
+   "location": "East Moline, Illinois",
+   "url": "https://jobs.deere.com/eightfold/job/East-Moline-Product-Specialist-Grain-Harvesting-Illi-61244/1455569800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-03",
+   "id": "409c2c4985af",
+   "employer": "John Deere",
+   "city": "East Moline",
+   "source": "rss",
+   "collected": "2026-12-04"
   },
   {
    "title": "Sales Development Rep",
@@ -948,7 +1003,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Senior Engineer, Product Development",
@@ -959,7 +1014,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Software Engineer",
@@ -970,7 +1025,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Software Engineer",
@@ -981,7 +1036,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Warehouse Operations Supervisor - 2nd Shift",
@@ -992,7 +1047,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
   },
   {
    "title": "Warehouse Operations Supervisor - 3rd Shift",
@@ -1003,7 +1058,29 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-03"
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Weld Manufacturing Engineer- Order Fulfillment Process (OFP)",
+   "location": "East Moline, IL, Illinois",
+   "url": "https://jobs.deere.com/eightfold/job/East-Moline%2C-IL-Weld-Manufacturing-Engineer-Order-Fulfillment-Process-%28OFP%29-Illi-61244-1455/1455762300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-03",
+   "id": "48e812fea60f",
+   "employer": "John Deere",
+   "city": "East Moline",
+   "source": "rss",
+   "collected": "2026-12-04"
+  },
+  {
+   "title": "Weld Manufacturing Engineer- Order Fulfillment Process (OFP)",
+   "location": "East Moline, IL, Illinois",
+   "url": "https://jobs.deere.com/eightfold/job/East-Moline%2C-IL-Weld-Manufacturing-Engineer-Order-Fulfillment-Process-%28OFP%29-Illi-61244-1455/1455763200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-03",
+   "id": "b27b10217a18",
+   "employer": "John Deere",
+   "city": "East Moline",
+   "source": "rss",
+   "collected": "2026-12-04"
   },
   {
    "title": "Electrical Engineer",
@@ -1015,6 +1092,18 @@
    "city": "Moline",
    "source": "workday",
    "collected": "2026-12-01"
+  },
+  {
+   "title": "Assistant Attorney",
+   "location": "Davenport, IA",
+   "url": "https://www.governmentjobs.com/careers/scottco/jobs/5440575/assistant-attorney",
+   "posted": "",
+   "detail": "Full-time · $88,358.40–$102,481.60 Annually",
+   "id": "0452bb073190",
+   "employer": "Scott County",
+   "city": "Davenport",
+   "source": "neogov",
+   "collected": "2026-12-04"
   }
  ]
 }
