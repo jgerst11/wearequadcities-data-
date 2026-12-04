@@ -1,6 +1,127 @@
 {
-  "updated": "2026-12-04T10:08:02.503747+00:00",
+  "updated": "2026-12-04T20:26:12.480404+00:00",
   "items": [
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Join WQAD's '10 Days of Christmas' Contest for Exciting Prizes Starting Nov. 30",
+      "summary": "WQAD News 8 invites viewers to join the 10 Days of Christmas, offering daily chances to win gifts.",
+      "url": "https://www.wqad.com/article/news/local/contests/join-wqads-10-days-of-christmas-contest-for-exciting-prizes-starting-nov-30/526-e2419dc6-5e8b-418c-b0f6-8c5c1564af43",
+      "time": "6 min ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/c153708b-99b0-41d0-b834-a5a6f436900d/20261125T170705/c153708b-99b0-41d0-b834-a5a6f436900d_750x422.jpg",
+      "category": "contests"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "John Deere recalls 100 workers, plans more Midwest hiring",
+      "summary": "John Deere will recall about 100 workers in Des Moines and hire 400 more across Iowa, Illinois and Kansas.",
+      "url": "https://www.wqad.com/article/money/business/john-deere/john-deere-recalls-100-workers/526-e4cc713e-909e-4212-9ee4-13961091cf19",
+      "time": "7 min ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/07e2f38e-ff8e-42ea-bcf1-5dd36fedb55b/20261204T181343/07e2f38e-ff8e-42ea-bcf1-5dd36fedb55b_750x422.jpg",
+      "category": "john-deere"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Isabel Bloom joins list of iconic QCA businesses saying goodbye",
+      "summary": "According to the Quad Cities Chamber, only 25% to 30% of local small businesses successfully transition to a new owner.",
+      "url": "https://www.kwqc.com/2026/12/04/isabel-bloom-joins-list-iconic-qca-businesses-saying-goodbye/",
+      "time": "42 min ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//QQSK4ITBFBCEPLTQGH7WUL4EMY.jpg?auth=bf709e5a4ba8b0ccc5fed5ee807ffd640b2a9b252501b362175ce7b1d8153afe&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Measles in Iowa rise to 90 cases following Thanksgiving holiday",
+      "summary": "The Iowa Department of Health and Human Services has identified 29 new measles cases in an update Thursday.",
+      "url": "https://www.kwqc.com/2026/12/04/measles-iowa-rise-90-cases-following-thanksgiving-holiday/",
+      "time": "50 min ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//MKSF4ZDGNZCMLLOB4JSSKWTNI4.png?auth=778fbfcfe3c25ebb164f462e28e3efeaa8577795a6615fc4b4f2a4f5ce4524a1&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Davenport Community Food Pantry at J.B. Young Center to close permanently Dec. 19",
+      "summary": "With the Davenport Community Food Pantry closing Dec. 19, River Bend Food Bank is working with other agencies to maintain food access.",
+      "url": "https://www.wqad.com/article/news/community/davenport-food-pantry-to-close/526-e7225742-6864-44bb-b7f2-3f99d3a262b2",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/df37f442-cba4-4538-b1dc-36e1fee34576/20261204T191545/df37f442-cba4-4538-b1dc-36e1fee34576_750x422.jpg",
+      "category": "community"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Davenport Community Food Pantry closes December 19",
+      "summary": "The Davenport Community Food Pantry (DCFP) at the J.B. Young Opportunity Center will permanently close Saturday, December 19. According to a release from River …",
+      "url": "https://www.ourquadcities.com/news/local-news/davenport-community-food-pantry-closes-december-19/",
+      "time": "1 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2023/10/Food-pantry-e1763431483369.png?w=450",
+      "category": "Local News"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Davenport food pantry to permanently close",
+      "summary": "The Davenport Community Food Pantry announced on Friday that they will be closing for good later this month.",
+      "url": "https://www.kwqc.com/2026/12/04/davenport-food-pantry-permanently-close/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//UR7C3VEHUNHG5JYVE2T4PIOYN4.jpg?auth=c741c94f367a83385d034c67f1476cd766348b0622584e6d90dae9d3a60066c3&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "John Deere recalls 100 workers to Des Moines facility, completing eligible callbacks",
+      "summary": "John Deere has completed callbacks for all laid-off employees and announced they are bringing back 100 employees.",
+      "url": "https://www.kwqc.com/2026/12/04/john-deere-recalls-100-workers-des-moines-facility-completing-eligible-callbacks/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//5N6CRLIYENBOHPNHTPSJUTN4GI.jpg?auth=2d84a106bc3595bf03b527fb568793236a75bd8ca98f3bd674513420e833e26b&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Galesburg fire chief retiring after 28-year career",
+      "summary": "Chief Randy Hovind joined the department in March 1999 and advanced through the ranks over the next two decades.",
+      "url": "https://www.wqad.com/article/news/local/galesburg-fire-chief-retires/526-0553c761-9565-4893-bfe5-1e40773e7fa2",
+      "time": "2 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/ac144dad-6347-4a69-bd78-07dc0278655b/20261204T170412/ac144dad-6347-4a69-bd78-07dc0278655b_750x422.jpg",
+      "category": "local"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Galesburg fire chief to retire in January",
+      "summary": "Galesburg's fire chief has announced his retirement According to a release from the City of Galesburg, Randy Hovind will retire, effective January 15. Hovind ha…",
+      "url": "https://www.ourquadcities.com/news/local-news/galesburg-fire-chief-to-retire-in-january/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Randy-Hovind-1.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Where is the snow?",
+      "summary": "No snow has fallen this fall in the Quad Cities and no snow is expected today or tomorrow. That'll put us in the record books! Here's your complete 7-day foreca…",
+      "url": "https://www.ourquadcities.com/weather/where-is-the-snow/",
+      "time": "6 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2021/01/Snow-Measure.jpg?w=900",
+      "category": "Weather"
+    },
     {
       "source": "WHBF / OurQuadCities",
       "badge": "QC",
@@ -8,130 +129,9 @@
       "headline": "Pet photos with Santa benefit Humane Society of Scott County",
       "summary": "Furry or feathered, scaly or slimy, your pets can get into the holiday spirit by getting photos with Santa Claus! Bring the whole family December 12 to Pet Supp…",
       "url": "https://www.ourquadcities.com/news/local-news/pet-photos-with-santa-benefit-humane-society-of-scott-county/",
-      "time": "3 h ago",
+      "time": "14 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_0624d1.png?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Barrel House reopening in downtown Davenport after fire forces closure in 2025",
-      "summary": "A nearly $2 million dollar restoration investment to 2nd Street is bringing the restaurant back.",
-      "url": "https://www.wqad.com/article/entertainment/dining/barrel-house-reopening-in-downtown-davenport-after-fire-forces-closure-in-2025/526-628cb8c5-c70b-4e6b-923a-d1e625ac2f33",
-      "time": "5 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/da623ca5-c69f-4a06-b0a2-4c005f318369/20251217T152505/da623ca5-c69f-4a06-b0a2-4c005f318369_750x422.jpg",
-      "category": "dining"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Illinois has passed a stadium authority bill. Now, it’s up to the Bears",
-      "summary": "A publicly owned stadium and special bond district would give the team tax incentives without direct state funding allocation.",
-      "url": "https://www.wqad.com/article/news/politics/illinois-politics/illinois-has-passed-a-stadium-authority-bill-now-its-up-to-the-bears/526-b93652b0-f04d-4656-9ab0-eed26d4380a5",
-      "time": "5 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/db054724-9487-4d5a-8a75-6294e10f5c77/20261204T001600/db054724-9487-4d5a-8a75-6294e10f5c77_750x422.jpg",
-      "category": "illinois-politics"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Iowa Insurance Division investigation leads to prison time for Indian man part of exploitive scheme that stole $1.6M",
-      "summary": "U.S. officials said Karanpreet Singh of Punjab, India, served as a courier, picking up elderly victims’ gold, silver and cash from liquidated financial accounts…",
-      "url": "https://www.wqad.com/article/news/crime/iowa-insurance-division-investigation-prison-time-indian-man-exploitive-scheme-stole-16m/524-3b2ab6f0-625b-45dd-824b-3653c729a5e3",
-      "time": "6 h ago",
-      "image": "https://media.tegna-media.com/assets/WATN/images/b1188998-c567-462c-8a72-3e59791359f6/20260626T010637/b1188998-c567-462c-8a72-3e59791359f6_750x422.jpg",
-      "category": "crime"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Iowa Lottery searching for winner of $6.14M jackpot, says ticket was sold in Des Moines",
-      "summary": "Since the winning ticket was sold two months ago, the Iowa Lottery said it has \"yet to hear a peep from the winner.\"",
-      "url": "https://www.wqad.com/article/news/lottery/iowa-lottery-searching-for-winner-of-614m-jackpot-says-ticket-was-sold-in-des-moines/524-8dfa2723-3f1b-4f38-b6ae-b34c1c2dfe33",
-      "time": "6 h ago",
-      "image": "https://media.tegna-media.com/assets/WOI/images/e9b218cc-e55c-46d7-b897-922d382d08a7/20250914T201312/e9b218cc-e55c-46d7-b897-922d382d08a7_750x422.jpg",
-      "category": "lottery"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Rain moving into Quad Cities Thursday night",
-      "summary": "There's a very good chance for rain in the Quad Cities Thursday evening and Friday. Most of the wet weather will let up late Friday afternoon or evening. Totals…",
-      "url": "https://www.ourquadcities.com/news/local-news/rain-moving-into-quad-cities-thursday-night/",
-      "time": "6 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2024/09/rain-GENERIC.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "FAA navigation system proposal draws concern from Davenport, Clinton airports",
-      "summary": "The instrument landing system, or ILS, is a navigation system that gives pilots guidance to land safely.",
-      "url": "https://www.kwqc.com/2026/12/04/faa-navigation-system-proposal-draws-concern-davenport-clinton-airports/",
-      "time": "6 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//JNKCSIYJBFDPDEDCAS5N64UUYQ.png?auth=eeec8117ee564134c7ed83efe85bcf1b0d0ba527947da8c21546e24a45c7ffaa&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Moline man faces attempted-murder charge after incident at Amazon warehouse",
-      "summary": "A 20-year-old Moline man remained in custody Thursday after police say he struck another man with a car, sending the victim airborne, according to Scott County …",
-      "url": "https://www.ourquadcities.com/news/local-news/moline-man-faces-attempted-murder-charges-after-incident-at-amazon-warehouse/",
-      "time": "8 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Jadyn-Welborn-mug-shot.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "The Heart of the Story: A softer focus",
-      "summary": "Our Quad Cities News is partnering with award-winning journalist Gary Metivier for The Heart of the Story. Each week, Gary showcases inspiring stories of everyd…",
-      "url": "https://www.ourquadcities.com/the-heart-of-the-story/the-heart-of-the-story-a-softer-focus/",
-      "time": "9 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_249ef9.png?w=900",
-      "category": "The Heart of the Story"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Davenport holiday display collects Lego sets for children’s hospital",
-      "summary": "A Davenport teenager uses his love of the holidays to gather donations for children at the Stead Hospital in Iowa City",
-      "url": "https://www.kwqc.com/2026/12/03/davenport-holiday-display-collects-lego-sets-childrens-hospital/",
-      "time": "10 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//U2FQRET2BNGMRCPTXBJ6SXWHQY.png?auth=2f87c4c0c5968bd5f8cf0e7969a4dea07d35b5d43e12fa27630a841277e00099&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Scott County Human Society to open new lost pet resource center",
-      "summary": "The Scott County Humane Society is expanding to make their services more efficient for the animals they care for.",
-      "url": "https://www.kwqc.com/2026/12/03/scott-county-human-society-open-new-lost-pet-resource-center/",
-      "time": "10 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//4NWRBQEZSNDILH3UNMLN5OPZUA.png?auth=aab48f75c77c535844d1d52b74f572fac786aceef31f99c9000e893e0a6c15c4&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Isabel Bloom to close after more than 60 years in Quad Cities",
-      "summary": "Isabel Bloom will close its doors next month after more than 60 years.",
-      "url": "https://www.kwqc.com/2026/12/03/isabel-bloom-close-after-over-60-years/",
-      "time": "10 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//IEEF7CVQXVHLHBYMXLMQPATBVQ.jpg?auth=61c4b76226d46b5dfd2773e3da67b045474b91b2b07b55520dc1486b9d9c0892&smart=false",
-      "category": ""
     }
   ]
 }
