@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-04T19:41:28+00:00",
+ "generated": "2026-12-05T19:13:56+00:00",
  "sources": [
   {
    "employer": "John Deere",
    "careers": "https://jobs.deere.com/",
-   "count": 35,
+   "count": 34,
    "ok": true
   },
   {
    "employer": "Hy-Vee",
    "careers": "https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers",
-   "count": 38,
-   "ok": true
+   "count": 0,
+   "ok": false
   },
   {
    "employer": "KONE",
@@ -49,7 +49,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Citibus Transit Driver | Part-Time",
@@ -61,7 +61,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Civil Rights Housing Analyst",
@@ -73,7 +73,19 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
+  },
+  {
+   "title": "Civil Rights Intake Specialist",
+   "location": "Davenport, IA",
+   "url": "https://www.governmentjobs.com/careers/davenport/jobs/5131962/civil-rights-intake-specialist",
+   "posted": "",
+   "detail": "Full-Time · $60,905.73–$79,897.79 Annually",
+   "id": "dbe266cb5aa8",
+   "employer": "City of Davenport",
+   "city": "Davenport",
+   "source": "neogov",
+   "collected": "2026-12-05"
   },
   {
    "title": "Custodial/Assistant Caretaker",
@@ -85,7 +97,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "POLICE OFFICER - SPRING 2027",
@@ -97,7 +109,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Residential Appraiser I",
@@ -109,7 +121,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Senior Bus Mechanic | 2nd Shift",
@@ -121,19 +133,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-04"
-  },
-  {
-   "title": "Senior Civil Rights Analyst | Part-Time/On-Call",
-   "location": "Davenport, IA",
-   "url": "https://www.governmentjobs.com/careers/davenport/jobs/5131921/senior-civil-rights-analyst-part-time-on-call",
-   "posted": "",
-   "detail": "Part-Time · $33.05–$43.36 Hourly",
-   "id": "3d564d4eb297",
-   "employer": "City of Davenport",
-   "city": "Davenport",
-   "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Sewer Maintenance Worker",
@@ -145,7 +145,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Welder",
@@ -157,7 +157,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "ASP Tutor",
@@ -169,7 +169,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Administrative Records Management Intern",
@@ -181,19 +181,19 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
-   "title": "Aerobic Instructor",
+   "title": "Crossing Guard",
    "location": "Rock Island, IL",
-   "url": "https://www.governmentjobs.com/careers/rockisland/jobs/2698596/aerobic-instructor",
+   "url": "https://www.governmentjobs.com/careers/rockisland/jobs/4364965/crossing-guard",
    "posted": "",
-   "detail": "Part-Time · $15.00 Hourly",
-   "id": "1490ca419439",
+   "detail": "Hourly · $15.00 Hourly",
+   "id": "c6693bce0a5f",
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Equipment Operator",
@@ -205,7 +205,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Greenskeeper",
@@ -217,7 +217,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Information Systems Specialist I",
@@ -229,7 +229,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "MLK After-School Program Van Driver",
@@ -241,7 +241,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Parks and Recreation Intern",
@@ -253,7 +253,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Telecommunicator - Lateral Transfers",
@@ -265,7 +265,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "WWJ/RIFAC Lifeguard",
@@ -277,7 +277,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Aisles Online Shopper",
@@ -706,7 +706,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Communications Specialist",
@@ -717,7 +717,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Design Engineer, Operator Station",
@@ -728,7 +728,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Engineer, Motor Grader Engine Application / Drivetrain",
@@ -739,7 +739,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Engineer, Software",
@@ -750,7 +750,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Engineering Development Program - Electrification",
@@ -761,7 +761,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Factory Quality Engineer",
@@ -772,7 +772,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "HR Representative",
@@ -783,18 +783,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-04"
-  },
-  {
-   "title": "John Deere Cylinder / Seeding - Mechanical Machine Maintenance",
-   "location": "Moline, Illinois",
-   "url": "https://jobs.deere.com/successfactors/job/Moline-John-Deere-Cylinder-Seeding-Mechanical-Machine-Maintenance-Illi-61265/1451586800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-17",
-   "id": "ede7e9be1bca",
-   "employer": "John Deere",
-   "city": "Moline",
-   "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "John Deere Davenport Works - Production Assembly",
@@ -805,7 +794,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "John Deere Harvester Works - Electrical Machine Maintenance",
@@ -816,7 +805,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "John Deere Research & Development Center - Silvis: Engineering Technician",
@@ -827,7 +816,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Loader Module Hydraulic Design Engineer",
@@ -838,7 +827,18 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
+  },
+  {
+   "title": "North America Compliance Manager",
+   "location": "Moline, Illinois",
+   "url": "https://jobs.deere.com/eightfold/job/Moline-North-America-Compliance-Manager-Illi/1448664000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-05",
+   "id": "530cc99650cb",
+   "employer": "John Deere",
+   "city": "Moline",
+   "source": "rss",
+   "collected": "2026-12-05"
   },
   {
    "title": "Packaging Engineer",
@@ -849,7 +849,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Part Time Student - Global Row Unit - Silvis, IL",
@@ -860,7 +860,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Part Time Student - Industrial Engineering - East Moline, IL",
@@ -871,7 +871,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Part-Time Student - Data Analytics - Moline, IL or Waterloo, IA or Des Moines, IA",
@@ -882,7 +882,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Part-Time Student - Engineering - East Moline, IL",
@@ -893,7 +893,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Part-Time Student - Factory Engineering - East Moline, IL",
@@ -904,7 +904,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Part-Time Student - Factory Engineering - East Moline,IL",
@@ -915,7 +915,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Part-Time Student - Manufacturing Engineer - Moline, IL",
@@ -926,18 +926,18 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Part-Time Student - Test Automation Engineering - Silvis, IL",
    "location": "Silvis, IL, Illinois",
    "url": "https://jobs.deere.com/eightfold/job/Silvis%2C-IL-Part-Time-Student-Test-Automation-Engineering-Silvis%2C-IL-Illi-61244/1448503900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-06",
+   "posted": "2026-12-05",
    "id": "f7aa20adca7c",
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Part-Time Student - Warehouse Health Engineer - Milan, IL",
@@ -948,7 +948,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Product Consultant - Large Earthmoving Products",
@@ -959,7 +959,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Product Consultant - Large Earthmoving Products",
@@ -970,18 +970,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-04"
-  },
-  {
-   "title": "Product Delivery Process Weld Manufacturing Engineer",
-   "location": "EAST MOLINE, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/EAST-MOLINE-Product-Delivery-Process-Weld-Manufacturing-Engineer-Illi-61244-9532/1452786300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-20",
-   "id": "111859c00b22",
-   "employer": "John Deere",
-   "city": "East Moline",
-   "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Product Specialist - Grain Harvesting",
@@ -992,7 +981,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Sales Development Rep",
@@ -1003,7 +992,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Senior Engineer, Product Development",
@@ -1014,7 +1003,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Software Engineer",
@@ -1025,7 +1014,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Software Engineer",
@@ -1036,7 +1025,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Warehouse Operations Supervisor - 2nd Shift",
@@ -1047,7 +1036,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Warehouse Operations Supervisor - 3rd Shift",
@@ -1058,7 +1047,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Weld Manufacturing Engineer- Order Fulfillment Process (OFP)",
@@ -1069,7 +1058,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Weld Manufacturing Engineer- Order Fulfillment Process (OFP)",
@@ -1080,7 +1069,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   },
   {
    "title": "Electrical Engineer",
@@ -1103,7 +1092,7 @@
    "employer": "Scott County",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-04"
+   "collected": "2026-12-05"
   }
  ]
 }
