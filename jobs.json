@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:13:56+00:00",
+ "generated": "2026-12-06T19:14:58+00:00",
  "sources": [
   {
    "employer": "John Deere",
@@ -22,20 +22,20 @@
   {
    "employer": "City of Davenport",
    "careers": "https://www.governmentjobs.com/careers/davenport",
-   "count": 10,
-   "ok": true
+   "count": 0,
+   "ok": false
   },
   {
    "employer": "Scott County",
    "careers": "https://www.governmentjobs.com/careers/scottco",
-   "count": 1,
-   "ok": true
+   "count": 0,
+   "ok": false
   },
   {
    "employer": "City of Rock Island",
    "careers": "https://www.governmentjobs.com/careers/rockisland",
-   "count": 10,
-   "ok": true
+   "count": 0,
+   "ok": false
   }
  ],
  "jobs": [
@@ -706,7 +706,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Communications Specialist",
@@ -717,7 +717,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Design Engineer, Operator Station",
@@ -728,7 +728,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Engineer, Motor Grader Engine Application / Drivetrain",
@@ -739,7 +739,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Engineer, Software",
@@ -750,7 +750,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Engineering Development Program - Electrification",
@@ -761,7 +761,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Factory Quality Engineer",
@@ -772,7 +772,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "HR Representative",
@@ -783,7 +783,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "John Deere Davenport Works - Production Assembly",
@@ -794,7 +794,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "John Deere Harvester Works - Electrical Machine Maintenance",
@@ -805,7 +805,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "John Deere Research & Development Center - Silvis: Engineering Technician",
@@ -816,7 +816,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Loader Module Hydraulic Design Engineer",
@@ -827,7 +827,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "North America Compliance Manager",
@@ -838,7 +838,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Packaging Engineer",
@@ -849,7 +849,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Part Time Student - Global Row Unit - Silvis, IL",
@@ -860,7 +860,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Part Time Student - Industrial Engineering - East Moline, IL",
@@ -871,7 +871,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Part-Time Student - Data Analytics - Moline, IL or Waterloo, IA or Des Moines, IA",
@@ -882,7 +882,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Part-Time Student - Engineering - East Moline, IL",
@@ -893,7 +893,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Part-Time Student - Factory Engineering - East Moline, IL",
@@ -904,7 +904,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Part-Time Student - Factory Engineering - East Moline,IL",
@@ -915,7 +915,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Part-Time Student - Manufacturing Engineer - Moline, IL",
@@ -926,7 +926,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Part-Time Student - Test Automation Engineering - Silvis, IL",
@@ -937,7 +937,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Part-Time Student - Warehouse Health Engineer - Milan, IL",
@@ -948,7 +948,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Product Consultant - Large Earthmoving Products",
@@ -959,7 +959,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Product Consultant - Large Earthmoving Products",
@@ -970,7 +970,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Product Specialist - Grain Harvesting",
@@ -981,7 +981,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Sales Development Rep",
@@ -992,7 +992,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Senior Engineer, Product Development",
@@ -1003,7 +1003,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Software Engineer",
@@ -1014,7 +1014,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Software Engineer",
@@ -1025,7 +1025,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Warehouse Operations Supervisor - 2nd Shift",
@@ -1036,7 +1036,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Warehouse Operations Supervisor - 3rd Shift",
@@ -1047,7 +1047,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Weld Manufacturing Engineer- Order Fulfillment Process (OFP)",
@@ -1058,7 +1058,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Weld Manufacturing Engineer- Order Fulfillment Process (OFP)",
@@ -1069,7 +1069,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-05"
+   "collected": "2026-12-06"
   },
   {
    "title": "Electrical Engineer",
