@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-06T01:30:52.639654+00:00",
+  "updated": "2026-12-06T12:56:57.202561+00:00",
   "items": [
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Galesburg, Sterling girls basketball pick up wins",
+      "summary": "Galesburg girls basketball defeated Moline 72-44. Sterling defeated Alleman 78-41.",
+      "url": "https://www.kwqc.com/2026/12/06/galesburg-sterling-girls-basketball-pick-up-wins/",
+      "time": "7 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//A7EFYA433VDENILH3IEGW3AWZM.jpg?auth=8519b3fa16997e3f33929530b8b5752f130d2073a0d36f073ebc50fe1902c6c8&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Iowa 511 app gets new color code ahead of winter weather",
+      "summary": "DES MOINES, Iowa -- Before winter officially arrives, make sure you have the 511 Iowa App ready to go. The Iowa Department of Transportation recently made an up…",
+      "url": "https://www.ourquadcities.com/news/local-news/iowa-511-app-gets-new-color-code-ahead-of-winter-weather/",
+      "time": "11 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_da635a.png?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Semi stuck on train tracks in Bettendorf",
+      "summary": "A semi truck got stuck on train tracks in Bettendorf Saturday evening causing traffic delays.",
+      "url": "https://www.kwqc.com/2026/12/06/semi-stuck-train-tracks-bettendorf/",
+      "time": "11 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//GBMG77Z6VVD5NAEPB24O25NDPY.jpeg?auth=fd471158b4fcb87196fb904b5849a37c3480e72f01f92ef776ef43bffdfa9aa2&smart=false",
+      "category": ""
+    },
     {
       "source": "WQAD",
       "badge": "8",
@@ -8,7 +41,7 @@
       "headline": "Iowa Army National Guard soldiers recognized for their deployment to Syria",
       "summary": "Soldiers across the state, including in Davenport, were given medals and honors in front of friends and family Saturday morning.",
       "url": "https://www.wqad.com/article/news/national/military-news/iowa-army-national-guard-soldiers-recognized-for-their-deployment-to-syria/526-634fb199-d56a-462a-abce-483ba422db4f",
-      "time": "52 min ago",
+      "time": "12 h ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/c5c3552e-f2b4-4be8-bd61-799be317a6ed/20261206T003453/c5c3552e-f2b4-4be8-bd61-799be317a6ed_750x422.jpg",
       "category": "military-news"
     },
@@ -19,7 +52,7 @@
       "headline": "State wins latest round in litigation with The Satanic Temple",
       "summary": "The State of Iowa has won the latest round in its efforts to block a Satanic organization from staging an event in the Iowa State Capitol Rotunda.",
       "url": "https://www.kwqc.com/2026/12/05/state-wins-latest-round-litigation-with-satanic-temple/",
-      "time": "3 h ago",
+      "time": "15 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//FNMHASXWF5COJM7LLK6GRLVFNE.jpg?auth=9b436de83ac26fad713d28e41c62bb7d6ab431182a1d5288a93a2b3392787d17&smart=false",
       "category": ""
     },
@@ -30,7 +63,7 @@
       "headline": "Scott County facing a lawsuit over recent open records policy change",
       "summary": "A policy enacted in May allows the county to charge for excessive communications or repeat open records request. A lawsuit claims that's illegal.",
       "url": "https://www.wqad.com/article/news/local/scott-county-facing-lawsuit-open-records-policy-change/526-8e536521-cddf-4f6f-a281-bf1575f1c5b2",
-      "time": "19 h ago",
+      "time": "1d ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/07465f52-e94b-4b45-a963-8e7e7cf34a22/20261205T052848/07465f52-e94b-4b45-a963-8e7e7cf34a22_750x422.jpg",
       "category": "local"
     },
@@ -41,7 +74,7 @@
       "headline": "INTERVIEW: Learn about history, traditions  of Hanukkah",
       "summary": "Allan and Jill Ross discuss the history and traditions of Hanukkah, the eight-day observance that started Friday. To hear what they have to say, click on the vi…",
       "url": "https://www.ourquadcities.com/news/local-news/interview-learn-about-history-traditions-of-hanukkah/",
-      "time": "21 h ago",
+      "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2024/12/GettyImages-2172528974.jpg?w=900",
       "category": "Local News"
     },
@@ -52,7 +85,7 @@
       "headline": "Warrants issued for suspect in dog's shooting death in East Moline",
       "summary": "After a dog was found shot and deceased on Tuesday, warrants were issued for a suspect, according to a news release from the East Moline Police Department. Shor…",
       "url": "https://www.ourquadcities.com/news/local-news/warrants-issued-for-suspect-in-dogs-shooting-death-in-east-moline/",
-      "time": "22 h ago",
+      "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Rondale-Gray-Jr.-mug-shot.jpg?w=900",
       "category": "Local News"
     },
@@ -90,17 +123,6 @@
       "category": "Hawkeye Headquarters"
     },
     {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Share Joys brings friendly competition, help for those who need it, at Moline High",
-      "summary": "A holiday tradition at Moline High School brings joy to hundreds of students ... from people stuffing their faces. The 77th annual Share Joys campaign got a boo…",
-      "url": "https://www.ourquadcities.com/news/local-news/share-joys-brings-friendly-competition-help-for-those-who-need-it-at-moline-high/",
-      "time": "1d ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Donut-eating-contest-at-MHS.jpg?w=621",
-      "category": "Local News"
-    },
-    {
       "source": "KWQC TV6",
       "badge": "6",
       "color": "brand",
@@ -109,28 +131,6 @@
       "url": "https://www.kwqc.com/2026/12/04/disney-ice-presents-magic-stars-skates-into-vibrant-arena-this-weekend/",
       "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//VBH4G6YMBVBTNEVAHWAM4ZOXF4.jpg?auth=ceb6ebe804519dddcb42428c591d624403863b3801fee5d3dc23ed43259090ad&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "‘He was the best boy’: 20-year-old wanted after dog shot and killed in East Moline",
-      "summary": "A dog in East Moline was shot and killed on Tuesday.",
-      "url": "https://www.kwqc.com/2026/12/04/18-year-old-wanted-after-dog-shot-killed-east-moline/",
-      "time": "1d ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//PTO5G3TR45BDNDEZRNNTATFGNU.png?auth=972cf8f25d7db80d8f9ff0b8bc0891f112f608f61283f74ece246f4a642c4ff3&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Moline High crowns champions at Share Joys donut-eating contest",
-      "summary": "Moline students raced to see who could eat a dozen donuts the fastest to celebrate over half a century of the Share Joys program.",
-      "url": "https://www.kwqc.com/2026/12/04/moline-high-crowns-champion-share-joy-donut-eating-contest/",
-      "time": "1d ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//IR7T7NHU4VH4ZGRQKHWANWXCVY.jpeg?auth=76dfbdb15d7fe95039e514067c5ed0572042a6e0bae95bb97a656fd33c141c9a&smart=false",
       "category": ""
     }
   ]
