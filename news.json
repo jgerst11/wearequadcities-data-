@@ -1,16 +1,82 @@
 {
-  "updated": "2026-12-06T12:56:57.202561+00:00",
+  "updated": "2026-12-06T22:40:11.337246+00:00",
   "items": [
     {
       "source": "KWQC TV6",
       "badge": "6",
       "color": "brand",
-      "headline": "Galesburg, Sterling girls basketball pick up wins",
-      "summary": "Galesburg girls basketball defeated Moline 72-44. Sterling defeated Alleman 78-41.",
-      "url": "https://www.kwqc.com/2026/12/06/galesburg-sterling-girls-basketball-pick-up-wins/",
-      "time": "7 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//A7EFYA433VDENILH3IEGW3AWZM.jpg?auth=8519b3fa16997e3f33929530b8b5752f130d2073a0d36f073ebc50fe1902c6c8&smart=false",
+      "headline": "Iowa will face Tennessee in first round of College Football Playoff",
+      "summary": "The Iowa Hawkeyes will learn Sunday whether they have been selected for the College Football Playoff and, if so, where they will play.",
+      "url": "https://www.kwqc.com/2026/12/06/iowa-awaits-college-football-playoff-selection/",
+      "time": "5 min ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//L3QRLISJJZBB7BAIKCSSCSSUQI.jpg?auth=b77d6958e439964c5a3bb35cc74a30231e4249eeccadc7405c36f5980fd1bc52&smart=false",
       "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Rock Island man accused of shooting at a vehicle after a fight, police say",
+      "summary": "Watson is being held in the Scott County Jail without bond. He has a preliminary hearing on Dec. 15.",
+      "url": "https://www.kwqc.com/2026/12/06/rock-island-man-accused-shooting-vehicle-after-fight-police-say/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//KX6TKFJMOZG23J7EP3LKNI6WRQ.jpg?auth=670d2ba8cd9e70fb04cfe93420b0931cc5c8d824ddf35f3f889a78607d157b20&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Traffic Alert: Crash blocks both lanes of Route 6",
+      "summary": "A KWQC crew saw multiple emergency vehicles on Route 6, east of Coal Valley.",
+      "url": "https://www.kwqc.com/2026/12/06/traffic-alert-crash-blocks-both-lanes-route-6/",
+      "time": "2 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//ONMQWHAEUNHCBMRRFBTONOAZ4Y.jpg?auth=a053fd976f947be7f939e3cad292b271d3e5b0795a9f3c53ca7c1966c8eaee80&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Iowa Democratic Party Chair Rita Hart announces retirement",
+      "summary": "Rita Hart announced her retirement as Iowa Democratic Party Chair on Saturday.",
+      "url": "https://www.wqad.com/article/news/politics/iowa-democratic-party-chair-rita-hart-announces-retirement/524-a4c1e094-b52c-4ac0-9dea-8575f33c4f37",
+      "time": "2 h ago",
+      "image": "https://media.tegna-media.com/assets/WOI/images/f3e76e70-a043-4014-83f1-608d9d68cc4e/20250821T180702/f3e76e70-a043-4014-83f1-608d9d68cc4e_750x422.jpg",
+      "category": "politics"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Iowa makes College Football Playoff for first time, will play Tennessee in the opening round",
+      "summary": "The Iowa football team is officially in the College Football Playoff for the first time in program history. Iowa earned the 11-seed, and is scheduled to play at…",
+      "url": "https://www.ourquadcities.com/sports/hawkeye-headquarters/iowa-makes-college-football-playoff-for-first-time-will-play-tennessee-in-the-opening-round/",
+      "time": "5 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/GettyImages-2307682445.jpg?w=900",
+      "category": "Hawkeye Headquarters"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Iowa seeded at 11 makes college football playoff for first time in program history",
+      "summary": "After a 10-2 regular season, the Iowa football team is heading to the college football playoff for the first time in program history.",
+      "url": "https://www.kwqc.com/2026/12/06/iowa-seeded-11-makes-college-football-playoff-first-time-program-history/",
+      "time": "5 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//FXH7STMZHJF3BLV453IDOIDNBY.jpg?auth=b433e1808602efbbcebafbf39e7a7b56a835d9258bb7013f61fb30261849d213&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Holiday lights display organizer arrested after battery at Lincoln Park",
+      "summary": "Galesburg police arrested 52-year-old Eric Dooley after a reported battery at Lincoln Park.",
+      "url": "https://www.wqad.com/article/news/crime/holiday-light-display-organizer-arrested-after-battery-at-lincoln-park/526-8cdb7618-0efc-4061-9cf9-fe8088f037fa",
+      "time": "7 h ago",
+      "image": "https://media.tegna-media.com/assets/WNEP/images/b7cea421-f0b2-4db5-8884-a4be5c7dad0d/b7cea421-f0b2-4db5-8884-a4be5c7dad0d_750x422.jpg",
+      "category": "crime"
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -19,20 +85,9 @@
       "headline": "Iowa 511 app gets new color code ahead of winter weather",
       "summary": "DES MOINES, Iowa -- Before winter officially arrives, make sure you have the 511 Iowa App ready to go. The Iowa Department of Transportation recently made an up…",
       "url": "https://www.ourquadcities.com/news/local-news/iowa-511-app-gets-new-color-code-ahead-of-winter-weather/",
-      "time": "11 h ago",
+      "time": "21 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_da635a.png?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Semi stuck on train tracks in Bettendorf",
-      "summary": "A semi truck got stuck on train tracks in Bettendorf Saturday evening causing traffic delays.",
-      "url": "https://www.kwqc.com/2026/12/06/semi-stuck-train-tracks-bettendorf/",
-      "time": "11 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//GBMG77Z6VVD5NAEPB24O25NDPY.jpeg?auth=fd471158b4fcb87196fb904b5849a37c3480e72f01f92ef776ef43bffdfa9aa2&smart=false",
-      "category": ""
     },
     {
       "source": "WQAD",
@@ -41,20 +96,9 @@
       "headline": "Iowa Army National Guard soldiers recognized for their deployment to Syria",
       "summary": "Soldiers across the state, including in Davenport, were given medals and honors in front of friends and family Saturday morning.",
       "url": "https://www.wqad.com/article/news/national/military-news/iowa-army-national-guard-soldiers-recognized-for-their-deployment-to-syria/526-634fb199-d56a-462a-abce-483ba422db4f",
-      "time": "12 h ago",
+      "time": "22 h ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/c5c3552e-f2b4-4be8-bd61-799be317a6ed/20261206T003453/c5c3552e-f2b4-4be8-bd61-799be317a6ed_750x422.jpg",
       "category": "military-news"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "State wins latest round in litigation with The Satanic Temple",
-      "summary": "The State of Iowa has won the latest round in its efforts to block a Satanic organization from staging an event in the Iowa State Capitol Rotunda.",
-      "url": "https://www.kwqc.com/2026/12/05/state-wins-latest-round-litigation-with-satanic-temple/",
-      "time": "15 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//FNMHASXWF5COJM7LLK6GRLVFNE.jpg?auth=9b436de83ac26fad713d28e41c62bb7d6ab431182a1d5288a93a2b3392787d17&smart=false",
-      "category": ""
     },
     {
       "source": "WQAD",
@@ -88,50 +132,6 @@
       "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Rondale-Gray-Jr.-mug-shot.jpg?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Capitol News Illinois seeks more records from DCFS as judge purges initial contempt citation",
-      "summary": "The news organization sought personnel records regarding the care of a teen who died in a foster home.",
-      "url": "https://www.wqad.com/article/news/state/capitol-news-illinois-seeks-more-records-dcfs-judge-purges-initial-contempt-citation/526-50762140-91e9-4236-b1dc-45b1bf46c40f",
-      "time": "1d ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/a8ab71b4-b3d8-4d3e-a931-cca52dace824/20261205T005654/a8ab71b4-b3d8-4d3e-a931-cca52dace824_750x422.jpg",
-      "category": "state"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Home for Good Act, which would assist those leaving prison, stalls in veto session",
-      "summary": "The bill that would provide housing, case management and reentry navigation may return in January's lame duck session.",
-      "url": "https://www.wqad.com/article/news/politics/illinois-politics/home-for-good-act-assist-leaving-prison-stalls-veto-session-capitol-news-illinois/526-edbbcd8c-4311-4ba0-a44f-d9b2419002bc",
-      "time": "1d ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/ab93f95d-1b8c-4e20-a1c0-5a3ffee9a75d/20261205T005222/ab93f95d-1b8c-4e20-a1c0-5a3ffee9a75d_750x422.jpg",
-      "category": "illinois-politics"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Cam Buffington's journey to Hawkeye stardom from Winfield, Iowa",
-      "summary": "It's 3:35 p.m., right when all the students are let out at the Winfield-Mt. Union middle school-high school combined building. I walked through the crowd while …",
-      "url": "https://www.ourquadcities.com/sports/hawkeye-headquarters/cam-buffingtons-journey-to-hawkeye-stardom-from-winfield-iowa/",
-      "time": "1d ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/Hawkeye-football-remains-focused-while-potential-for-truly-special-season-lingers.jpg?w=900",
-      "category": "Hawkeye Headquarters"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "‘Disney On Ice presents Magic in the Stars’ skates into Vibrant Arena this weekend",
-      "summary": "Disney On Ice presents Magic in the Stars” featuring characters from hit Disney and Pixar films to Moline’s Vibrant Arena for seven performances Dec. 3–6.",
-      "url": "https://www.kwqc.com/2026/12/04/disney-ice-presents-magic-stars-skates-into-vibrant-arena-this-weekend/",
-      "time": "1d ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//VBH4G6YMBVBTNEVAHWAM4ZOXF4.jpg?auth=ceb6ebe804519dddcb42428c591d624403863b3801fee5d3dc23ed43259090ad&smart=false",
-      "category": ""
     }
   ]
 }
