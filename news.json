@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-05T16:51:50.389521+00:00",
+  "updated": "2026-12-06T01:30:52.639654+00:00",
   "items": [
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Iowa Army National Guard soldiers recognized for their deployment to Syria",
+      "summary": "Soldiers across the state, including in Davenport, were given medals and honors in front of friends and family Saturday morning.",
+      "url": "https://www.wqad.com/article/news/national/military-news/iowa-army-national-guard-soldiers-recognized-for-their-deployment-to-syria/526-634fb199-d56a-462a-abce-483ba422db4f",
+      "time": "52 min ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/c5c3552e-f2b4-4be8-bd61-799be317a6ed/20261206T003453/c5c3552e-f2b4-4be8-bd61-799be317a6ed_750x422.jpg",
+      "category": "military-news"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "State wins latest round in litigation with The Satanic Temple",
+      "summary": "The State of Iowa has won the latest round in its efforts to block a Satanic organization from staging an event in the Iowa State Capitol Rotunda.",
+      "url": "https://www.kwqc.com/2026/12/05/state-wins-latest-round-litigation-with-satanic-temple/",
+      "time": "3 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//FNMHASXWF5COJM7LLK6GRLVFNE.jpg?auth=9b436de83ac26fad713d28e41c62bb7d6ab431182a1d5288a93a2b3392787d17&smart=false",
+      "category": ""
+    },
     {
       "source": "WQAD",
       "badge": "8",
@@ -8,7 +30,7 @@
       "headline": "Scott County facing a lawsuit over recent open records policy change",
       "summary": "A policy enacted in May allows the county to charge for excessive communications or repeat open records request. A lawsuit claims that's illegal.",
       "url": "https://www.wqad.com/article/news/local/scott-county-facing-lawsuit-open-records-policy-change/526-8e536521-cddf-4f6f-a281-bf1575f1c5b2",
-      "time": "11 h ago",
+      "time": "19 h ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/07465f52-e94b-4b45-a963-8e7e7cf34a22/20261205T052848/07465f52-e94b-4b45-a963-8e7e7cf34a22_750x422.jpg",
       "category": "local"
     },
@@ -19,7 +41,7 @@
       "headline": "INTERVIEW: Learn about history, traditions  of Hanukkah",
       "summary": "Allan and Jill Ross discuss the history and traditions of Hanukkah, the eight-day observance that started Friday. To hear what they have to say, click on the vi…",
       "url": "https://www.ourquadcities.com/news/local-news/interview-learn-about-history-traditions-of-hanukkah/",
-      "time": "12 h ago",
+      "time": "21 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2024/12/GettyImages-2172528974.jpg?w=900",
       "category": "Local News"
     },
@@ -30,7 +52,7 @@
       "headline": "Warrants issued for suspect in dog's shooting death in East Moline",
       "summary": "After a dog was found shot and deceased on Tuesday, warrants were issued for a suspect, according to a news release from the East Moline Police Department. Shor…",
       "url": "https://www.ourquadcities.com/news/local-news/warrants-issued-for-suspect-in-dogs-shooting-death-in-east-moline/",
-      "time": "13 h ago",
+      "time": "22 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Rondale-Gray-Jr.-mug-shot.jpg?w=900",
       "category": "Local News"
     },
@@ -41,7 +63,7 @@
       "headline": "Capitol News Illinois seeks more records from DCFS as judge purges initial contempt citation",
       "summary": "The news organization sought personnel records regarding the care of a teen who died in a foster home.",
       "url": "https://www.wqad.com/article/news/state/capitol-news-illinois-seeks-more-records-dcfs-judge-purges-initial-contempt-citation/526-50762140-91e9-4236-b1dc-45b1bf46c40f",
-      "time": "15 h ago",
+      "time": "1d ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/a8ab71b4-b3d8-4d3e-a931-cca52dace824/20261205T005654/a8ab71b4-b3d8-4d3e-a931-cca52dace824_750x422.jpg",
       "category": "state"
     },
@@ -52,20 +74,9 @@
       "headline": "Home for Good Act, which would assist those leaving prison, stalls in veto session",
       "summary": "The bill that would provide housing, case management and reentry navigation may return in January's lame duck session.",
       "url": "https://www.wqad.com/article/news/politics/illinois-politics/home-for-good-act-assist-leaving-prison-stalls-veto-session-capitol-news-illinois/526-edbbcd8c-4311-4ba0-a44f-d9b2419002bc",
-      "time": "15 h ago",
+      "time": "1d ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/ab93f95d-1b8c-4e20-a1c0-5a3ffee9a75d/20261205T005222/ab93f95d-1b8c-4e20-a1c0-5a3ffee9a75d_750x422.jpg",
       "category": "illinois-politics"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Galesburg to light 1,000th tree planted through Project 350",
-      "summary": "In 2022, the city set a goal to plant 350 trees in 5 years. On Sunday, Dec. 6, you can celebrate as they light up the 1,000th tree planted since then.",
-      "url": "https://www.wqad.com/article/news/local/the-current/galesburg-project-350-1000-tree-planted-light-christmas-ceremony-santa-volunteers-emerald-ash-borer/526-206f715d-52de-4163-90b1-ce153b92810b",
-      "time": "16 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/ca6e8023-bb8b-4c22-9488-00c44f89d583/20261205T001030/ca6e8023-bb8b-4c22-9488-00c44f89d583_750x422.jpg",
-      "category": "the-current"
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -74,7 +85,7 @@
       "headline": "Cam Buffington's journey to Hawkeye stardom from Winfield, Iowa",
       "summary": "It's 3:35 p.m., right when all the students are let out at the Winfield-Mt. Union middle school-high school combined building. I walked through the crowd while …",
       "url": "https://www.ourquadcities.com/sports/hawkeye-headquarters/cam-buffingtons-journey-to-hawkeye-stardom-from-winfield-iowa/",
-      "time": "16 h ago",
+      "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/Hawkeye-football-remains-focused-while-potential-for-truly-special-season-lingers.jpg?w=900",
       "category": "Hawkeye Headquarters"
     },
@@ -85,7 +96,7 @@
       "headline": "Share Joys brings friendly competition, help for those who need it, at Moline High",
       "summary": "A holiday tradition at Moline High School brings joy to hundreds of students ... from people stuffing their faces. The 77th annual Share Joys campaign got a boo…",
       "url": "https://www.ourquadcities.com/news/local-news/share-joys-brings-friendly-competition-help-for-those-who-need-it-at-moline-high/",
-      "time": "16 h ago",
+      "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Donut-eating-contest-at-MHS.jpg?w=621",
       "category": "Local News"
     },
@@ -96,7 +107,7 @@
       "headline": "‘Disney On Ice presents Magic in the Stars’ skates into Vibrant Arena this weekend",
       "summary": "Disney On Ice presents Magic in the Stars” featuring characters from hit Disney and Pixar films to Moline’s Vibrant Arena for seven performances Dec. 3–6.",
       "url": "https://www.kwqc.com/2026/12/04/disney-ice-presents-magic-stars-skates-into-vibrant-arena-this-weekend/",
-      "time": "18 h ago",
+      "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//VBH4G6YMBVBTNEVAHWAM4ZOXF4.jpg?auth=ceb6ebe804519dddcb42428c591d624403863b3801fee5d3dc23ed43259090ad&smart=false",
       "category": ""
     },
@@ -107,7 +118,7 @@
       "headline": "‘He was the best boy’: 20-year-old wanted after dog shot and killed in East Moline",
       "summary": "A dog in East Moline was shot and killed on Tuesday.",
       "url": "https://www.kwqc.com/2026/12/04/18-year-old-wanted-after-dog-shot-killed-east-moline/",
-      "time": "20 h ago",
+      "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//PTO5G3TR45BDNDEZRNNTATFGNU.png?auth=972cf8f25d7db80d8f9ff0b8bc0891f112f608f61283f74ece246f4a642c4ff3&smart=false",
       "category": ""
     },
@@ -118,19 +129,8 @@
       "headline": "Moline High crowns champions at Share Joys donut-eating contest",
       "summary": "Moline students raced to see who could eat a dozen donuts the fastest to celebrate over half a century of the Share Joys program.",
       "url": "https://www.kwqc.com/2026/12/04/moline-high-crowns-champion-share-joy-donut-eating-contest/",
-      "time": "20 h ago",
+      "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//IR7T7NHU4VH4ZGRQKHWANWXCVY.jpeg?auth=76dfbdb15d7fe95039e514067c5ed0572042a6e0bae95bb97a656fd33c141c9a&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Here’s what happens when you don’t properly water your Christmas tree",
-      "summary": "Fire crews on Arsenal Island put two real trees to the test on Friday to show why it is important to properly water your Christmas tree.",
-      "url": "https://www.kwqc.com/2026/12/04/heres-what-happens-when-you-dont-properly-water-your-christmas-tree/",
-      "time": "20 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//SLZE77I63NDGHGIIL4SOCSM4FI.png?auth=3e1e689294002486075a07fc7498abbc352e085089d4ecea893053351951e6fe&smart=false",
       "category": ""
     }
   ]
