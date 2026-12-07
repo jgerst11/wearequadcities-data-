@@ -1,38 +1,93 @@
 {
-  "updated": "2026-12-06T22:40:11.337246+00:00",
+  "updated": "2026-12-07T06:45:44.342925+00:00",
   "items": [
     {
       "source": "KWQC TV6",
       "badge": "6",
       "color": "brand",
-      "headline": "Iowa will face Tennessee in first round of College Football Playoff",
-      "summary": "The Iowa Hawkeyes will learn Sunday whether they have been selected for the College Football Playoff and, if so, where they will play.",
-      "url": "https://www.kwqc.com/2026/12/06/iowa-awaits-college-football-playoff-selection/",
-      "time": "5 min ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//L3QRLISJJZBB7BAIKCSSCSSUQI.jpg?auth=b77d6958e439964c5a3bb35cc74a30231e4249eeccadc7405c36f5980fd1bc52&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Rock Island man accused of shooting at a vehicle after a fight, police say",
-      "summary": "Watson is being held in the Scott County Jail without bond. He has a preliminary hearing on Dec. 15.",
-      "url": "https://www.kwqc.com/2026/12/06/rock-island-man-accused-shooting-vehicle-after-fight-police-say/",
+      "headline": "Iowa State heading to the Liberty Bowl facing LSU",
+      "summary": "The Iowa State Cyclones are heading to the Liberty Bowl in Memphis, Tennessee to take on the LSU Tigers.",
+      "url": "https://www.kwqc.com/2026/12/07/iowa-state-heading-liberty-bowl-facing-lsu/",
       "time": "1 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//KX6TKFJMOZG23J7EP3LKNI6WRQ.jpg?auth=670d2ba8cd9e70fb04cfe93420b0931cc5c8d824ddf35f3f889a78607d157b20&smart=false",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//QFGKUIYMTFENVPXGR4WDZLQN2U.jpg?auth=5c17d208a365a58a582faab502e5802f34fcf94be7979d67fdc1609a5d4d4e65&smart=false",
       "category": ""
     },
     {
       "source": "KWQC TV6",
       "badge": "6",
       "color": "brand",
-      "headline": "Traffic Alert: Crash blocks both lanes of Route 6",
-      "summary": "A KWQC crew saw multiple emergency vehicles on Route 6, east of Coal Valley.",
-      "url": "https://www.kwqc.com/2026/12/06/traffic-alert-crash-blocks-both-lanes-route-6/",
-      "time": "2 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//ONMQWHAEUNHCBMRRFBTONOAZ4Y.jpg?auth=a053fd976f947be7f939e3cad292b271d3e5b0795a9f3c53ca7c1966c8eaee80&smart=false",
+      "headline": "Illinois will face UNC in Duke’s Mayo Bowl",
+      "summary": "The Illinois Fighting Illini are headed to the Duke’s Mayo Bowl in Charlotte, North Carolina to take on North Carolina.",
+      "url": "https://www.kwqc.com/2026/12/07/illinois-will-face-unc-dukes-mayo-bowl/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//TGMOC7AQUNGKTLCU3Y4I2MVWEU.jpg?auth=b5bacb12505448f8023a66a6c67c9d475bc2139a1e2135aecba475a8ceb09c58&smart=false",
       "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Suspect arrested after reports of shots fired in Davenport",
+      "summary": "One person was arrested after several shots were fired at an occupied vehicle Sunday morning.",
+      "url": "https://www.wqad.com/article/news/local/suspect-arrested-after-shots-fired-in-davenport/526-d56090ae-0bb7-4c95-82ff-7667c015326f",
+      "time": "2 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/b05d4880-2e86-4af1-a82a-2a76b495ace9/20260810T145310/b05d4880-2e86-4af1-a82a-2a76b495ace9_750x422.jpg",
+      "category": "local"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "New Year’s: Sharing traditions and looking back at this year",
+      "summary": "On this episode of Real Conversations in the QC the cast gets ready for the new year.",
+      "url": "https://www.kwqc.com/2026/12/07/new-years-sharing-traditions-looking-back-this-year/",
+      "time": "2 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//VWTE2LM2BFGJ5DN7VMQLPAXHB4.png?auth=2654451f8e5999cf478bcc6ef1d1e9d484bc7a72d67788410b7b63059a591d1d&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Davenport woman faces 11 charges after April car thefts, burglaries: Records",
+      "summary": "An 18-year-old Davenport woman was in custody Sunday night in connection with an April incident involving stolen vehicles and vehicle burglaries, according to S…",
+      "url": "https://www.ourquadcities.com/news/local-news/davenport-woman-faces-11-charges-after-april-car-thefts-burglaries-records/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Mariona-Morgan-mug-shot.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "2 Davenport men accused of trying to rob the Scott Co. Electronics Recovery Center",
+      "summary": "Two Davenport men are accused of trying to rob the Waste Commission of Scott County’s Electronics Recovery Center Sunday.",
+      "url": "https://www.kwqc.com/2026/12/07/2-davenport-men-accused-trying-rob-scott-co-electronics-recovery-center/",
+      "time": "4 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//FC67PCQYQNDDDI2UVVO5Z5E73Y.jpg?auth=79e92038ad2f84fd8bb4ebec42ad1472012b9537b4ee69f61501496e928da36d&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Holiday lights display organizer arrested after battery at Lincoln Park",
+      "summary": "Galesburg police arrested 52-year-old Eric Dooley after a reported battery at Lincoln Park.",
+      "url": "https://www.wqad.com/article/news/crime/holiday-light-display-organizer-arrested-after-battery-at-lincoln-park/526-8cdb7618-0efc-4061-9cf9-fe8088f037fa",
+      "time": "6 h ago",
+      "image": "https://media.tegna-media.com/assets/WNEP/images/b7cea421-f0b2-4db5-8884-a4be5c7dad0d/b7cea421-f0b2-4db5-8884-a4be5c7dad0d_750x422.jpg",
+      "category": "crime"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Iowa earns first playoff berth, faces Tennessee in first round",
+      "summary": "Iowa is heading to the college football playoffs for the first time, earning the No. 11 seed and a first-round matchup at Tennessee.",
+      "url": "https://www.wqad.com/article/news/state/iowa-earns-first-cfp-berth/526-a77ffb91-694a-40ce-8fb1-3d0113b0a5bd",
+      "time": "6 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/568f40a9-bbeb-4635-bd2e-29e8c97467cb/20261004T041528/568f40a9-bbeb-4635-bd2e-29e8c97467cb_750x422.jpg",
+      "category": "state"
     },
     {
       "source": "WQAD",
@@ -41,7 +96,7 @@
       "headline": "Iowa Democratic Party Chair Rita Hart announces retirement",
       "summary": "Rita Hart announced her retirement as Iowa Democratic Party Chair on Saturday.",
       "url": "https://www.wqad.com/article/news/politics/iowa-democratic-party-chair-rita-hart-announces-retirement/524-a4c1e094-b52c-4ac0-9dea-8575f33c4f37",
-      "time": "2 h ago",
+      "time": "10 h ago",
       "image": "https://media.tegna-media.com/assets/WOI/images/f3e76e70-a043-4014-83f1-608d9d68cc4e/20250821T180702/f3e76e70-a043-4014-83f1-608d9d68cc4e_750x422.jpg",
       "category": "politics"
     },
@@ -52,31 +107,9 @@
       "headline": "Iowa makes College Football Playoff for first time, will play Tennessee in the opening round",
       "summary": "The Iowa football team is officially in the College Football Playoff for the first time in program history. Iowa earned the 11-seed, and is scheduled to play at…",
       "url": "https://www.ourquadcities.com/sports/hawkeye-headquarters/iowa-makes-college-football-playoff-for-first-time-will-play-tennessee-in-the-opening-round/",
-      "time": "5 h ago",
+      "time": "13 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/GettyImages-2307682445.jpg?w=900",
       "category": "Hawkeye Headquarters"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Iowa seeded at 11 makes college football playoff for first time in program history",
-      "summary": "After a 10-2 regular season, the Iowa football team is heading to the college football playoff for the first time in program history.",
-      "url": "https://www.kwqc.com/2026/12/06/iowa-seeded-11-makes-college-football-playoff-first-time-program-history/",
-      "time": "5 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//FXH7STMZHJF3BLV453IDOIDNBY.jpg?auth=b433e1808602efbbcebafbf39e7a7b56a835d9258bb7013f61fb30261849d213&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Holiday lights display organizer arrested after battery at Lincoln Park",
-      "summary": "Galesburg police arrested 52-year-old Eric Dooley after a reported battery at Lincoln Park.",
-      "url": "https://www.wqad.com/article/news/crime/holiday-light-display-organizer-arrested-after-battery-at-lincoln-park/526-8cdb7618-0efc-4061-9cf9-fe8088f037fa",
-      "time": "7 h ago",
-      "image": "https://media.tegna-media.com/assets/WNEP/images/b7cea421-f0b2-4db5-8884-a4be5c7dad0d/b7cea421-f0b2-4db5-8884-a4be5c7dad0d_750x422.jpg",
-      "category": "crime"
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -85,31 +118,9 @@
       "headline": "Iowa 511 app gets new color code ahead of winter weather",
       "summary": "DES MOINES, Iowa -- Before winter officially arrives, make sure you have the 511 Iowa App ready to go. The Iowa Department of Transportation recently made an up…",
       "url": "https://www.ourquadcities.com/news/local-news/iowa-511-app-gets-new-color-code-ahead-of-winter-weather/",
-      "time": "21 h ago",
+      "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/image_da635a.png?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Iowa Army National Guard soldiers recognized for their deployment to Syria",
-      "summary": "Soldiers across the state, including in Davenport, were given medals and honors in front of friends and family Saturday morning.",
-      "url": "https://www.wqad.com/article/news/national/military-news/iowa-army-national-guard-soldiers-recognized-for-their-deployment-to-syria/526-634fb199-d56a-462a-abce-483ba422db4f",
-      "time": "22 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/c5c3552e-f2b4-4be8-bd61-799be317a6ed/20261206T003453/c5c3552e-f2b4-4be8-bd61-799be317a6ed_750x422.jpg",
-      "category": "military-news"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Scott County facing a lawsuit over recent open records policy change",
-      "summary": "A policy enacted in May allows the county to charge for excessive communications or repeat open records request. A lawsuit claims that's illegal.",
-      "url": "https://www.wqad.com/article/news/local/scott-county-facing-lawsuit-open-records-policy-change/526-8e536521-cddf-4f6f-a281-bf1575f1c5b2",
-      "time": "1d ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/07465f52-e94b-4b45-a963-8e7e7cf34a22/20261205T052848/07465f52-e94b-4b45-a963-8e7e7cf34a22_750x422.jpg",
-      "category": "local"
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -118,19 +129,8 @@
       "headline": "INTERVIEW: Learn about history, traditions  of Hanukkah",
       "summary": "Allan and Jill Ross discuss the history and traditions of Hanukkah, the eight-day observance that started Friday. To hear what they have to say, click on the vi…",
       "url": "https://www.ourquadcities.com/news/local-news/interview-learn-about-history-traditions-of-hanukkah/",
-      "time": "1d ago",
+      "time": "2d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2024/12/GettyImages-2172528974.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Warrants issued for suspect in dog's shooting death in East Moline",
-      "summary": "After a dog was found shot and deceased on Tuesday, warrants were issued for a suspect, according to a news release from the East Moline Police Department. Shor…",
-      "url": "https://www.ourquadcities.com/news/local-news/warrants-issued-for-suspect-in-dogs-shooting-death-in-east-moline/",
-      "time": "1d ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Rondale-Gray-Jr.-mug-shot.jpg?w=900",
       "category": "Local News"
     }
   ]
