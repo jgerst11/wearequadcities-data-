@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-08T00:28:36+00:00",
+ "generated": "2026-12-08T22:20:33+00:00",
  "sources": [
   {
    "employer": "John Deere",
    "careers": "https://jobs.deere.com/",
-   "count": 38,
+   "count": 36,
    "ok": true
   },
   {
@@ -28,7 +28,7 @@
   {
    "employer": "Scott County",
    "careers": "https://www.governmentjobs.com/careers/scottco",
-   "count": 1,
+   "count": 2,
    "ok": true
   },
   {
@@ -786,24 +786,13 @@
    "collected": "2026-12-08"
   },
   {
-   "title": "Enterprise Employee Development Lead",
-   "location": "Moline, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/Moline-Enterprise-Employee-Development-Lead-Illi-61265-8098/1456539100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-07",
-   "id": "27c4a9b09b77",
+   "title": "Instructor",
+   "location": "Davenport, Iowa",
+   "url": "https://jobs.deere.com/eightfold/job/Davenport-Instructor-Iowa-52807-3299/1456853300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-08",
+   "id": "e4cf650ba073",
    "employer": "John Deere",
-   "city": "Moline",
-   "source": "rss",
-   "collected": "2026-12-08"
-  },
-  {
-   "title": "HR Representative",
-   "location": "Moline, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/Moline-HR-Representative-Illi-61265-8098/1454435200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-30",
-   "id": "2c0dbbe0b039",
-   "employer": "John Deere",
-   "city": "Moline",
+   "city": "Davenport",
    "source": "rss",
    "collected": "2026-12-08"
   },
@@ -819,17 +808,6 @@
    "collected": "2026-12-08"
   },
   {
-   "title": "John Deere Davenport Works - Production Assembly",
-   "location": "Davenport, Iowa",
-   "url": "https://jobs.deere.com/successfactors/job/Davenport-John-Deere-Davenport-Works-Production-Assembly-Iowa-52807/1442769000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-20",
-   "id": "ae071683182a",
-   "employer": "John Deere",
-   "city": "Davenport",
-   "source": "rss",
-   "collected": "2026-12-08"
-  },
-  {
    "title": "John Deere Harvester Works - Electrical Machine Maintenance",
    "location": "East Moline, Illinois",
    "url": "https://jobs.deere.com/successfactors/job/East-Moline-John-Deere-Harvester-Works-Electrical-Machine-Maintenance-Illi-61244/1433994100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -841,10 +819,21 @@
    "collected": "2026-12-08"
   },
   {
+   "title": "John Deere Harvester Works - Production Assembly",
+   "location": "East Moline, Illinois",
+   "url": "https://jobs.deere.com/successfactors/job/East-Moline-John-Deere-Harvester-Works-Production-Assembly-Illi-61244/1440009500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-08",
+   "id": "4dfe84ee33e1",
+   "employer": "John Deere",
+   "city": "East Moline",
+   "source": "rss",
+   "collected": "2026-12-08"
+  },
+  {
    "title": "John Deere Research & Development Center - Silvis: Engineering Technician",
    "location": "East Moline, Illinois",
    "url": "https://jobs.deere.com/successfactors/job/East-Moline-John-Deere-Research-&-Development-Center-Silvis-Engineering-Technician-Illi-61244/1419734500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-09",
+   "posted": "2026-12-08",
    "id": "1fdc4e176889",
    "employer": "John Deere",
    "city": "East Moline",
@@ -962,17 +951,6 @@
    "collected": "2026-12-08"
   },
   {
-   "title": "Part-Time Student - Factory Engineering - East Moline,IL",
-   "location": "East Moline, IL, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/East-Moline%2C-IL-Part-Time-Student-Factory-Engineering-East-Moline%2CIL-Illi-61265/1432677900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-19",
-   "id": "14b662351ee7",
-   "employer": "John Deere",
-   "city": "East Moline",
-   "source": "rss",
-   "collected": "2026-12-08"
-  },
-  {
    "title": "Part-Time Student - Manufacturing Engineer - Moline, IL",
    "location": "Moline, Illinois",
    "url": "https://jobs.deere.com/eightfold/job/Moline-Part-Time-Student-Manufacturing-Engineer-Moline%2C-IL-Illi-61265/1437926700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -980,6 +958,17 @@
    "id": "d220177a4f4f",
    "employer": "John Deere",
    "city": "Moline",
+   "source": "rss",
+   "collected": "2026-12-08"
+  },
+  {
+   "title": "Part-Time Student - Packaging Operations - Milan, IL",
+   "location": "MILAN, Illinois",
+   "url": "https://jobs.deere.com/eightfold/job/MILAN-Part-Time-Student-Packaging-Operations-Milan%2C-IL-Illi-61264-2608/1456749600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-08",
+   "id": "517a5181cffe",
+   "employer": "John Deere",
+   "city": "Milan",
    "source": "rss",
    "collected": "2026-12-08"
   },
@@ -1013,17 +1002,6 @@
    "id": "05767dc7ac25",
    "employer": "John Deere",
    "city": "Moline",
-   "source": "rss",
-   "collected": "2026-12-08"
-  },
-  {
-   "title": "Product Specialist - Grain Harvesting",
-   "location": "East Moline, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/East-Moline-Product-Specialist-Grain-Harvesting-Illi-61244/1455569800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-03",
-   "id": "409c2c4985af",
-   "employer": "John Deere",
-   "city": "East Moline",
    "source": "rss",
    "collected": "2026-12-08"
   },
@@ -1133,6 +1111,18 @@
    "posted": "",
    "detail": "Full-time · $88,358.40–$102,481.60 Annually",
    "id": "0452bb073190",
+   "employer": "Scott County",
+   "city": "Davenport",
+   "source": "neogov",
+   "collected": "2026-12-08"
+  },
+  {
+   "title": "Corrections Officer",
+   "location": "Davenport, IA",
+   "url": "https://www.governmentjobs.com/careers/scottco/jobs/5572733/corrections-officer",
+   "posted": "",
+   "detail": "Full-time · $54,225.60–$77,168.00 Annually",
+   "id": "82a8c0f4f3fb",
    "employer": "Scott County",
    "city": "Davenport",
    "source": "neogov",
