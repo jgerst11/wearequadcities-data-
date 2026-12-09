@@ -1,38 +1,115 @@
 {
-  "updated": "2026-12-08T23:13:36.555976+00:00",
+  "updated": "2026-12-09T10:07:15.300077+00:00",
   "items": [
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Amazing stretch of above average highs continues in the Quad Cities",
+      "summary": "We've been above normal for about 85% of our days since early October! And this stretch continues this week. We'll see highs in the 40s and 50s for now, as the …",
+      "url": "https://www.ourquadcities.com/news/local-news/amazing-stretch-of-above-average-highs-continues-in-the-quad-cities/",
+      "time": "5 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/05/warm-weather-GENERIC.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Muscatine city leaders hear plan for mall redevelopment",
+      "summary": "A developer who wants to revitalize the Muscatine Mall brought his plans to the Muscatine City Council on Tuesday night. The mall has been around for 55 years, …",
+      "url": "https://www.ourquadcities.com/news/local-news/muscatine-city-leaders-hear-plan-for-mall-redevelopment/",
+      "time": "5 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/mall.jpg?w=900",
+      "category": "Local News"
+    },
     {
       "source": "WQAD",
       "badge": "8",
       "color": "slate",
-      "headline": "Iowa HHS identifies potential measles exposure site in Keokuk",
-      "summary": "According to the latest HHS data, there have been 90 confirmed measles cases across Iowa so far in 2026. 88 of the patients were unvaccinated.",
-      "url": "https://www.wqad.com/article/news/health/iowa-potential-measles-exposure-keokuk/526-b224791b-34b5-4f77-ab7e-c59257a65f6c",
-      "time": "10 min ago",
-      "image": "https://media.tegna-media.com/assets/KYTX/images/2f99cadc-e0ec-403e-bbf2-b197b8115040/20261124T233335/2f99cadc-e0ec-403e-bbf2-b197b8115040_750x422.jpg",
-      "category": "health"
+      "headline": "Developer proposes big box transformation of the Muscatine Mall",
+      "summary": "Dallas-based Reserve Development plans to convert the mall into a row of national retailers centered on a plaza.",
+      "url": "https://www.wqad.com/article/news/local/muscatine-mall-big-box-transformation-developer-proposal/526-530fcb83-d437-4141-95ee-fea4d6858465",
+      "time": "5 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/1bee162b-0f48-4f10-bf38-98243f13db22/20261209T040504/1bee162b-0f48-4f10-bf38-98243f13db22_750x422.jpg",
+      "category": "local"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "City of Eldridge suing volunteer fire company for control of assets and equipment",
+      "summary": "The lawsuit alleges the EVFC has refused to cooperate with the transition to a city-run department and is preventing the city's access to equipment and funds.",
+      "url": "https://www.wqad.com/article/news/local/public-safety/eldridge-suing-volunteer-fire-company-control-assets/526-584f3ee0-d091-442a-a385-ed3db24b204d",
+      "time": "5 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/07a467c5-8019-4528-845b-6e5c9cb18a2a/20260818T041358/07a467c5-8019-4528-845b-6e5c9cb18a2a_750x422.jpg",
+      "category": "public-safety"
     },
     {
       "source": "KWQC TV6",
       "badge": "6",
       "color": "brand",
-      "headline": "Iowa health officials identify new potential measles exposure location",
-      "summary": "The Iowa Department of Health and Human Services (HHS) was notified by Missouri officials that a Missouri resident traveled to Iowa while contagious with measle…",
-      "url": "https://www.kwqc.com/2026/12/08/iowa-health-officials-identify-new-potential-measles-exposure-location/",
-      "time": "12 min ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//JOGTRR7OIBGXZMNMY4CDTI64FA.png?auth=fb0b5e54d03dc1d18b2bbd9f07dddb7b8c93e5b4725341ce794ff9231eff303b&smart=false",
+      "headline": "From CPR to career paths: Davenport workshop introduces girls to cardiology",
+      "summary": "High school girls meet cardiology staff from several hospital systems and can sign up for job shadowing",
+      "url": "https://www.kwqc.com/2026/12/09/cpr-career-paths-davenport-workshop-introduces-girls-cardiology/",
+      "time": "6 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//OT4XVAXHSJBFZBPX67CI7EWEA4.png?auth=55aa24a246d185653e7abf525baf728e603e81ee65f845d49f4a9e5b7165ee87&smart=false",
       "category": ""
     },
     {
       "source": "WQAD",
       "badge": "8",
       "color": "slate",
-      "headline": "WQAD's new weekday evening anchor, Emma'le Maas, returning home to the Quad Cities",
-      "summary": "Born and raised in the QCA, Maas graduated from Davenport West, attended Northern Iowa and started her journalism career at KWWL. She's thrilled to be back home…",
-      "url": "https://www.wqad.com/article/about-us/wqad-channel-8-new-anchor-emmale-maas-quad-cities-native/526-3bb11606-0e82-4d90-9cb8-d22677318db8",
-      "time": "15 min ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/f60a5003-0d26-4632-b0ef-d4ae47de4007/20261205T012414/f60a5003-0d26-4632-b0ef-d4ae47de4007_750x422.jpg",
-      "category": "about-us"
+      "headline": "John Deere Classic to be part of PGA Tour Challenger Series in 2028",
+      "summary": "The tournament will be one of seven PGA Tour Challenger Series events with national network TV coverage.",
+      "url": "https://www.wqad.com/article/sports/john-deere-classic/john-deere-classic-to-be-part-of-pga-tour-challenger-series-in-2028/526-bff7e528-3a19-4cb5-9898-3cb59a52f124",
+      "time": "8 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/c64ad706-7c07-44a6-ac66-4594cb5d5b99/20260709T194019/c64ad706-7c07-44a6-ac66-4594cb5d5b99_750x422.jpg",
+      "category": "john-deere-classic"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Tourism leader, X-Golf see opportunity in John Deere Classic’s next chapter",
+      "summary": "As the John Deere Classic joins the PGA Tour’s Challenger Series in 2028, local leaders see a chance to boost tourism.",
+      "url": "https://www.wqad.com/article/sports/john-deere-classic/john-deere-classic-challenger-series-pga-tour-local-tourism-impact-quad-cities/526-0d5195a9-44b5-43e4-a190-b1af88875149",
+      "time": "8 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/68e162fb-dcf7-441d-9a94-e72d850f2987/20261209T004526/68e162fb-dcf7-441d-9a94-e72d850f2987_750x422.jpg",
+      "category": "john-deere-classic"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Private igloos, 400,000 lights highlight 10th season of ‘Winter Nights, Winter Lights’",
+      "summary": "Quad City Botanical Center’s Winter Nights Winter Lights features more than 400,000 indoor and outdoor lights, private igloo rentals and themed nights  through …",
+      "url": "https://www.kwqc.com/2026/12/09/private-igloos-400000-lights-highlight-10th-season-winter-nights-winter-lights/",
+      "time": "8 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//LMEIONUGN5FF3MKDMNWVBU6C3Q.jpg?auth=3cea40a7a7d404e4cb513a4a588f0970ee2cd78922fd95eeccb8fef86aa27614&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Quad Cities golfers react to John Deere Classic change, welcome warm weather",
+      "summary": "Golfers react  to the John Deere Classic change as well as the unusually warm temps.",
+      "url": "https://www.kwqc.com/2026/12/09/quad-cities-golfers-react-john-deere-classic-change-welcome-warm-weather/",
+      "time": "9 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//RLCT4R342JABZK3SX4M6XPBNPE.jpg?auth=a9100c8ac954615202cb6567ebb9c3c7adeb682f6c5fc33e027b944812abe132&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Delivery of new Habitat for Humanity home in Wilton delayed after truck gets stuck in mud",
+      "summary": "A 1,200-square-foot modular home delivered to Wilton by Homes for Iowa and Habitat for Humanity faces installation delays after a truck became stuck in mud.",
+      "url": "https://www.kwqc.com/2026/12/09/delivery-new-habitat-humanity-home-wilton-delayed-after-truck-gets-stuck-mud/",
+      "time": "9 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//O2K6LTD3WZAC5KN5AO5OKRVXSM.png?auth=ea8bb53ea6b0526eb10c1fad193afcbd61eed5d2f771508c0f92e999199541b6&smart=false",
+      "category": ""
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -41,31 +118,9 @@
       "headline": "American Airlines to end Moline-to-Charlotte flights at QC International Airport",
       "summary": "The flight from Moline to Charlotte, N. C., will end next year at the Quad Cities International Airport. It's one of 10 being cut by American Airlines across th…",
       "url": "https://www.ourquadcities.com/news/local-news/american-airlines-to-end-moline-to-charlotte-flights-at-qc-international-airport/",
-      "time": "27 min ago",
+      "time": "11 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/06/AmericanAirlinesGettyImages-537909844-e1780594640128.jpg?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Eldridge seeks files lawsuit to access volunteer fire company’s assets",
-      "summary": "The conflict between Eldridge and its volunteer fire company has entered the legal stage.",
-      "url": "https://www.kwqc.com/2026/12/08/eldridge-seeks-files-lawsuit-access-volunteer-fire-companys-assets/",
-      "time": "30 min ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//Z2SLHPMZDNANFICBCGPKHH7A7I.png?auth=8da7c24e3d8b6a182127b3812eef4eebd37a5cb81f7564ba69805215a663636d&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Iowa Gov.-elect Sand to visit QC to discuss affordable housing",
-      "summary": "Iowa Gov.-elect Rob Sand will visit Davenport on Wednesday to meet with local leaders and discuss solutions for Quad Cities affordable housing challenges.",
-      "url": "https://www.kwqc.com/2026/12/08/iowa-gov-elect-sand-visit-qc-discuss-affordable-housing/",
-      "time": "32 min ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//ZOGBPMHIFVHVPB45PCSH77UBNI.jpg?auth=abd7c2616266d7553e678db61f76b02441f412f60738bdb1eefe771366740695&smart=false",
-      "category": ""
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -74,63 +129,8 @@
       "headline": "Come home for the holidays at the Geneseo Christmas Walk",
       "summary": "Come home to Geneseo for the holidays! Lindsie Akers and Ron Hartman joined Our Quad Cities News with all the festive details on the Geneseo Christmas Walk. For…",
       "url": "https://www.ourquadcities.com/news/local-news/come-home-for-the-holidays-at-the-geneseo-christmas-walk/",
-      "time": "39 min ago",
+      "time": "11 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2023/12/Geneseo-Christmas-Walk.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Sen. Grassley nominates 2 QCA students to military academies",
-      "summary": "Two students in the Quad Cities Area have been nominated for placements at U.S. military academies.",
-      "url": "https://www.kwqc.com/2026/12/08/sen-grassley-nominates-2-qca-students-military-academies/",
-      "time": "51 min ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//WQIRT22AHVFC3MABCRBSEFP5EE.png?auth=a281f2a8d22892fcc3b0c801961584cf98cb9c1adbeb8638ce09e18eeac6c0dc&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Eldridge sues volunteer fire company for public assets",
-      "summary": "The City of Eldridge has taken legal action against the Eldridge Volunteer Fire Company (EVFC) over assets and public funds used to provide fire protection and …",
-      "url": "https://www.ourquadcities.com/news/eldridge-sues-volunteer-fire-company-for-public-assets/",
-      "time": "1 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/07/Eldridge-Fire-Department-is-finally-a-city-entity.jpg?w=900",
-      "category": "News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Anna, Illinois officer threatened to drive truck through ex’s house before stalking her with Flock cameras, prosecutors allege",
-      "summary": "Local advocates say Union County failed to self-audit Flock searches, ignored safety regulations.",
-      "url": "https://www.wqad.com/article/news/state/anna-officer-threatened-ex-before-stalking-flock-cameras-capitol-news-illinois/526-870a483a-48d9-4285-b380-668504288b26",
-      "time": "1 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/b8cf4d8e-31d0-4e7c-9a03-33b846e10821/20261208T211800/b8cf4d8e-31d0-4e7c-9a03-33b846e10821_750x422.jpg",
-      "category": "state"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Rock Island Public Library director leaving for new job in Oregon",
-      "summary": "Angela Campbell will become the new leader of Jackson County Library Services in Medford, Oregon, effective Jan. 4, 2027.",
-      "url": "https://www.wqad.com/article/news/local/rock-island-public-library-director-angela-campbell-leaving-new-job-oregon/526-0ca74522-b857-4611-ba27-002d72b1fde9",
-      "time": "2 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/aa6cc1ed-d2f6-4024-b088-9cbd620f399e/20261208T204745/aa6cc1ed-d2f6-4024-b088-9cbd620f399e_750x422.jpg",
-      "category": "local"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Catch 'Christmas Star' program at Schaefer Planetarium",
-      "summary": "The Donald A. Schaefer Planetarium at Bettendorf High School (BHS) is hosting its annual Christmas Star program from Wednesday, December 9 through Tuesday, Dece…",
-      "url": "https://www.ourquadcities.com/news/local-news/catch-christmas-star-program-at-schaefer-planetarium/",
-      "time": "3 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2022/11/Planetarium-Christmas-Star.jpg?w=900",
       "category": "Local News"
     }
   ]
