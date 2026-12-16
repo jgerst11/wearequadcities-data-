@@ -1,10 +1,11 @@
-"""org_feeds.py (12/16/26): events straight from local organizations' own public feeds. NOT used by events_fetch.py yet.
+"""org_feeds.py (12/16/26): events straight from local organizations' own public feeds.
 Facts only: name, date, time, venue, link to the organizer's page. No descriptions and no photos are copied.
 Each source is recorded in the EVENT SOURCES tab (WAQC events sheet) with its terms and permission status.
     python org_feeds.py      # prints what each feed would add; writes nothing
 """
-import hashlib, json, re, urllib.request
-from datetime import date, datetime, timedelta
+import base64, hashlib, json, re, urllib.request
+from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from email.utils import parsedate_to_datetime
 from html import unescape
 import xml.etree.ElementTree as ET
@@ -20,7 +21,7 @@ CIVIC = [   # CivicPlus city calendars (RSS)
     ("moline.il.us", "https://www.moline.il.us/RSSFeed.aspx?ModID=58&CID=All-calendar.xml", "Moline", "IL", "Family-Friendly"),
     ("rigov.org", "https://www.rigov.org/RSSFeed.aspx?ModID=58&CID=All-calendar.xml", "Rock Island", "IL", "Family-Friendly"),
 ]
-SKIP = re.compile(r"cancel+ed|commission|council|committee|board\b|hearing|meeting|cacup|office closed|offices closed|holiday observed|collection", re.I)
+SKIP = re.compile(r"cancel+ed|commission|council|committee|\bboard\b|hearing|meeting|cacup|office closed|offices closed|holiday observed|collection", re.I)
 IL = {"rock island", "moline", "east moline", "silvis", "milan", "coal valley", "geneseo", "aledo", "colona"}
 
 def get(u):
@@ -53,12 +54,73 @@ def civic(src, u, city, st, cat):
         out.append(ev(src, clean(f["title"]), s, "", "", re.sub(r",? ?" + city + r",? IL.*$", "", clean(f.get("Location"))), city, st, cat, f.get("link", "")))
     return out
 
+CT = ZoneInfo("America/Chicago")
+# Permission by email 12/16/26: Bettendorf Library (Amanda Blanche), Skylark (Justin Farley), Spotlight Theatre (Brent Tubbs)
+_BPL = base64.b64encode(json.dumps({"feedType": "ical", "filters": {"location": ["all"], "ages": ["all"], "types": ["all"], "tags": [], "term": "", "days": 1}}).encode()).decode()
+ICAL = [    # source, feed, venue, address, city, state, category rule, link ({uid} = the event's id), public entries only?
+    ("bettendorflibrary.com", "https://www.bettendorflibrary.com/feeds?data=" + _BPL, "Bettendorf Public Library", "2950 Learning Campus Dr", "Bettendorf", "IA",
+     "library", "https://bettendorflibrary.libnet.info/event/{uid}", False),
+    # Skylark's calendar is also its booking calendar: only entries with a public show description are used, never private events
+    ("skylarkqc.com", "https://calendar.google.com/calendar/ical/skylarkbooking%40gmail.com/public/basic.ics", "Skylark", "4401 7th Ave", "Rock Island", "IL", "venue", "https://skylarkqc.com/", True),
+]
+SIMPLETIX = [("thespotlighttheatreqc.com", "https://thespotlighttheatreqc.simpletix.com/", "The Spotlight Theatre", "1800 7th Ave", "Moline", "IL", "Theatre, Dance & Film")]
+PRIVATE = re.compile(r"private|wedding|reception|rental|birthday|b-?day|party for|hold\b|booked|tentative|unavailable|closed|memorial|shower|rehearsal|staff", re.I)
+ROUTINE = re.compile(r"trustees|committee|open work hours|take home|\bclosed\b|cancel+ed", re.I)   # library entries that aren't events to go to
+NOT_SHOWS = re.compile(r"registration|membership|season pass|giving circle|donat|gift card|\bclass\b|grades \d", re.I)
+
+def _cat(rule, name, desc):
+    s = name + " " + desc
+    if rule == "venue": return "Comedy" if re.search(r"comed|stand-?up", s, re.I) else "Live Music"
+    if re.search(r"concert|live music|band\b|\bsing", name, re.I): return "Live Music"
+    if re.search(r"movie|film", name, re.I): return "Theatre, Dance & Film"
+    if re.search(r"kid|story ?time|toddler|baby|babies|preschool|famil|teen|tween|lego|grades|children|ages \d", s, re.I): return "Family-Friendly"
+    if re.search(r"yoga|tai chi|meditat|fitness|walk", name, re.I): return "Health & Wellness"
+    return "Classes & Lectures"
+
+def ical(src, u, venue, addr, city, st, rule, link, public_only):
+    un = lambda s: clean(re.sub(r"\\([,;\\])", r"\1", s.replace("\\n", " ").replace("\\N", " ")))
+    out = []; t = re.sub(r"\r?\n[ \t]", "", get(u))
+    if "BEGIN:VCALENDAR" not in t: raise ValueError("not a calendar feed")
+    for b in re.findall(r"(?s)BEGIN:VEVENT(.*?)END:VEVENT", t):
+        f = {m[1]: m[2].strip() for m in re.finditer(r"(?m)^(SUMMARY|DTSTART|DTEND|STATUS|UID|DESCRIPTION|LOCATION|CLASS)[^:\r\n]*:(.*)$", b)}
+        name, desc = un(f.get("SUMMARY", "")), un(f.get("DESCRIPTION", ""))
+        if not name or f.get("STATUS") == "CANCELLED" or f.get("CLASS") in ("PRIVATE", "CONFIDENTIAL"): continue
+        if public_only and (len(desc) < 10 or PRIVATE.search(name)): continue
+        def when(x):
+            if re.fullmatch(r"\d{8}", x): return f"{x[:4]}-{x[4:6]}-{x[6:]}"
+            d = datetime.strptime(x.rstrip("Z"), "%Y%m%dT%H%M%S")
+            return (d.replace(tzinfo=timezone.utc).astimezone(CT) if x.endswith("Z") else d).strftime("%Y-%m-%dT%H:%M:%S")
+        out.append(ev(src, name, when(f["DTSTART"]), "", venue, addr, city, st, _cat(rule, name, desc), link.replace("{uid}", f.get("UID", ""))))
+    return out
+
+def simpletix(src, u, venue, addr, city, st, cat):
+    """The theatre's own ticket page: one entry per performance. Class sign-ups, passes and donations are left out."""
+    page = get(u); boxes = re.findall(r'(?s)<a title="([^"]+)" href="(https://www\.simpletix\.com/e/[^"]+)"(.*?)</a>', page); out = []
+    if not boxes: raise ValueError("no shows found on the ticket page")
+    for name, link, rest in boxes:
+        name = clean(name); d = re.search(r"(\d{1,2}/\d{1,2}/\d{4})", rest)
+        if not d or "Event is Over" in rest or NOT_SHOWS.search(name): continue
+        first = datetime.strptime(d.group(1), "%m/%d/%Y").date()
+        if not date.today() <= first <= date.today() + timedelta(days=DAYS): continue
+        shows = [x for s in re.findall(r'(?s)<script type="application/ld[^"]*json">(.*?)</script>', get(link)) for x in _ld(s) if x.get("startDate")]
+        for x in shows:
+            s = datetime.fromisoformat(x["startDate"].replace("Z", "+00:00"))
+            out.append(ev(src, name, (s.astimezone(CT) if s.tzinfo else s).strftime("%Y-%m-%dT%H:%M:%S"), "", venue, addr, city, st, cat, link))
+    return out
+
+def _ld(s):
+    try: j = json.loads(s)
+    except ValueError: return []
+    return [x for x in (j if isinstance(j, list) else [j]) if isinstance(x, dict)]
+
 def fetch_org_feeds():
     out, report = [], []
-    for fn, rows in ((tribe, TRIBE), (civic, CIVIC)):
+    for fn, rows in ((tribe, TRIBE), (civic, CIVIC), (ical, ICAL), (simpletix, SIMPLETIX)):
         for r in rows:
             try:
-                got = fn(*r); keep = [e for e in got if not SKIP.search(e["name"]) and date.today().isoformat() <= e["start"][:10] <= (date.today()+timedelta(days=DAYS)).isoformat()]
+                got = fn(*r)
+                bad = ROUTINE if fn is ical else SKIP
+                keep = [e for e in got if not bad.search(e["name"]) and date.today().isoformat() <= e["start"][:10] <= (date.today()+timedelta(days=DAYS)).isoformat()]
                 out += keep; report.append((r[0], len(got), len(keep), "ok"))
             except Exception as x: report.append((r[0], 0, 0, f"FAILED {type(x).__name__}: {x}"[:90]))
     return out, report
