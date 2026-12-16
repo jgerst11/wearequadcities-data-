@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-16T05:00:08+00:00",
+ "generated": "2026-12-16T20:15:17+00:00",
  "sources": [
   {
    "employer": "John Deere",
    "careers": "https://jobs.deere.com/",
-   "count": 37,
+   "count": 32,
    "ok": true
   },
   {
@@ -16,8 +16,8 @@
   {
    "employer": "KONE",
    "careers": "https://kone.wd3.myworkdayjobs.com/Careers",
-   "count": 0,
-   "ok": false
+   "count": 3,
+   "ok": true
   },
   {
    "employer": "City of Davenport",
@@ -720,17 +720,6 @@
    "collected": "2026-12-16"
   },
   {
-   "title": "Corp Dev Analyst",
-   "location": "Moline, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/Moline-Corp-Dev-Analyst-Illi-61265-8098/1456318900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-07",
-   "id": "4ce654572179",
-   "employer": "John Deere",
-   "city": "Moline",
-   "source": "rss",
-   "collected": "2026-12-16"
-  },
-  {
    "title": "Corporate Counsel, Employment",
    "location": "Moline, Illinois",
    "url": "https://jobs.deere.com/eightfold/job/Moline-Corporate-Counsel%2C-Employment-Illi-61265-8098/1458414000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -775,13 +764,13 @@
    "collected": "2026-12-16"
   },
   {
-   "title": "Engineer, Software",
-   "location": "East Moline, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/East-Moline-Engineer%2C-Software-Illi-61244/1425399900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-27",
-   "id": "25b40c02d43e",
+   "title": "Division Sales Manager",
+   "location": "Moline, IL, Illinois",
+   "url": "https://jobs.deere.com/eightfold/job/Moline%2C-IL-Division-Sales-Manager-Illi-61265-1356/1459116500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-16",
+   "id": "29592ddf1ead",
    "employer": "John Deere",
-   "city": "East Moline",
+   "city": "Moline",
    "source": "rss",
    "collected": "2026-12-16"
   },
@@ -791,17 +780,6 @@
    "url": "https://jobs.deere.com/eightfold/job/Moline-Engineering-Development-Program-Electrification-Illi-61265/1427538700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "posted": "2026-12-04",
    "id": "bd3d3361e9c2",
-   "employer": "John Deere",
-   "city": "Moline",
-   "source": "rss",
-   "collected": "2026-12-16"
-  },
-  {
-   "title": "Enterprise Employee Development Lead",
-   "location": "Moline, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/Moline-Enterprise-Employee-Development-Lead-Illi-61265-8098/1456539100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-07",
-   "id": "27c4a9b09b77",
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
@@ -830,6 +808,28 @@
    "collected": "2026-12-16"
   },
   {
+   "title": "John Deere Cylinder / Seeding - Mechanical Machine Maintenance",
+   "location": "Moline, Illinois",
+   "url": "https://jobs.deere.com/successfactors/job/Moline-John-Deere-Cylinder-Seeding-Mechanical-Machine-Maintenance-Illi-61265/1451586800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-16",
+   "id": "ede7e9be1bca",
+   "employer": "John Deere",
+   "city": "Moline",
+   "source": "rss",
+   "collected": "2026-12-16"
+  },
+  {
+   "title": "John Deere Cylinder / Seeding - Tool & Die Maker",
+   "location": "Moline, Illinois",
+   "url": "https://jobs.deere.com/successfactors/job/Moline-John-Deere-Cylinder-Seeding-Tool-&-Die-Maker-Illi-61265/1451580400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-16",
+   "id": "e974667e859d",
+   "employer": "John Deere",
+   "city": "Moline",
+   "source": "rss",
+   "collected": "2026-12-16"
+  },
+  {
    "title": "John Deere Cylinder Works - CNC Machinist",
    "location": "Moline, Illinois",
    "url": "https://jobs.deere.com/successfactors/job/Moline-John-Deere-Cylinder-Works-CNC-Machinist-Illi-61265/1457135000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -852,11 +852,22 @@
    "collected": "2026-12-16"
   },
   {
-   "title": "John Deere Harvester Works - Electrical Machine Maintenance",
+   "title": "John Deere Harvester Works - Building Repair & Welding Maintenance",
    "location": "East Moline, Illinois",
-   "url": "https://jobs.deere.com/successfactors/job/East-Moline-John-Deere-Harvester-Works-Electrical-Machine-Maintenance-Illi-61244/1433994100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-22",
-   "id": "309ddb0522c0",
+   "url": "https://jobs.deere.com/successfactors/job/East-Moline-John-Deere-Harvester-Works-Building-Repair-&-Welding-Maintenance-Illi-61244/1459121100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-16",
+   "id": "0e4bd7ade955",
+   "employer": "John Deere",
+   "city": "East Moline",
+   "source": "rss",
+   "collected": "2026-12-16"
+  },
+  {
+   "title": "John Deere Harvester Works - Pipefitting & HV Maintenance",
+   "location": "East Moline, Illinois",
+   "url": "https://jobs.deere.com/successfactors/job/East-Moline-John-Deere-Harvester-Works-Pipefitting-&-HV-Maintenance-Illi-61244/1459125600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-16",
+   "id": "cabbe3115cbe",
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
@@ -885,17 +896,6 @@
    "collected": "2026-12-16"
   },
   {
-   "title": "Loader Module Hydraulic Design Engineer",
-   "location": "Davenport, IA, Iowa",
-   "url": "https://jobs.deere.com/eightfold/job/Davenport%2C-IA-Loader-Module-Hydraulic-Design-Engineer-Iowa-52808-4918/1446461600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-28",
-   "id": "5c860f7a43f2",
-   "employer": "John Deere",
-   "city": "Davenport",
-   "source": "rss",
-   "collected": "2026-12-16"
-  },
-  {
    "title": "Maintenance Team Lead",
    "location": "DAVENPORT, Iowa",
    "url": "https://jobs.deere.com/eightfold/job/DAVENPORT-Maintenance-Team-Lead-Iowa-52808-4918/1456402200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -918,50 +918,6 @@
    "collected": "2026-12-16"
   },
   {
-   "title": "Manager, Pricing AI & Commercial Excellence",
-   "location": "MOLINE, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/MOLINE-Manager%2C-Pricing-AI-&-Commercial-Excellence-Illi-61265-1356/1457262800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-09",
-   "id": "b50bc6ad4339",
-   "employer": "John Deere",
-   "city": "Moline",
-   "source": "rss",
-   "collected": "2026-12-16"
-  },
-  {
-   "title": "Manufacturing Safety Lead",
-   "location": "MOLINE, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/MOLINE-Manufacturing-Safety-Lead-Illi-61265-8098/1457271800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-09",
-   "id": "080c554841b5",
-   "employer": "John Deere",
-   "city": "Moline",
-   "source": "rss",
-   "collected": "2026-12-16"
-  },
-  {
-   "title": "Order Fulfillment Process Quality Engineer",
-   "location": "MOLINE, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/MOLINE-Order-Fulfillment-Process-Quality-Engineer-Illi-61265-1202/1456413300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-07",
-   "id": "7ba7ca086058",
-   "employer": "John Deere",
-   "city": "Moline",
-   "source": "rss",
-   "collected": "2026-12-16"
-  },
-  {
-   "title": "Packaging Engineer",
-   "location": "Milan, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/Milan-Packaging-Engineer-Illi-61264-2608/1454716300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-01",
-   "id": "c7784cb0fef0",
-   "employer": "John Deere",
-   "city": "Milan",
-   "source": "rss",
-   "collected": "2026-12-16"
-  },
-  {
    "title": "Part Time Student - Global Row Unit - Silvis, IL",
    "location": "Silvis, IL, Illinois",
    "url": "https://jobs.deere.com/eightfold/job/Silvis%2C-IL-Part-Time-Student-Global-Row-Unit-Silvis%2C-IL-Illi-61244/1452277800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
@@ -973,22 +929,11 @@
    "collected": "2026-12-16"
   },
   {
-   "title": "Part-Time Student - Accounting - Moline, IL",
-   "location": "MOLINE, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/MOLINE-Part-Time-Student-Accounting-Moline%2C-IL-Illi-61265-5884/1457302300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-09",
-   "id": "326e15ffeec1",
-   "employer": "John Deere",
-   "city": "Moline",
-   "source": "rss",
-   "collected": "2026-12-16"
-  },
-  {
-   "title": "Part-Time Student - Engineering - East Moline, IL",
+   "title": "Part-Time Student - Factory Engineering - East Moline, IL",
    "location": "East Moline, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/East-Moline-Part-Time-Student-Engineering-East-Moline%2C-IL-Illi-61244/1425927300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-28",
-   "id": "0cb910daf72f",
+   "url": "https://jobs.deere.com/eightfold/job/East-Moline-Part-Time-Student-Factory-Engineering-East-Moline%2C-IL-Illi-61244/1441531600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-16",
+   "id": "377a2f60cf0d",
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
@@ -1050,22 +995,22 @@
    "collected": "2026-12-16"
   },
   {
-   "title": "Sales Development Rep",
-   "location": "Moline, IL, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/Moline%2C-IL-Sales-Development-Rep-Illi-61265/1453484300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-11-24",
-   "id": "3c5490bf1b06",
+   "title": "Senior Software Engineer",
+   "location": "MOLINE, Illinois",
+   "url": "https://jobs.deere.com/eightfold/job/MOLINE-Senior-Software-Engineer-Illi-61265-8098/1451171700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-15",
+   "id": "87b25b5d54d0",
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
    "collected": "2026-12-16"
   },
   {
-   "title": "Senior Software Engineer",
+   "title": "Software Engineer",
    "location": "MOLINE, Illinois",
-   "url": "https://jobs.deere.com/eightfold/job/MOLINE-Senior-Software-Engineer-Illi-61265-8098/1451171700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-15",
-   "id": "87b25b5d54d0",
+   "url": "https://jobs.deere.com/eightfold/job/MOLINE-Software-Engineer-Illi-61265-8098/1459171900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-12-16",
+   "id": "24434dffeed9",
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
@@ -1108,45 +1053,34 @@
    "title": "Customer Service Team Lead",
    "location": "Moline IL Main Office",
    "url": "https://kone.wd3.myworkdayjobs.com/Careers/job/Moline-IL-Main-Office/Customer-Service-Team-Lead_R0667234-1",
-   "posted": "Posted 2 Days Ago",
+   "posted": "Posted 8 Days Ago",
    "id": "f076d958f441",
    "employer": "KONE",
    "city": "Moline",
    "source": "workday",
-   "collected": "2026-12-11"
-  },
-  {
-   "title": "Electrical Engineer",
-   "location": "Moline + other locations",
-   "url": "https://kone.wd3.myworkdayjobs.com/Careers/job/Moline-IL-Main-Office/Electrical-Engineer_R0666214",
-   "posted": "Posted 30+ Days Ago",
-   "id": "ee9de9b97ac9",
-   "employer": "KONE",
-   "city": "Moline",
-   "source": "workday",
-   "collected": "2026-12-11"
+   "collected": "2026-12-16"
   },
   {
    "title": "Mechanical Engineer II",
    "location": "Moline + other locations",
    "url": "https://kone.wd3.myworkdayjobs.com/Careers/job/Moline-IL-Main-Office/Mechanical-Engineer-II_R0667192",
-   "posted": "Posted 7 Days Ago",
+   "posted": "Posted 13 Days Ago",
    "id": "946bc8256a1a",
    "employer": "KONE",
    "city": "Moline",
    "source": "workday",
-   "collected": "2026-12-11"
+   "collected": "2026-12-16"
   },
   {
    "title": "Senior Electrical Engineer",
    "location": "Moline + other locations",
    "url": "https://kone.wd3.myworkdayjobs.com/Careers/job/Moline-IL-Main-Office/Senior-Electrical-Engineer_R0667193-1",
-   "posted": "Posted 7 Days Ago",
+   "posted": "Posted 13 Days Ago",
    "id": "a56c483e8565",
    "employer": "KONE",
    "city": "Moline",
    "source": "workday",
-   "collected": "2026-12-11"
+   "collected": "2026-12-16"
   },
   {
    "title": "Assistant Attorney",
