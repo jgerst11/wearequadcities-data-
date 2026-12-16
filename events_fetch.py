@@ -156,8 +156,8 @@ def known_visitqc_details():
     known = {}
     for e in data.get("events", []):
         m = re.search(r'eventid=(\d+)', e.get("url", ""))
-        if e.get("source") == "visitquadcities.com" and m and e.get("venue") and e.get("description"):
-            known[m.group(1)] = {k: e[k] for k in ("venue", "address", "city", "state", "description", "category") if e.get(k)}
+        if e.get("source") == "visitquadcities.com" and m and e.get("venue"):
+            known[m.group(1)] = {k: e[k] for k in ("venue", "address", "city", "state", "category") if e.get(k)}
             if e.get("is_free"): known[m.group(1)]["admission"] = "Free"
     return known
 
@@ -246,6 +246,32 @@ def load_manual():
         return []
     return [e for e in data if is_future(e.get("end") or e.get("start", ""))]
 
+def facts_only(e):
+    """Visit QC events carry facts and a link only: no photo, no description (John 12/16/26)."""
+    if e.get("source") == "visitquadcities.com": e["description"] = e["image"] = ""
+    return e
+
+def _words(s): return {w for w in re.sub(r"[^a-z0-9 ]", " ", (s or "").lower()).split() if w not in ("the", "a", "an", "and", "at", "of", "in", "with", "for", "to")}
+
+def same_event(a, b):
+    """Same day and (nearly) the same title: the organizer's own listing replaces the copy from elsewhere."""
+    if a["start"][:10] != b["start"][:10] or (len(a["start"]) > 10 and len(b["start"]) > 10 and a["start"][11:16] != b["start"][11:16]): return False
+    x, y = _words(a["name"]), _words(b["name"])
+    return bool(x and y) and len(x & y) / min(len(x), len(y)) >= 0.8 and len(x & y) >= 2
+
+def load_org_feeds():
+    """Local organizations' own feeds. If one fails, keep its events from the last run."""
+    try:
+        from org_feeds import fetch_org_feeds
+        got, report = fetch_org_feeds()
+        old = json.loads(OUT_FILE.read_text(encoding="utf-8")).get("events", []) if OUT_FILE.exists() else []
+    except Exception as e:
+        print(f"  Organization feeds failed: {e}"); return [], []
+    for src, _, kept, status in report:
+        print(f"  {src}: {kept} events, {status}")
+        if status != "ok": got += [e for e in old if e.get("source") == src and is_future(e.get("start", ""))]
+    return got, [{"source": s, "events": k, "status": st} for s, _, k, st in report]
+
 def main():
     all_events, seen = [], set()
 
@@ -279,12 +305,24 @@ def main():
         if e["id"] not in seen: all_events.append(e); seen.add(e["id"])
     print(f"  {len(manual)} manual events")
 
+    print("Reading local organizations' own feeds...")
+    org, feeds = load_org_feeds()
+    for o in org:   # an all-day entry from the organizer keeps the start time listed elsewhere
+        if len(o["start"]) == 10:
+            o["start"] = next((e["start"] for e in all_events if len(e["start"]) > 10 and same_event(e, o)), o["start"])
+    before = len(all_events)
+    all_events = [e for e in all_events if e.get("source") not in ("visitquadcities.com", "eventbrite.com") or not any(same_event(e, o) for o in org)]
+    for e in org:
+        if e["id"] not in seen: all_events.append(e); seen.add(e["id"])
+    print(f"  {len(org)} events added; {before - (len(all_events) - len(org))} duplicates replaced")
+
+    all_events = [facts_only(e) for e in all_events]
     all_events.sort(key=lambda e: e["start"])
     print(f"  Total: {len(all_events)} combined.")
 
     if not all_events: print("  No events — keeping existing."); return
 
-    OUT_FILE.write_text(json.dumps({"generated":datetime.now(timezone.utc).isoformat(),"total":len(all_events),"events":all_events}, ensure_ascii=False, indent=2), encoding="utf-8")
+    OUT_FILE.write_text(json.dumps({"generated":datetime.now(timezone.utc).isoformat(),"total":len(all_events),"feeds":feeds,"events":all_events}, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"  Wrote {len(all_events)} events -> {OUT_FILE}")
 
 if __name__ == "__main__":
