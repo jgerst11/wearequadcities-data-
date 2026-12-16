@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T18:17:22.069692+00:00",
-  "total": 441,
+  "generated": "2026-12-16T20:33:23.940611+00:00",
+  "total": 440,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -19,7 +19,7 @@
     },
     {
       "source": "moline.il.us",
-      "events": 4,
+      "events": 3,
       "status": "ok"
     },
     {
@@ -172,22 +172,6 @@
       "image": "",
       "is_free": true,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_56cf50904ac9",
-      "name": "Christmas Lunch & Bingo",
-      "start": "2026-12-16T11:00:00",
-      "end": "",
-      "venue": "",
-      "address": "1830 6th Avenue",
-      "city": "Moline",
-      "state": "IL",
-      "category": "Family-Friendly",
-      "description": "",
-      "url": "https://moline.il.us/Calendar.aspx?EID=6758",
-      "image": "",
-      "is_free": false,
-      "source": "moline.il.us"
     },
     {
       "id": "vqc_b18d55c42404",
