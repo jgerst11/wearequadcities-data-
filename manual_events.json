@@ -14,5 +14,21 @@
     "image": "",
     "is_free": true,
     "source": "submission"
+  },
+  {
+    "id": "bbbs-putt-a-round-20261215",
+    "name": "BBBS Putt-A-Round",
+    "start": "2027-02-03",
+    "end": "2027-02-05",
+    "venue": "RiverCenter",
+    "address": "136 E 3rd St",
+    "city": "Davenport",
+    "state": "IA",
+    "category": "Fundraisers",
+    "description": "Play a 24-hole mini-golf course built by local businesses at this winter fundraiser for Big Brothers Big Sisters of the Mississippi Valley, with food, a DJ, prizes and raffles. Runs February 3-5, with seven playing times over three days. Sign up as a team; proceeds support youth mentoring in the Quad Cities.",
+    "url": "https://www.bbbsmv.org/events/putt-a-round/",
+    "image": "",
+    "is_free": false,
+    "source": "submission"
   }
 ]
