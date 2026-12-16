@@ -249,6 +249,7 @@ def load_manual():
 def facts_only(e):
     """Visit QC events carry facts and a link only: no photo, no description (John 12/16/26)."""
     if e.get("source") == "visitquadcities.com": e["description"] = e["image"] = ""
+    if e.get("city") in ("Downtown Rock Island", "Rock Island", "Moline", "Downtown Moline", "East Moline"): e["state"] = "IL"   # listed as IA at the source
     return e
 
 def _words(s): return {w for w in re.sub(r"[^a-z0-9 ]", " ", (s or "").lower()).split() if w not in ("the", "a", "an", "and", "at", "of", "in", "with", "for", "to")}

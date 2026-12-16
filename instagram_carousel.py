@@ -110,16 +110,16 @@ def parse(issue):
     return out
 
 
+TILES = [('Live Music', 'music'), ('Comedy', 'comedy'), ('Theatre, Dance & Film', 'stage'), ('Exhibits & Galleries', 'art'), ('Craft Beer', 'drink'), ('Races, Tournaments & Sports', 'sport'), ('Health & Wellness', 'well'), ('Classes & Lectures', 'class'), ('Fundraisers', 'fund'), ('Seasonal', 'holiday'), ('Family-Friendly', 'family'), ('Festivals & Events', 'fest')]
+
+
 def event_photo(e, events, ents, uses):
     ev = next((x for x in events if e["url"] and x.get("url") == e["url"]), None) \
         or next((x for x in events if x.get("name", "").lower() == e["name"].lower()), None) or {}
-    img = ev.get("image")
-    # Visit QC fills photo-less events with stock city shots (/images/made/.../_safe/); use the venue's own photo instead
-    if not img or "/images/made/" in img or uses.get(img, 0) >= 3:
-        venue = (ev.get("venue") or e["place"].split(",")[0]).lower()
-        ent = next((x for x in ents if x.get("name", "").lower() == venue and (x.get("photos") or {}).get("primary")), None)
-        if ent: img = ent["photos"]["primary"]
-    return img
+    if ev.get("image"): return ev["image"]   # the organizer's own photo
+    # Otherwise our category tile (12/16/26): no Visit Quad Cities or Google photos
+    cats = ev.get("category", "").split("|")
+    return os.path.join(ROOT, "event_tiles", next((k for c, k in TILES if c in cats), "fest") + ".png")
 
 
 # ── Draw ──────────────────────────────────────────────────────────────────────
