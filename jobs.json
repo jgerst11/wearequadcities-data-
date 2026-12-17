@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T20:15:17+00:00",
+ "generated": "2026-12-17T17:11:47+00:00",
  "sources": [
   {
    "employer": "John Deere",
@@ -49,7 +49,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Citibus Transit Driver | Part-Time",
@@ -61,7 +61,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Civil Rights Housing Analyst",
@@ -73,7 +73,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Civil Rights Intake Specialist",
@@ -85,7 +85,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Equipment Service Worker | 2nd Shift",
@@ -97,7 +97,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Library Acquisitions Clerk",
@@ -109,7 +109,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "POLICE OFFICER - SPRING 2027",
@@ -121,7 +121,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Senior Bus Mechanic | 2nd Shift",
@@ -133,7 +133,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Sewer Maintenance Worker",
@@ -145,7 +145,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Street Heavy Maintenance Worker",
@@ -157,7 +157,7 @@
    "employer": "City of Davenport",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "ASP Tutor",
@@ -169,7 +169,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Administrative Records Management Intern",
@@ -181,7 +181,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Aerobic Instructor",
@@ -193,19 +193,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-16"
-  },
-  {
-   "title": "Equipment Operator",
-   "location": "Rock Island, IL",
-   "url": "https://www.governmentjobs.com/careers/rockisland/jobs/5567340/equipment-operator",
-   "posted": "",
-   "detail": "Full-Time · $54,410.00–$82,100.00 Annually",
-   "id": "f737dc3339ca",
-   "employer": "City of Rock Island",
-   "city": "Rock Island",
-   "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Greenskeeper",
@@ -217,7 +205,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Information Systems Specialist I",
@@ -229,7 +217,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "MLK After-School Program Van Driver",
@@ -241,7 +229,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Parks and Recreation Intern",
@@ -253,7 +241,19 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
+  },
+  {
+   "title": "Police Officer",
+   "location": "Rock Island, IL",
+   "url": "https://www.governmentjobs.com/careers/rockisland/jobs/3671121/police-officer",
+   "posted": "",
+   "detail": "Full-Time · $67,850.00–$82,472.00 Annually",
+   "id": "66383b771f3c",
+   "employer": "City of Rock Island",
+   "city": "Rock Island",
+   "source": "neogov",
+   "collected": "2026-12-17"
   },
   {
    "title": "Telecommunicator - Lateral Transfers",
@@ -265,7 +265,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "WWJ/RIFAC Lifeguard",
@@ -277,7 +277,7 @@
    "employer": "City of Rock Island",
    "city": "Rock Island",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Aisles Online Shopper",
@@ -706,7 +706,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Communications Specialist",
@@ -717,7 +717,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Corporate Counsel, Employment",
@@ -728,7 +728,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Department Coordinator",
@@ -739,7 +739,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Design Engineer, Operator Station",
@@ -750,7 +750,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Digital Integrator",
@@ -761,7 +761,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Division Sales Manager",
@@ -772,7 +772,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Engineering Development Program - Electrification",
@@ -783,7 +783,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Instructor",
@@ -794,7 +794,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "John Deere Cylinder - Instrumentation & Electronic Test Mechanic",
@@ -805,7 +805,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "John Deere Cylinder / Seeding - Mechanical Machine Maintenance",
@@ -816,7 +816,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "John Deere Cylinder / Seeding - Tool & Die Maker",
@@ -827,7 +827,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "John Deere Cylinder Works - CNC Machinist",
@@ -838,7 +838,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "John Deere Davenport Works - Production Welder",
@@ -849,7 +849,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "John Deere Harvester Works - Building Repair & Welding Maintenance",
@@ -860,7 +860,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "John Deere Harvester Works - Pipefitting & HV Maintenance",
@@ -871,7 +871,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "John Deere Harvester Works - Production Welder",
@@ -882,7 +882,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "John Deere Seeding Group - Production Welder",
@@ -893,18 +893,18 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
-   "title": "Maintenance Team Lead",
-   "location": "DAVENPORT, Iowa",
-   "url": "https://jobs.deere.com/eightfold/job/DAVENPORT-Maintenance-Team-Lead-Iowa-52808-4918/1456402200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "posted": "2026-12-07",
-   "id": "e123f6b93e07",
+   "title": "Loader Module Hydraulic Design Engineer",
+   "location": "Davenport, IA, Iowa",
+   "url": "https://jobs.deere.com/eightfold/job/Davenport%2C-IA-Loader-Module-Hydraulic-Design-Engineer-Iowa-52808-4918/1446461600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "posted": "2026-11-28",
+   "id": "5c860f7a43f2",
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Manager Dealer Process",
@@ -915,7 +915,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Part Time Student - Global Row Unit - Silvis, IL",
@@ -926,7 +926,7 @@
    "employer": "John Deere",
    "city": "Silvis",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Part-Time Student - Factory Engineering - East Moline, IL",
@@ -937,7 +937,7 @@
    "employer": "John Deere",
    "city": "East Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Part-Time Student - Manufacturing Engineer - Moline, IL",
@@ -948,7 +948,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Part-Time Student - Packaging Operations - Milan, IL",
@@ -959,7 +959,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Part-Time Student - Warehouse Health Engineer - Milan, IL",
@@ -970,7 +970,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Payroll Analyst",
@@ -981,7 +981,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Product Consultant - Large Earthmoving Products (Excavators)",
@@ -992,7 +992,7 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Senior Software Engineer",
@@ -1003,7 +1003,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Software Engineer",
@@ -1014,7 +1014,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Software Engineer",
@@ -1025,7 +1025,7 @@
    "employer": "John Deere",
    "city": "Moline",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Software Engineer",
@@ -1036,7 +1036,7 @@
    "employer": "John Deere",
    "city": "Milan",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Supply Management Manager - Graders/Forestry",
@@ -1047,40 +1047,40 @@
    "employer": "John Deere",
    "city": "Davenport",
    "source": "rss",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Customer Service Team Lead",
    "location": "Moline IL Main Office",
    "url": "https://kone.wd3.myworkdayjobs.com/Careers/job/Moline-IL-Main-Office/Customer-Service-Team-Lead_R0667234-1",
-   "posted": "Posted 8 Days Ago",
+   "posted": "Posted 9 Days Ago",
    "id": "f076d958f441",
    "employer": "KONE",
    "city": "Moline",
    "source": "workday",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Mechanical Engineer II",
    "location": "Moline + other locations",
    "url": "https://kone.wd3.myworkdayjobs.com/Careers/job/Moline-IL-Main-Office/Mechanical-Engineer-II_R0667192",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 14 Days Ago",
    "id": "946bc8256a1a",
    "employer": "KONE",
    "city": "Moline",
    "source": "workday",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Senior Electrical Engineer",
    "location": "Moline + other locations",
    "url": "https://kone.wd3.myworkdayjobs.com/Careers/job/Moline-IL-Main-Office/Senior-Electrical-Engineer_R0667193-1",
-   "posted": "Posted 13 Days Ago",
+   "posted": "Posted 14 Days Ago",
    "id": "a56c483e8565",
    "employer": "KONE",
    "city": "Moline",
    "source": "workday",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Assistant Attorney",
@@ -1092,7 +1092,7 @@
    "employer": "Scott County",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   },
   {
    "title": "Corrections Officer",
@@ -1104,7 +1104,7 @@
    "employer": "Scott County",
    "city": "Davenport",
    "source": "neogov",
-   "collected": "2026-12-16"
+   "collected": "2026-12-17"
   }
  ]
 }
