@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T22:08:16.162305+00:00",
-  "total": 598,
+  "generated": "2026-12-17T03:51:08.674446+00:00",
+  "total": 595,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -29,7 +29,7 @@
     },
     {
       "source": "bettendorflibrary.com",
-      "events": 147,
+      "events": 144,
       "status": "ok"
     },
     {
@@ -189,70 +189,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "org_a28e2c966a25",
-      "name": "Preschool Story Time",
-      "start": "2026-12-16T10:00:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Family-Friendly",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/16786779",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
-    },
-    {
-      "id": "org_89e271831799",
-      "name": "Contemporary Books Discussion Group",
-      "start": "2026-12-16T13:00:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Classes & Lectures",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/17813667",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
-    },
-    {
-      "id": "org_61c35d2efff0",
-      "name": "Open Gaming",
-      "start": "2026-12-16T14:30:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Classes & Lectures",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/16710834",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
-    },
-    {
-      "id": "org_11f511a20471",
-      "name": "After School Kids Lab",
-      "start": "2026-12-16T15:30:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Family-Friendly",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/17654502",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
-    },
-    {
       "id": "vqc_b18d55c42404",
       "name": "Yoga Asana",
       "start": "2026-12-16T16:30:00",
@@ -379,22 +315,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_4257785b2e1e",
-      "name": "Contemporary Books Discussion Group",
-      "start": "2026-12-16T18:30:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Classes & Lectures",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/17813722",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
     },
     {
       "id": "vqc_634fdd2d2d04",
@@ -9608,6 +9528,38 @@
       "category": "Classes & Lectures",
       "description": "",
       "url": "https://bettendorflibrary.libnet.info/event/17698875",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_35cada493bb3",
+      "name": "Preschool Story Time",
+      "start": "2027-03-17T10:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17593121",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_98b7c69517db",
+      "name": "Mario Kart Tournament",
+      "start": "2027-03-17T13:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17969513",
       "image": "",
       "is_free": false,
       "source": "bettendorflibrary.com"
