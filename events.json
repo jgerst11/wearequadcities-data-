@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17T21:37:31.668652+00:00",
-  "total": 576,
+  "generated": "2026-12-18T03:05:29.431598+00:00",
+  "total": 579,
   "feeds": [
     {
       "source": "commonchordqc.org",
-      "events": 11,
+      "events": 12,
       "status": "ok"
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "source": "bettendorflibrary.com",
-      "events": 143,
+      "events": 145,
       "status": "ok"
     },
     {
@@ -237,22 +237,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "org_aa970dcb1238",
-      "name": "Preschool Story Time",
-      "start": "2026-12-17T10:00:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Family-Friendly",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/16786794",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
-    },
-    {
       "id": "vqc_1daefd2d5a50",
       "name": "Meditative Movement",
       "start": "2026-12-17T12:00:00",
@@ -267,22 +251,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_504242a248cb",
-      "name": "Teen Role Playing",
-      "start": "2026-12-17T15:30:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Family-Friendly",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/17125559",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
     },
     {
       "id": "vqc_f86b5410862c",
@@ -9197,6 +9165,22 @@
       "source": "bettendorflibrary.com"
     },
     {
+      "id": "org_17154135bc4d",
+      "name": "Bloxels Camp",
+      "start": "2027-03-15T13:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Classes & Lectures",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/18241198",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
       "id": "org_470e1540486d",
       "name": "Preschool Story Time",
       "start": "2027-03-16T10:00:00",
@@ -9224,6 +9208,22 @@
       "category": "Classes & Lectures",
       "description": "",
       "url": "https://bettendorflibrary.libnet.info/event/17698875",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_580c6e3ee7ff",
+      "name": "Bloxels Camp",
+      "start": "2027-03-16T13:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Classes & Lectures",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/18241199",
       "image": "",
       "is_free": false,
       "source": "bettendorflibrary.com"
@@ -9259,6 +9259,54 @@
       "image": "",
       "is_free": false,
       "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_100fe6028cea",
+      "name": "Lego Movie and Free Build",
+      "start": "2027-03-18T13:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Theatre, Dance & Film",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/18187417",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_fc3dc7dfaa31",
+      "name": "Open Teen Role Playing",
+      "start": "2027-03-18T15:30:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17555467",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_a68881276c5b",
+      "name": "Magoo",
+      "start": "2027-03-18T20:00:00",
+      "end": "",
+      "venue": "Common Chord",
+      "address": "",
+      "city": "Davenport",
+      "state": "IA",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://www.commonchordqc.org/event/magoo/",
+      "image": "",
+      "is_free": false,
+      "source": "commonchordqc.org"
     }
   ]
 }
