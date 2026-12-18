@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:45:16.741149+00:00",
+  "generated": "2026-12-18T17:03:53.631799+00:00",
   "total": 556,
   "feeds": [
     {
@@ -4701,22 +4701,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "vqc_f6ef51040ee5",
-      "name": "Winter Lights 10th Anniversary Powered by MidAmerican Energy Foundation",
-      "start": "2027-01-02T17:00:00",
-      "end": "",
-      "venue": "Quad City Botanical Center",
-      "address": "2525 4th Ave",
-      "city": "Rock Island",
-      "state": "IL",
-      "category": "Exhibits & Galleries|Family-Friendly|Festivals & Events|Fundraisers|Seasonal",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=14006&sort_cat=",
-      "image": "",
-      "is_free": false,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_7321c60dc623",
       "name": "Bettendorf Parks and Recreation Indoor Tennis Lessons",
       "start": "2027-01-02T17:00:00",
@@ -4728,6 +4712,22 @@
       "category": "Races, Tournaments & Sports",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13747&sort_cat=",
+      "image": "",
+      "is_free": false,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_f6ef51040ee5",
+      "name": "Winter Lights 10th Anniversary Powered by MidAmerican Energy Foundation",
+      "start": "2027-01-02T17:00:00",
+      "end": "",
+      "venue": "Quad City Botanical Center",
+      "address": "2525 4th Ave",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Exhibits & Galleries|Family-Friendly|Festivals & Events|Fundraisers|Seasonal",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=14006&sort_cat=",
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
@@ -4893,22 +4893,6 @@
       "source": "bettendorflibrary.com"
     },
     {
-      "id": "vqc_c3a2807d31f7",
-      "name": "Quad City Arts Gallery Exhibition",
-      "start": "2027-01-05T10:00:00",
-      "end": "",
-      "venue": "Quad City Arts",
-      "address": "1715 2nd Ave.",
-      "city": "Rock Island",
-      "state": "IL",
-      "category": "Exhibits & Galleries",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_8fdfb05c62e2",
       "name": "Christmas Quilt Exhibition",
       "start": "2027-01-05T10:00:00",
@@ -4920,6 +4904,22 @@
       "category": "Exhibits & Galleries",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
+      "image": "",
+      "is_free": true,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_c3a2807d31f7",
+      "name": "Quad City Arts Gallery Exhibition",
+      "start": "2027-01-05T10:00:00",
+      "end": "",
+      "venue": "Quad City Arts",
+      "address": "1715 2nd Ave.",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Exhibits & Galleries",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
       "image": "",
       "is_free": true,
       "source": "visitquadcities.com"
@@ -4973,22 +4973,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "vqc_9aa1bc57fcbe",
-      "name": "Christmas Quilt Exhibition",
-      "start": "2027-01-06T10:00:00",
-      "end": "",
-      "venue": "Smith Studio and Gallery",
-      "address": "124 South State Street",
-      "city": "Geneseo",
-      "state": "IL",
-      "category": "Exhibits & Galleries",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_b5b57cc7f48b",
       "name": "Quad City Arts Gallery Exhibition",
       "start": "2027-01-06T10:00:00",
@@ -5000,6 +4984,22 @@
       "category": "Exhibits & Galleries",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
+      "image": "",
+      "is_free": true,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_9aa1bc57fcbe",
+      "name": "Christmas Quilt Exhibition",
+      "start": "2027-01-06T10:00:00",
+      "end": "",
+      "venue": "Smith Studio and Gallery",
+      "address": "124 South State Street",
+      "city": "Geneseo",
+      "state": "IL",
+      "category": "Exhibits & Galleries",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
       "image": "",
       "is_free": true,
       "source": "visitquadcities.com"
@@ -5149,22 +5149,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "vqc_983529e17133",
-      "name": "Christmas Quilt Exhibition",
-      "start": "2027-01-08T10:00:00",
-      "end": "",
-      "venue": "Smith Studio and Gallery",
-      "address": "124 South State Street",
-      "city": "Geneseo",
-      "state": "IL",
-      "category": "Exhibits & Galleries",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_164b33735ffa",
       "name": "Quad City Arts Gallery Exhibition",
       "start": "2027-01-08T10:00:00",
@@ -5176,6 +5160,22 @@
       "category": "Exhibits & Galleries",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
+      "image": "",
+      "is_free": true,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_983529e17133",
+      "name": "Christmas Quilt Exhibition",
+      "start": "2027-01-08T10:00:00",
+      "end": "",
+      "venue": "Smith Studio and Gallery",
+      "address": "124 South State Street",
+      "city": "Geneseo",
+      "state": "IL",
+      "category": "Exhibits & Galleries",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
       "image": "",
       "is_free": true,
       "source": "visitquadcities.com"
@@ -5245,22 +5245,6 @@
       "source": "bettendorflibrary.com"
     },
     {
-      "id": "vqc_394a29637670",
-      "name": "Quad City Arts Gallery Exhibition",
-      "start": "2027-01-09T10:00:00",
-      "end": "",
-      "venue": "Quad City Arts",
-      "address": "1715 2nd Ave.",
-      "city": "Rock Island",
-      "state": "IL",
-      "category": "Exhibits & Galleries",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_c853cb6fb22a",
       "name": "Christmas Quilt Exhibition",
       "start": "2027-01-09T10:00:00",
@@ -5272,6 +5256,22 @@
       "category": "Exhibits & Galleries",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
+      "image": "",
+      "is_free": true,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_394a29637670",
+      "name": "Quad City Arts Gallery Exhibition",
+      "start": "2027-01-09T10:00:00",
+      "end": "",
+      "venue": "Quad City Arts",
+      "address": "1715 2nd Ave.",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Exhibits & Galleries",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
       "image": "",
       "is_free": true,
       "source": "visitquadcities.com"
@@ -5725,22 +5725,6 @@
       "source": "bettendorflibrary.com"
     },
     {
-      "id": "vqc_25a7d1bc63cd",
-      "name": "Sesame Street Live Elmos Got The Moves",
-      "start": "2027-01-14T18:00:00",
-      "end": "",
-      "venue": "Adler Theatre",
-      "address": "136 E 3rd Street",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "Family-Friendly|Theatre, Dance & Film",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13842&sort_cat=",
-      "image": "",
-      "is_free": false,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_a5fb58b2aabc",
       "name": "Paint Nite Prairie Snowscape at The Crane and Pelican Cafe",
       "start": "2027-01-14T18:00:00",
@@ -5752,6 +5736,22 @@
       "category": "Classes & Lectures|Family-Friendly|Festivals & Events|LGBTQ+|Seasonal",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13926&sort_cat=",
+      "image": "",
+      "is_free": false,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_25a7d1bc63cd",
+      "name": "Sesame Street Live Elmos Got The Moves",
+      "start": "2027-01-14T18:00:00",
+      "end": "",
+      "venue": "Adler Theatre",
+      "address": "136 E 3rd Street",
+      "city": "Davenport",
+      "state": "IA",
+      "category": "Family-Friendly|Theatre, Dance & Film",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13842&sort_cat=",
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
@@ -5869,22 +5869,6 @@
       "source": "thespotlighttheatreqc.com"
     },
     {
-      "id": "vqc_1f038267a510",
-      "name": "Quad City Arts Gallery Exhibition",
-      "start": "2027-01-16T10:00:00",
-      "end": "",
-      "venue": "Quad City Arts",
-      "address": "1715 2nd Ave.",
-      "city": "Rock Island",
-      "state": "IL",
-      "category": "Exhibits & Galleries",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_2703c4b1a61e",
       "name": "Christmas Quilt Exhibition",
       "start": "2027-01-16T10:00:00",
@@ -5896,6 +5880,22 @@
       "category": "Exhibits & Galleries",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
+      "image": "",
+      "is_free": true,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_1f038267a510",
+      "name": "Quad City Arts Gallery Exhibition",
+      "start": "2027-01-16T10:00:00",
+      "end": "",
+      "venue": "Quad City Arts",
+      "address": "1715 2nd Ave.",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Exhibits & Galleries",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
       "image": "",
       "is_free": true,
       "source": "visitquadcities.com"
@@ -6205,22 +6205,6 @@
       "source": "bettendorflibrary.com"
     },
     {
-      "id": "vqc_e98a94abf8eb",
-      "name": "Christmas Quilt Exhibition",
-      "start": "2027-01-19T10:00:00",
-      "end": "",
-      "venue": "Smith Studio and Gallery",
-      "address": "124 South State Street",
-      "city": "Geneseo",
-      "state": "IL",
-      "category": "Exhibits & Galleries",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_b91db79b63bc",
       "name": "Quad City Arts Gallery Exhibition",
       "start": "2027-01-19T10:00:00",
@@ -6232,6 +6216,22 @@
       "category": "Exhibits & Galleries",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
+      "image": "",
+      "is_free": true,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_e98a94abf8eb",
+      "name": "Christmas Quilt Exhibition",
+      "start": "2027-01-19T10:00:00",
+      "end": "",
+      "venue": "Smith Studio and Gallery",
+      "address": "124 South State Street",
+      "city": "Geneseo",
+      "state": "IL",
+      "category": "Exhibits & Galleries",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
       "image": "",
       "is_free": true,
       "source": "visitquadcities.com"
@@ -6397,22 +6397,6 @@
       "source": "bettendorflibrary.com"
     },
     {
-      "id": "vqc_a4d6afd29f9b",
-      "name": "Silent Directed Retreat in Illinois Quad Cities at Benet House Retreat Center themed Jesus said Follow Me",
-      "start": "2027-01-20T16:00:00",
-      "end": "",
-      "venue": "",
-      "address": "",
-      "city": "Quad Cities",
-      "state": "",
-      "category": "Classes & Lectures|Health & Wellness",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13057&sort_cat=",
-      "image": "",
-      "is_free": false,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_aa5dbf911740",
       "name": "Bettendorf Parks and Recreation Beginner Youth Pickleball Clinic",
       "start": "2027-01-20T16:00:00",
@@ -6424,6 +6408,22 @@
       "category": "Health & Wellness|Races, Tournaments & Sports",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13690&sort_cat=",
+      "image": "",
+      "is_free": false,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_a4d6afd29f9b",
+      "name": "Silent Directed Retreat in Illinois Quad Cities at Benet House Retreat Center themed Jesus said Follow Me",
+      "start": "2027-01-20T16:00:00",
+      "end": "",
+      "venue": "",
+      "address": "",
+      "city": "Quad Cities",
+      "state": "",
+      "category": "Classes & Lectures|Health & Wellness",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13057&sort_cat=",
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
@@ -6477,22 +6477,6 @@
       "source": "bettendorflibrary.com"
     },
     {
-      "id": "vqc_0093221dcdea",
-      "name": "Quad City Arts Gallery Exhibition",
-      "start": "2027-01-21T10:00:00",
-      "end": "",
-      "venue": "Quad City Arts",
-      "address": "1715 2nd Ave.",
-      "city": "Rock Island",
-      "state": "IL",
-      "category": "Exhibits & Galleries",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_0f54393cfca7",
       "name": "Christmas Quilt Exhibition",
       "start": "2027-01-21T10:00:00",
@@ -6504,6 +6488,22 @@
       "category": "Exhibits & Galleries",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
+      "image": "",
+      "is_free": true,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_0093221dcdea",
+      "name": "Quad City Arts Gallery Exhibition",
+      "start": "2027-01-21T10:00:00",
+      "end": "",
+      "venue": "Quad City Arts",
+      "address": "1715 2nd Ave.",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Exhibits & Galleries",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
       "image": "",
       "is_free": true,
       "source": "visitquadcities.com"
@@ -6637,22 +6637,6 @@
       "source": "qcso.org"
     },
     {
-      "id": "vqc_e97a909f7e42",
-      "name": "Quad City Arts Gallery Exhibition",
-      "start": "2027-01-23T10:00:00",
-      "end": "",
-      "venue": "Quad City Arts",
-      "address": "1715 2nd Ave.",
-      "city": "Rock Island",
-      "state": "IL",
-      "category": "Exhibits & Galleries",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_451ad0737536",
       "name": "Christmas Quilt Exhibition",
       "start": "2027-01-23T10:00:00",
@@ -6664,6 +6648,22 @@
       "category": "Exhibits & Galleries",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13863&sort_cat=",
+      "image": "",
+      "is_free": true,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_e97a909f7e42",
+      "name": "Quad City Arts Gallery Exhibition",
+      "start": "2027-01-23T10:00:00",
+      "end": "",
+      "venue": "Quad City Arts",
+      "address": "1715 2nd Ave.",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Exhibits & Galleries",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13938&sort_cat=",
       "image": "",
       "is_free": true,
       "source": "visitquadcities.com"
@@ -6749,22 +6749,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "vqc_add86049039b",
-      "name": "PCB  Professional Championship Bull Riders",
-      "start": "2027-01-23T19:30:00",
-      "end": "",
-      "venue": "Vibrant Arena at the Mark",
-      "address": "1201 River Dr",
-      "city": "Moline",
-      "state": "IL",
-      "category": "Races, Tournaments & Sports",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13878&sort_cat=",
-      "image": "",
-      "is_free": false,
-      "source": "visitquadcities.com"
-    },
-    {
       "id": "vqc_e9de6e08058e",
       "name": "Hairball",
       "start": "2027-01-23T19:30:00",
@@ -6776,6 +6760,22 @@
       "category": "Live Music",
       "description": "",
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13988&sort_cat=",
+      "image": "",
+      "is_free": false,
+      "source": "visitquadcities.com"
+    },
+    {
+      "id": "vqc_add86049039b",
+      "name": "PCB  Professional Championship Bull Riders",
+      "start": "2027-01-23T19:30:00",
+      "end": "",
+      "venue": "Vibrant Arena at the Mark",
+      "address": "1201 River Dr",
+      "city": "Moline",
+      "state": "IL",
+      "category": "Races, Tournaments & Sports",
+      "description": "",
+      "url": "https://visitquadcities.com/calendarembed/event?eventid=13878&sort_cat=",
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
