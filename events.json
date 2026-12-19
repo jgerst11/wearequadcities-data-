@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-18T21:26:21.361902+00:00",
-  "total": 558,
+  "generated": "2026-12-19T03:00:17.371020+00:00",
+  "total": 554,
   "feeds": [
     {
       "source": "commonchordqc.org",
-      "events": 13,
+      "events": 14,
       "status": "ok"
     },
     {
@@ -14,12 +14,12 @@
     },
     {
       "source": "mvfair.com",
-      "events": 12,
+      "events": 9,
       "status": "ok"
     },
     {
       "source": "moline.il.us",
-      "events": 3,
+      "events": 2,
       "status": "ok"
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "source": "bettendorflibrary.com",
-      "events": 145,
+      "events": 144,
       "status": "ok"
     },
     {
@@ -44,38 +44,6 @@
     }
   ],
   "events": [
-    {
-      "id": "org_cce9ced77c45",
-      "name": "Christmas Indoor Display Iowa Building",
-      "start": "2026-12-18",
-      "end": "",
-      "venue": "Mississippi Valley Fairgrounds",
-      "address": "",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "Festivals & Events",
-      "description": "",
-      "url": "https://mvfair.com/event/chrsitams-indoor-display-iowa-building/",
-      "image": "",
-      "is_free": false,
-      "source": "mvfair.com"
-    },
-    {
-      "id": "org_091892e37fe4",
-      "name": "Holiday Bounce House Extraveganza",
-      "start": "2026-12-18",
-      "end": "",
-      "venue": "Mississippi Valley Fairgrounds",
-      "address": "",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "Festivals & Events",
-      "description": "",
-      "url": "https://mvfair.com/event/holiday-bounce-house-extraveganza/",
-      "image": "",
-      "is_free": false,
-      "source": "mvfair.com"
-    },
     {
       "id": "vqc_681744ca38e5",
       "name": "Sadhana Yoga",
@@ -317,22 +285,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "org_489a3f8c1e9c",
-      "name": "Brown Bag Lunch",
-      "start": "2026-12-18T12:00:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Classes & Lectures",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/17930640",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
-    },
-    {
       "id": "vqc_a9e7e75a3f71",
       "name": "Yoga Asana",
       "start": "2026-12-18T16:30:00",
@@ -379,22 +331,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_e749af7070e2",
-      "name": "Mistletoe Mixer Pop Up Bar Shed",
-      "start": "2026-12-18T17:00:00",
-      "end": "",
-      "venue": "Mississippi Valley Fairgrounds",
-      "address": "",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "Festivals & Events",
-      "description": "",
-      "url": "https://mvfair.com/event/mistletoe-mixer-pop-up-bar-shed-9/",
-      "image": "",
-      "is_free": false,
-      "source": "mvfair.com"
     },
     {
       "id": "vqc_7bc48b0eebc7",
@@ -459,22 +395,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_7f871328c5d2",
-      "name": "Indoor Movie in the Park - The Grinch",
-      "start": "2026-12-18T18:00:00",
-      "end": "",
-      "venue": "",
-      "address": "1830 6th Avenue",
-      "city": "Moline",
-      "state": "IL",
-      "category": "Family-Friendly",
-      "description": "",
-      "url": "https://moline.il.us/Calendar.aspx?EID=6744",
-      "image": "",
-      "is_free": false,
-      "source": "moline.il.us"
     },
     {
       "id": "vqc_11a389126b4e",
@@ -1112,7 +1032,7 @@
       "category": "",
       "description": "Get ready to jingle all the way with the Big River Brass Band at their holiday concert, it's gonna be a festive blast!",
       "url": "https://www.eventbrite.com/e/big-river-brass-band-holiday-concert-3-pm-tickets-2005084641137",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198320897%2F2907246050551%2F1%2Foriginal.20261119-142658?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=559c38f472de512f6d55c598e1f12061",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198320897%2F2907246050551%2F1%2Foriginal.20261119-142658?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9c0166b01df9da0e4d28a968c3f5b7a2",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -3624,7 +3544,7 @@
       "category": "",
       "description": "Join Genesis Hey Krick and Scott Naumann in Bettendorf to talk AI, changing customer expectations, and the relationships that help you grow.",
       "url": "https://www.eventbrite.com/e/impact-partners-how-to-grow-your-business-in-a-changing-world-tickets-2006828750816",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199836559%2F8466754293%2F1%2Foriginal.20261215-153447?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=003557e404ae84bcdcdd8117be38ffec",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199836559%2F8466754293%2F1%2Foriginal.20261215-153447?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a8f52e665239158a0c5bfb85b3f1abf2",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -4184,7 +4104,7 @@
       "category": "",
       "description": "Join us this New Years Eve at 9:30pm for a HILARIOUS comedy showcase to bring in the new year!",
       "url": "https://www.eventbrite.com/e/nye-comedy-at-front-steet-brewery-taproom-tickets-2004467201358",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197401350%2F2715140741111%2F1%2Foriginal.20261106-025803?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.479&fp-y=0.339&s=8f4cf9eac743406d5fafe01ff363b6a9",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197401350%2F2715140741111%2F1%2Foriginal.20261106-025803?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.479&fp-y=0.339&s=912c5157b86d42db3651d5fa6bb48415",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -5432,7 +5352,7 @@
       "category": "",
       "description": "“Tribute” takes its title from two appealing cello pieces by Casarrubios and Golijov.  Music of Beethoven and Schumann complete the program.",
       "url": "https://www.eventbrite.com/e/chamber-music-quad-cities-presents-tribute-tickets-2005605758814",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198881371%2F239215152002%2F1%2Foriginal.20261129-233131?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=0.082&s=09aef623e00642d37c6b61cdc27111bf",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198881371%2F239215152002%2F1%2Foriginal.20261129-233131?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=0.082&s=3c9c243f6dd759c456a3177452abc979",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -5608,7 +5528,7 @@
       "category": "",
       "description": "A free, peer-led support group for people living with Functional Neurological Disorder (FND) — and the people who love them.",
       "url": "https://www.eventbrite.com/e/quad-cities-fnd-support-group-monthly-meeting-tickets-2005930818075",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=dc257c290352afca1bb76170308c9ad7",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=3412d0bff55374c53494800e01e5fea8",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -7640,7 +7560,7 @@
       "category": "",
       "description": "Taste 8+ varieties of Ukrainian borsch! Enjoy Motanka doll making, a pysanka display, volunteer stories, and authentic souvenirs.",
       "url": "https://www.eventbrite.com/e/taste-of-ukraine-the-annual-quad-cities-borsch-festival-2027-tickets-2006054920268",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199322870%2F1630578988953%2F1%2Foriginal.20261207-101341?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=63bfd885ffc5bff8bfbfed8074a3a92e",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199322870%2F1630578988953%2F1%2Foriginal.20261207-101341?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=93b75b008b92f07dc27eadfa025392d7",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -8968,6 +8888,22 @@
       "category": "Live Music",
       "description": "",
       "url": "https://www.commonchordqc.org/event/magoo/",
+      "image": "",
+      "is_free": false,
+      "source": "commonchordqc.org"
+    },
+    {
+      "id": "org_26a978bf9cf6",
+      "name": "Horseshoes & Hand Grenades",
+      "start": "2027-03-19T20:00:00",
+      "end": "",
+      "venue": "Redstone Room at Common Chord",
+      "address": "131 W 2nd Street",
+      "city": "Davenport",
+      "state": "IA",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://www.commonchordqc.org/event/horseshoeshandgrenades/",
       "image": "",
       "is_free": false,
       "source": "commonchordqc.org"
