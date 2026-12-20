@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-20T16:57:22.454906+00:00",
+  "updated": "2026-12-20T23:08:39.523878+00:00",
   "items": [
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Davenport man charged after 15-year-old shot at gun range",
+      "summary": "A 15-year-old suffered serious injuries after being shot at a Scott County gun range. A Davenport man faces a felony charge.",
+      "url": "https://www.wqad.com/article/news/crime/man-charged-after-15-year-old-shot-at-gun-range/526-a1f0e5a9-dadf-4a0d-96e2-fc052bad7974",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WNEP/images/fa9f980a-7222-4485-aa73-714724025fcd/fa9f980a-7222-4485-aa73-714724025fcd_750x422.jpg",
+      "category": "crime"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Davenport man charged after teenager shot at shooting range",
+      "summary": "A Davenport man has been charged after a teenager was shot Dec. 6 at the Cody Shooting Complex near Long Grove.",
+      "url": "https://www.kwqc.com/2026/12/20/davenport-man-charged-after-teenager-shot-shooting-range/",
+      "time": "2 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//CH7GLVKOHFDKXP5ME7OKLRW4PQ.jpg?auth=12e48eabde91ca6c648ae633259082ee0eb216d22e0e6b396f634f5ec9d5cfdf&smart=false",
+      "category": ""
+    },
     {
       "source": "WHBF / OurQuadCities",
       "badge": "QC",
@@ -8,7 +30,7 @@
       "headline": "Some fans drive for hours to cheer on the Hawkeyes at Neyland Stadium",
       "summary": "Some Iowa Hawkeyes fans drove for hours to see the Hawks play Tennessee on Saturday at Neyland Stadium. Feel the energy and hear what the fans have to say when …",
       "url": "https://www.ourquadcities.com/news/local-news/some-fans-drive-for-hours-to-cheer-on-the-hawkeyes-at-neyland-stadium/",
-      "time": "6 h ago",
+      "time": "13 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/hawks.jpg-e1797774433163.png?w=467",
       "category": "Local News"
     },
@@ -19,7 +41,7 @@
       "headline": "QC Community Foundation Front Porch Fund awards $75,000 to renovate home",
       "summary": "The Front Porch Fund at the Quad Cities Community Foundation has awarded $75,000 to Rejuvenate Housing to renovate a vacant house at 930 W. 14th St., Davenport,…",
       "url": "https://www.ourquadcities.com/news/local-news/qc-community-foundation-front-porch-fund-awards-75000-to-renovate-home/",
-      "time": "10 h ago",
+      "time": "17 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/11/Quad-Cities-Community-Foundation.jpg?w=900",
       "category": "Local News"
     },
@@ -30,7 +52,7 @@
       "headline": "More warm days to add to the tally",
       "summary": "After things have cooled down from just this past week in the Quad Cities with temperatures staying close to normal in the mid 30s, another warm spell is on the…",
       "url": "https://www.ourquadcities.com/news/local-news/more-warm-days-to-add-to-the-tally/",
-      "time": "13 h ago",
+      "time": "20 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/05/warm-weather-GENERIC.jpg?w=900",
       "category": "Local News"
     },
@@ -41,7 +63,7 @@
       "headline": "What to know about Illinois' new e-bike, e-scooter restrictions that begin Jan. 1",
       "summary": "The law is aimed at restricting youth from riding devices that travel at high speeds.",
       "url": "https://www.wqad.com/article/news/politics/illinois-politics/illinois-ebike-escooter-restrictions-new-law-january-1-2027/526-d16a8466-5987-41de-ba43-b433558c6eb1",
-      "time": "18 h ago",
+      "time": "1d ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/d9d00a4a-9dbb-4567-a78d-ab27c0050d3e/20261219T220225/d9d00a4a-9dbb-4567-a78d-ab27c0050d3e_750x422.jpg",
       "category": "illinois-politics"
     },
@@ -52,7 +74,7 @@
       "headline": "Iowa upsets Tennessee in opening round of CFP",
       "summary": "Iowa built a 16-0 lead against Tennessee paving the way for a 25-24 victory in the opening round of the College Football Playoff.",
       "url": "https://www.kwqc.com/2026/12/19/iowa-upsets-tennessee-opening-round-cfp/",
-      "time": "20 h ago",
+      "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//DHJDGRTRPZHFVNHZ3PRHPV3TKU.jpg?auth=98135563f4d9f38a5d17a2fe175507acbe0bcf1a110b39a73c16daac3a762166&smart=false",
       "category": ""
     },
@@ -63,7 +85,7 @@
       "headline": "It just means more! Iowa defeats Tennessee in College Football Playoff",
       "summary": "Hawkeye fans, December 12, 2026, is a day that will go down in Iowa football history. The Iowa Hawkeyes are moving on to the College Football Playoff Quarterfin…",
       "url": "https://www.ourquadcities.com/sports/hawkeye-headquarters/it-just-means-more-iowa-defeats-tennessee-in-college-football-playoff/",
-      "time": "20 h ago",
+      "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/GettyImages-2310034406.jpg?w=900",
       "category": "Hawkeye Headquarters"
     },
@@ -74,7 +96,7 @@
       "headline": "Iowa wins first ever college football playoff game knocking off Tennessee 25-24, will play Notre Dame next",
       "summary": "George MacIntyre’s 4th and 4 pass went over his intended target Radarious Jackson’s head. The Hawkeyes’ kneeled the ball three times to win the game.",
       "url": "https://www.kwqc.com/2026/12/19/iowa-gearing-up-first-ever-college-football-playoff-matchup-against-tennessee/",
-      "time": "20 h ago",
+      "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//L4IGULYXMNECPMFXFFXOTBRMHE.jpg?auth=6a25243ab8443e5f591c6b7fa16734a993ab2f2de92002c84266cfe0bd9e015b&smart=false",
       "category": ""
     },
@@ -85,7 +107,7 @@
       "headline": "Iowa defeats Tennessee 25-24 in College Football Playoffs",
       "summary": "The Iowa Hawkeyes face the Tennessee Volunteers in the First Round of the College Football Playoffs.",
       "url": "https://www.kwqc.com/2026/12/19/iowa-leads-tennessee-after-first-quarter-college-football-playoff-game/",
-      "time": "22 h ago",
+      "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//OGEIGLAE6RAUHKWHOTKB44UW4I.jpg?auth=daad24076703d71c896cec7f9db9c13a73c4a2098754fed38f26e726fb62e799&smart=false",
       "category": ""
     },
@@ -110,28 +132,6 @@
       "time": "1d ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/c06f57cf-04b6-4742-8754-3a8ab104a91e/20251102T191316/c06f57cf-04b6-4742-8754-3a8ab104a91e_750x422.jpg",
       "category": "crime"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Iowa City officers justified in fatal shooting of Nebraska man, attorney general finds",
-      "summary": "Two Iowa City officers were cleared in the fatal shooting of a Nebraska man who threatened police with a knife while repeatedly saying he wanted to die.",
-      "url": "https://www.wqad.com/article/news/crime/iowa-city-officers-justified-in-fatal-shooting/526-ba1e9238-46fb-402e-93a3-9ce60e89b73e",
-      "time": "1d ago",
-      "image": "https://media.tegna-media.com/assets/WOI/images/9d7e1834-eee8-4ea6-818e-931c64d4bbd5/20260422T222700/9d7e1834-eee8-4ea6-818e-931c64d4bbd5_750x422.jpg",
-      "category": "crime"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Iowa Lottery website, app back online after outage",
-      "summary": "The Iowa Lottery website and app remained offline Friday morning amid a service outage.",
-      "url": "https://www.kwqc.com/2026/12/18/iowa-lottery-website-app-knocked-offline/",
-      "time": "1d ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//24W6QDN24FGCRBBAYK4R26EHYA.jpg?auth=86ae0ddb8335914d70395d1580e8c183279516c2dd35816ea8fc11b74b193492&smart=false",
-      "category": ""
     }
   ]
 }
