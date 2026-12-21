@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-20T23:08:39.523878+00:00",
+  "updated": "2026-12-21T04:27:22.476486+00:00",
   "items": [
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Former bishop who oversaw Quad Cities Catholic parishes dies at 79",
+      "summary": "Bishop Daniel R. Jenky, who oversaw Catholic parishes in the Illinois Quad Cities during his 20 years leading the Diocese of Peoria, has died at 79.",
+      "url": "https://www.wqad.com/article/life/faith/former-bishop-who-oversaw-quad-cities-catholic-parishes-dies-at-79/526-aa89347d-905b-4b46-b4d2-22dd1efe25f3",
+      "time": "59 min ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/c40f2714-6a63-4662-a5b3-480267eadce9/20261221T025505/c40f2714-6a63-4662-a5b3-480267eadce9_750x422.jpg",
+      "category": "faith"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "QCA community rallies around mom with devastating cancer diagnosis",
+      "summary": "During this season of giving, a Quad-City community came together to support a family whose mother received a devastating cancer diagnosis. Our Quad Cities News…",
+      "url": "https://www.ourquadcities.com/news/local-news/qca-community-rallies-around-mom-with-devastating-cancer-diagnosis/",
+      "time": "1 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_df75af.png?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "LeClaire small businesses see holiday boost as shoppers buy local",
+      "summary": "Two LeClaire small business are filled with cheer as the Quad Cities community is shopping locally this holiday season.",
+      "url": "https://www.wqad.com/article/money/business/small-business/leclaire-small-businesses-see-holiday-boost-as-shoppers-buy-local/526-a81b499b-3fe6-463c-a25b-de98b5db2fb2",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/ede6d224-610a-4e99-afe7-0387a841a63f/20261221T031204/ede6d224-610a-4e99-afe7-0387a841a63f_750x422.jpg",
+      "category": "small-business"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Davenport man faces gun-related charge after teen injured at shooting complex",
+      "summary": "A 56-year-old Davenport man faces a felony gun-related charge after a teenager was seriously injured at a Quad Cities shooting facility, according to Scott Coun…",
+      "url": "https://www.ourquadcities.com/news/local-news/davenport-man-faces-gun-related-charge-after-teen-injured-at-shooting-complex/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Todd-Strom-mug-shot.jpg?w=900",
+      "category": "Local News"
+    },
     {
       "source": "WQAD",
       "badge": "8",
@@ -8,7 +52,7 @@
       "headline": "Davenport man charged after 15-year-old shot at gun range",
       "summary": "A 15-year-old suffered serious injuries after being shot at a Scott County gun range. A Davenport man faces a felony charge.",
       "url": "https://www.wqad.com/article/news/crime/man-charged-after-15-year-old-shot-at-gun-range/526-a1f0e5a9-dadf-4a0d-96e2-fc052bad7974",
-      "time": "1 h ago",
+      "time": "4 h ago",
       "image": "https://media.tegna-media.com/assets/WNEP/images/fa9f980a-7222-4485-aa73-714724025fcd/fa9f980a-7222-4485-aa73-714724025fcd_750x422.jpg",
       "category": "crime"
     },
@@ -19,7 +63,7 @@
       "headline": "Davenport man charged after teenager shot at shooting range",
       "summary": "A Davenport man has been charged after a teenager was shot Dec. 6 at the Cody Shooting Complex near Long Grove.",
       "url": "https://www.kwqc.com/2026/12/20/davenport-man-charged-after-teenager-shot-shooting-range/",
-      "time": "2 h ago",
+      "time": "7 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//CH7GLVKOHFDKXP5ME7OKLRW4PQ.jpg?auth=12e48eabde91ca6c648ae633259082ee0eb216d22e0e6b396f634f5ec9d5cfdf&smart=false",
       "category": ""
     },
@@ -30,7 +74,7 @@
       "headline": "Some fans drive for hours to cheer on the Hawkeyes at Neyland Stadium",
       "summary": "Some Iowa Hawkeyes fans drove for hours to see the Hawks play Tennessee on Saturday at Neyland Stadium. Feel the energy and hear what the fans have to say when …",
       "url": "https://www.ourquadcities.com/news/local-news/some-fans-drive-for-hours-to-cheer-on-the-hawkeyes-at-neyland-stadium/",
-      "time": "13 h ago",
+      "time": "18 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/hawks.jpg-e1797774433163.png?w=467",
       "category": "Local News"
     },
@@ -41,19 +85,8 @@
       "headline": "QC Community Foundation Front Porch Fund awards $75,000 to renovate home",
       "summary": "The Front Porch Fund at the Quad Cities Community Foundation has awarded $75,000 to Rejuvenate Housing to renovate a vacant house at 930 W. 14th St., Davenport,…",
       "url": "https://www.ourquadcities.com/news/local-news/qc-community-foundation-front-porch-fund-awards-75000-to-renovate-home/",
-      "time": "17 h ago",
+      "time": "22 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/11/Quad-Cities-Community-Foundation.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "More warm days to add to the tally",
-      "summary": "After things have cooled down from just this past week in the Quad Cities with temperatures staying close to normal in the mid 30s, another warm spell is on the…",
-      "url": "https://www.ourquadcities.com/news/local-news/more-warm-days-to-add-to-the-tally/",
-      "time": "20 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/05/warm-weather-GENERIC.jpg?w=900",
       "category": "Local News"
     },
     {
@@ -79,17 +112,6 @@
       "category": ""
     },
     {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "It just means more! Iowa defeats Tennessee in College Football Playoff",
-      "summary": "Hawkeye fans, December 12, 2026, is a day that will go down in Iowa football history. The Iowa Hawkeyes are moving on to the College Football Playoff Quarterfin…",
-      "url": "https://www.ourquadcities.com/sports/hawkeye-headquarters/it-just-means-more-iowa-defeats-tennessee-in-college-football-playoff/",
-      "time": "1d ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/GettyImages-2310034406.jpg?w=900",
-      "category": "Hawkeye Headquarters"
-    },
-    {
       "source": "KWQC TV6",
       "badge": "6",
       "color": "brand",
@@ -110,28 +132,6 @@
       "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//OGEIGLAE6RAUHKWHOTKB44UW4I.jpg?auth=daad24076703d71c896cec7f9db9c13a73c4a2098754fed38f26e726fb62e799&smart=false",
       "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Iowa nurse sentenced for stealing fentanyl from patients during surgery",
-      "summary": "An Iowa nurse anesthetist was sentenced to prison for stealing fentanyl from patients, including one who was left \"thrashing\" in pain during surgery.",
-      "url": "https://www.wqad.com/article/news/crime/iowa-nurse-sentenced-for-stealing-fentanyl/526-78984ab2-690b-49a7-b108-26798edf715f",
-      "time": "1d ago",
-      "image": "https://media.tegna-media.com/assets/WNEP/images/e90a12a2-b61e-477e-b3d7-f1e7ecce68c2/e90a12a2-b61e-477e-b3d7-f1e7ecce68c2_750x422.jpg",
-      "category": "crime"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Sheriff: Scott County correctional officer arrested for sexual misconduct with an inmate",
-      "summary": "The Iowa Division of Criminal Investigation looked into reports of suspicious activity in the Scott County Jail female housing unit.",
-      "url": "https://www.wqad.com/article/news/crime/scott-county-correctional-officer-charged-sexual-misconduct-inmate/526-6b50de37-9636-416b-a0d1-e92b7631aec3",
-      "time": "1d ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/c06f57cf-04b6-4742-8754-3a8ab104a91e/20251102T191316/c06f57cf-04b6-4742-8754-3a8ab104a91e_750x422.jpg",
-      "category": "crime"
     }
   ]
 }
