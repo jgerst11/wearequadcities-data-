@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-21T07:00:06.824444+00:00",
+  "updated": "2026-12-21T17:39:45.930195+00:00",
   "items": [
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "2 arrested after knifepoint robbery in Davenport",
+      "summary": "Two people were arrested Saturday after Davenport police say they threatened a person with a knife and robbed them.",
+      "url": "https://www.kwqc.com/2026/12/21/2-arrested-after-knifepoint-robbery-davenport/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//HJ7OWPGBEVFWHJ7MYRPWP3KZI4.jpg?auth=72b40743e88d435fbcce3ed18e502f40483abd244ac2e77cc1484cb9a1b79d19&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Families welcome Santa in Milan for a holiday firehouse visit",
+      "summary": "Santa Claus swapped his sleigh for a fire truck as he made a holiday stop at the Blackhawk Fire Station, continuing a tradition that has brought smiles to local…",
+      "url": "https://www.kwqc.com/2026/12/21/families-welcome-santa-milan-holiday-firehouse-visit/",
+      "time": "4 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//ZYWRUUQ5MVFJTNVGVCVUKPYKOQ.jpg?auth=5fee5f43c9fa325f6d7f0a551daa4ec00f7a872f61bc3ff813cfbd929a2acc5a&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Hubbell-Waterman Foundation awards Girl Scouts $15,000 grant",
+      "summary": "The Hubbell-Waterman Foundation has awarded a $15,000 grant to Girl Scouts of Eastern Iowa and Western Illinois to support free, staff-led programs for girls in…",
+      "url": "https://www.ourquadcities.com/news/local-news/hubbell-waterman-foundation-awards-girl-scouts-15000-grant/",
+      "time": "9 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Angela1.jpeg?w=640",
+      "category": "Local News"
+    },
     {
       "source": "WHBF / OurQuadCities",
       "badge": "QC",
@@ -8,7 +41,7 @@
       "headline": "Illinois population decline is third-worst in nation: Illinois Policy Institute",
       "summary": "There's a concerning increase in people moving out of Illinois. The Illinois Policy Institute, a conservative think tank, says nearly 30,000 people moved out of…",
       "url": "https://www.ourquadcities.com/news/illinois-population-decline-is-third-worse-in-nation-illinois-policy-institute/",
-      "time": "35 min ago",
+      "time": "11 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/decline.png?w=494",
       "category": "News"
     },
@@ -19,7 +52,7 @@
       "headline": "Iowa teens will soon need parental permission to scroll past two hours",
       "summary": "DES MOINES, Iowa (WHO 13) — Iowa teenagers scrolling through Facebook and Instagram this weekend may have noticed something new. A reminder to put down their ph…",
       "url": "https://www.ourquadcities.com/news/local-news/iowa-teens-will-soon-need-parental-permission-to-scroll-past-two-hours/",
-      "time": "55 min ago",
+      "time": "11 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/688ac161bb5602.96083574-e1762558966620.jpeg?w=800",
       "category": "Local News"
     },
@@ -30,7 +63,7 @@
       "headline": "A very warm December",
       "summary": "As we approach the Christmas week, temperatures have been way above normal in the Quad Cities for the month of December. With still a week and a half to go for …",
       "url": "https://www.ourquadcities.com/news/local-news/a-very-warm-december/",
-      "time": "1 h ago",
+      "time": "12 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/05/warm-weather-GENERIC.jpg?w=900",
       "category": "Local News"
     },
@@ -41,20 +74,9 @@
       "headline": "Former bishop who oversaw Quad Cities Catholic parishes dies at 79",
       "summary": "Bishop Daniel R. Jenky, who oversaw Catholic parishes in the Illinois Quad Cities during his 20 years leading the Diocese of Peoria, has died at 79.",
       "url": "https://www.wqad.com/article/life/faith/former-bishop-who-oversaw-quad-cities-catholic-parishes-dies-at-79/526-aa89347d-905b-4b46-b4d2-22dd1efe25f3",
-      "time": "2 h ago",
+      "time": "13 h ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/c40f2714-6a63-4662-a5b3-480267eadce9/20261221T025505/c40f2714-6a63-4662-a5b3-480267eadce9_750x422.jpg",
       "category": "faith"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "QCA community rallies around mom with devastating cancer diagnosis",
-      "summary": "During this season of giving, a Quad-City community came together to support a family whose mother received a devastating cancer diagnosis. Our Quad Cities News…",
-      "url": "https://www.ourquadcities.com/news/local-news/qca-community-rallies-around-mom-with-devastating-cancer-diagnosis/",
-      "time": "3 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_df75af.png?w=900",
-      "category": "Local News"
     },
     {
       "source": "WQAD",
@@ -63,7 +85,7 @@
       "headline": "LeClaire small businesses see holiday boost as shoppers buy local",
       "summary": "Two LeClaire small business are filled with cheer as the Quad Cities community is shopping locally this holiday season.",
       "url": "https://www.wqad.com/article/money/business/small-business/leclaire-small-businesses-see-holiday-boost-as-shoppers-buy-local/526-a81b499b-3fe6-463c-a25b-de98b5db2fb2",
-      "time": "3 h ago",
+      "time": "14 h ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/ede6d224-610a-4e99-afe7-0387a841a63f/20261221T031204/ede6d224-610a-4e99-afe7-0387a841a63f_750x422.jpg",
       "category": "small-business"
     },
@@ -74,7 +96,7 @@
       "headline": "Davenport man charged after 15-year-old shot at gun range",
       "summary": "A 15-year-old suffered serious injuries after being shot at a Scott County gun range. A Davenport man faces a felony charge.",
       "url": "https://www.wqad.com/article/news/crime/man-charged-after-15-year-old-shot-at-gun-range/526-a1f0e5a9-dadf-4a0d-96e2-fc052bad7974",
-      "time": "6 h ago",
+      "time": "17 h ago",
       "image": "https://media.tegna-media.com/assets/WNEP/images/fa9f980a-7222-4485-aa73-714724025fcd/fa9f980a-7222-4485-aa73-714724025fcd_750x422.jpg",
       "category": "crime"
     },
@@ -85,7 +107,7 @@
       "headline": "Davenport man charged after teenager shot at shooting range",
       "summary": "A Davenport man has been charged after a teenager was shot Dec. 6 at the Cody Shooting Complex near Long Grove.",
       "url": "https://www.kwqc.com/2026/12/20/davenport-man-charged-after-teenager-shot-shooting-range/",
-      "time": "9 h ago",
+      "time": "20 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//CH7GLVKOHFDKXP5ME7OKLRW4PQ.jpg?auth=12e48eabde91ca6c648ae633259082ee0eb216d22e0e6b396f634f5ec9d5cfdf&smart=false",
       "category": ""
     },
@@ -109,28 +131,6 @@
       "url": "https://www.kwqc.com/2026/12/19/iowa-upsets-tennessee-opening-round-cfp/",
       "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//DHJDGRTRPZHFVNHZ3PRHPV3TKU.jpg?auth=98135563f4d9f38a5d17a2fe175507acbe0bcf1a110b39a73c16daac3a762166&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Iowa wins first ever college football playoff game knocking off Tennessee 25-24, will play Notre Dame next",
-      "summary": "George MacIntyre’s 4th and 4 pass went over his intended target Radarious Jackson’s head. The Hawkeyes’ kneeled the ball three times to win the game.",
-      "url": "https://www.kwqc.com/2026/12/19/iowa-gearing-up-first-ever-college-football-playoff-matchup-against-tennessee/",
-      "time": "1d ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//L4IGULYXMNECPMFXFFXOTBRMHE.jpg?auth=6a25243ab8443e5f591c6b7fa16734a993ab2f2de92002c84266cfe0bd9e015b&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Iowa defeats Tennessee 25-24 in College Football Playoffs",
-      "summary": "The Iowa Hawkeyes face the Tennessee Volunteers in the First Round of the College Football Playoffs.",
-      "url": "https://www.kwqc.com/2026/12/19/iowa-leads-tennessee-after-first-quarter-college-football-playoff-game/",
-      "time": "1d ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//OGEIGLAE6RAUHKWHOTKB44UW4I.jpg?auth=daad24076703d71c896cec7f9db9c13a73c4a2098754fed38f26e726fb62e799&smart=false",
       "category": ""
     }
   ]
