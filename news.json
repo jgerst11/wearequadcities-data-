@@ -1,16 +1,82 @@
 {
-  "updated": "2026-12-22T01:58:58.592009+00:00",
+  "updated": "2026-12-22T07:00:06.208639+00:00",
   "items": [
     {
       "source": "WQAD",
       "badge": "8",
       "color": "slate",
-      "headline": "Police: Public asked to avoid part of West 3rd Street in Dixon, Illinois",
-      "summary": "The nature of the incident was not conveyed, and police said no additional information is available right now.",
-      "url": "https://www.wqad.com/article/news/local/public-safety/dixon-illinois-police-incident-response-monday-evening-west-third-street/526-60ad14d4-a4be-4f99-9446-9e6dcf2f9100",
-      "time": "18 min ago",
+      "headline": "Teamsters Local 90 representing UnityPoint nurses fired for speaking out about Iowa Clinic partnership ending",
+      "summary": "Four former UnityPoint nurses claim they were fired for publicly discussing the potential impacts of UnityPoint's ending partnership with The Iowa Clinic.",
+      "url": "https://www.wqad.com/article/news/health/unitypoint-nurses-fired-speaking-against-changes-loss-iowa-clinic-partnership-iowa-health/524-1858b142-fce1-4f36-8ead-017d1e019f88",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WOI/images/5a0964d2-5a25-407b-81ed-aaf123aee332/20261028T230559/5a0964d2-5a25-407b-81ed-aaf123aee332_750x422.jpg",
+      "category": "health"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Area cleared after police respond to call of shots fired in Dixon, Illinois",
+      "summary": "According to the Dixon Police Department, the incident appears to be isolated to two groups.",
+      "url": "https://www.wqad.com/article/news/crime/dixon-illinois-police-incident-response-monday-evening-west-third-street/526-60ad14d4-a4be-4f99-9446-9e6dcf2f9100",
+      "time": "2 h ago",
       "image": "https://media.tegna-media.com/assets/KIDY/images/c33343a9-bf18-42ca-b9e6-44e9bb89770c/20250811T211810/c33343a9-bf18-42ca-b9e6-44e9bb89770c_750x422.jpg",
-      "category": "public-safety"
+      "category": "crime"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Clinton City Council will vote on Iowa DNR order to pay fines, take corrective action",
+      "summary": "At a special meeting Tuesday, Dec. 22, the Clinton City Council will vote on a consent order for the city to pay $10,000 and take correction action at wastewate…",
+      "url": "https://www.ourquadcities.com/news/local-news/clinton-city-council-will-vote-on-iowa-dnr-order-to-pay-fines-take-corrective-action/",
+      "time": "2 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/02/Davenport-continues-flood-mitigation-plans-starting-with-wastewater-treatment-plant.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Part One: What happened to Sam Davis? A QC family still waits for answers:",
+      "summary": "There are still no answers to a man's mysterious death 11 years ago. And his mother wants to know how her son died. Sam Davis was found dead in the Mississippi …",
+      "url": "https://www.ourquadcities.com/news/local-news/part-one-what-happened-to-sam-davis-a-qc-family-still-waits-for-answers/",
+      "time": "2 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_69ee66.png?w=527",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Enjoying a bird's-eye view of QCA holiday lights",
+      "summary": "Beyond the strings of street lights, even stop lights, there's a different way to check out holiday lights around the QCA. Our Quad Cities News Gavin Waidelich …",
+      "url": "https://www.ourquadcities.com/news/local-news/enjoying-a-birds-eye-view-of-qca-holiday-lights/",
+      "time": "3 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_711ca4.png?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Quad Cities travelers keeping an eye on the forecast with system set to impact holiday travel",
+      "summary": "While the Quad Cities region isn't expected to see much severe weather, a major storm system impacting other U.S. cities is set to affect travel.",
+      "url": "https://www.wqad.com/article/weather/weather-impact/christmas-week-storm-system-united-states-weather-impact-travel-quad-cities/526-dc72a99d-590f-4104-ac42-2bb26b26f7ba",
+      "time": "3 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/a350dba6-3453-4fdc-852c-ec961d34908a/20261222T012454/a350dba6-3453-4fdc-852c-ec961d34908a_750x422.jpg",
+      "category": "weather-impact"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Illinois businesses to no longer require driver's licenses for employees",
+      "summary": "Illinois businesses will no longer be allowed to require employees have a driver's license in the new year. Under House Bill 4758, companies with at least 15 em…",
+      "url": "https://www.ourquadcities.com/news/local-news/illinois-businesses-to-no-longer-require-drivers-licenses-for-employees/",
+      "time": "3 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_2a0f22.png?w=900",
+      "category": "Local News"
     },
     {
       "source": "WQAD",
@@ -19,7 +85,7 @@
       "headline": "Rock Island offering free collection of Christmas trees",
       "summary": "The city of Rock Island will have free Christmas tree collection starting Jan. 4, 2027.",
       "url": "https://www.wqad.com/article/life/holidays/free-christmas-tree-collection-quad-cities/526-33641b85-1aa9-47f2-a8e2-fe1b82667071",
-      "time": "44 min ago",
+      "time": "5 h ago",
       "image": "https://media.tegna-media.com/assets/KENS/images/ce27af7a-3f8b-460e-b213-71751232c824/20241116T035847/ce27af7a-3f8b-460e-b213-71751232c824_750x422.jpg",
       "category": "holidays"
     },
@@ -30,53 +96,9 @@
       "headline": "Vacant 1890 Davenport property transforming into affordable family home",
       "summary": "Quad Cities Community Foundation and Rejuvenate Housing team up to redevelop a home for affordable housing.",
       "url": "https://www.kwqc.com/2026/12/22/vacant-1890-davenport-property-transforming-into-affordable-family-home/",
-      "time": "1 h ago",
+      "time": "6 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//KBA6WFNUN5HMLLWBZSSD5ILBSI.png?auth=29f383b8f9f83334a53f3232024cf5232c521f312f322d12fcb97d4ebd0372df&smart=false",
       "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Illinois to enact alert system for school crises",
-      "summary": "Illinois will join more than a dozen other states in the new year by enacting an alert system when a school experience a crisis. Alyssa's Law (enacted as HB 510…",
-      "url": "https://www.ourquadcities.com/news/local-news/illinois-to-enact-alert-system-for-school-crises/",
-      "time": "1 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/02/Illinois-schools-school-GENERIC-classroom-classrooms.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "A record high to start the Christmas week?",
-      "summary": "As we now hit the week of Christmas in the Quad Cities, things have gotten off to a fairly above normal start with highs in the mid 40s. But those temperatures …",
-      "url": "https://www.ourquadcities.com/news/local-news/a-record-high-to-start-the-christmas-week/",
-      "time": "1 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/02/all-time-weather-record-GENERIC-all-time.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Quad City Storm slip to second place ahead of pivotal weekend against Peoria",
-      "summary": "The Storm will play three more games before the end of the year, all on home ice. Two of those will be against Peoria, in a battle for first place in the SPHL.",
-      "url": "https://www.wqad.com/article/sports/local-sports/quad-city-storm-slip-second-place-peoria-rises-first-athens-rock-lobsters-losses-rebound-hockey/526-c9dd02a3-1f2e-4517-a9e5-8046cfaa7753",
-      "time": "2 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/eb71fd02-68df-4e6b-aed2-ee519d286e06/20261221T171435/eb71fd02-68df-4e6b-aed2-ee519d286e06_750x422.jpg",
-      "category": "local-sports"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "First FND support group in QCA will meet in Davenport",
-      "summary": "The Quad Cities FND Support Group - a free, peer-led support group for people living with Functional Neurological Disorder (FND) - will hold its first meeting f…",
-      "url": "https://www.ourquadcities.com/news/local-news/first-fnd-support-group-in-qca-will-meet-in-davenport/",
-      "time": "2 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2021/01/GettyImages-1134909210.jpg?w=900",
-      "category": "Local News"
     },
     {
       "source": "KWQC TV6",
@@ -85,7 +107,7 @@
       "headline": "Quad Cities airport prepares for Christmas travel rush amid terminal renovations",
       "summary": "Airport officials said they see an influx of holiday travelers based on the day of the week.",
       "url": "https://www.kwqc.com/2026/12/21/quad-cities-airport-prepares-christmas-travel-rush-amid-terminal-renovations/",
-      "time": "3 h ago",
+      "time": "8 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//C2YZVZSLDRCK3DDQIAL3BX7RJI.bmp?auth=e90fc600603fcb52ca0bed910c4a1b7d66f9bb52b5657bc8f7637c9518186ad4&smart=false",
       "category": ""
     },
@@ -96,20 +118,9 @@
       "headline": "Davenport elementary school provides 115 holiday meal boxes to families",
       "summary": "Jefferson Elementary School in Davenport gave 115 food boxes to local families to ensure students have reliable meals over the winter holiday break.",
       "url": "https://www.kwqc.com/2026/12/21/davenport-elementary-school-provides-115-holiday-meal-boxes-families/",
-      "time": "3 h ago",
+      "time": "8 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//KCILTJQKKRBEDEF7RCBMAU6QV4.jpg?auth=b8d2ff9f96b85e3d97d900f647f8f23eb51e215dce60442b1f81585c5064d8ba&smart=false",
       "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Rock Island Police: Gunshot detection system 98% effective",
-      "summary": "The Rock Island police chief says the department's new gunshot detection system is nearly 100% effective. Raven gunshot detection devices have been put in a one…",
-      "url": "https://www.ourquadcities.com/news/local-news/rock-island-police-gunshot-detection-system-98-effective/",
-      "time": "3 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_70010a.png?w=900",
-      "category": "Local News"
     },
     {
       "source": "KWQC TV6",
@@ -118,20 +129,9 @@
       "headline": "Iowa DNR orders Clinton to pay fine for violations that led to town wide odor",
       "summary": "The Iowa Department of Natural Resources has issued a consent order requiring the city of Clinton to pay a $10,000 fine and take corrective action at several wa…",
       "url": "https://www.kwqc.com/2026/12/21/iowa-dnr-orders-clinton-pay-fine-violations-that-led-town-wide-odor/",
-      "time": "4 h ago",
+      "time": "9 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//CGEMOQDW4NC6DORNLXYLSLRE2U.JPG?auth=116a0e763d92f4d7a8d96b30fc4c29032c1d79fe1f36d9e8645c4544faf9f995&smart=false",
       "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Iowa City man charged with attempted murder after stabbing at Pedestrian Mall",
-      "summary": "A 57-year-old man was charged with attempted murder after a person was stabbed multiple times in Iowa City on Sunday afternoon.",
-      "url": "https://www.wqad.com/article/news/crime/iowa-city-pedestrian-mall-stabbing-suspect-arrested-attempted-murder/526-b18456e0-8492-4f5e-bdee-5c0996fd8e7a",
-      "time": "4 h ago",
-      "image": "https://media.tegna-media.com/assets/WTOL/images/f5851753-ab8e-4cad-af15-2fc847e23ab6/20241208T170545/f5851753-ab8e-4cad-af15-2fc847e23ab6_750x422.jpg",
-      "category": "crime"
     }
   ]
 }
