@@ -15539,56 +15539,6 @@
       "sponsor_tier": "none"
     },
     {
-      "id": "rozz_tox",
-      "type": "business",
-      "name": "Rozz-Tox",
-      "slug": "rozz-tox",
-      "category": "eat_drink",
-      "entity_type": "Bar",
-      "tags": [
-        "restaurants"
-      ],
-      "attributes": [],
-      "address": "2108 3rd Avenue",
-      "city": "Rock Island",
-      "neighborhood": "",
-      "state": "IL",
-      "zip": "61201",
-      "phone": "",
-      "website": "http://www.rozztox.com/",
-      "hours": "Monday: Closed | Tuesday: Closed | Wednesday: 5:00 – 11:00 PM | Thursday: 5:00 – 11:00 PM | Friday: 5:00 PM – 12:00 AM | Saturday: 10:00 AM – 12:00 AM | Sunday: 10:00 AM – 3:00 PM",
-      "lat": "41.5096993",
-      "lng": "-90.5699272",
-      "description": "A rock-and-roll dive bar slinging inventive cocktails and late-night food.\n\nRozz-Tox wears its name like a badge—dimly lit, unapologetically loud, and full of the kind of people who show up on Wednesday nights because they want to, not because they have to. The cocktail menu reads like a punk rock setlist, with clever names and real technique behind each pour. Kitchen stays open late on weekends, which means 11 p.m. appetizers and the kind of Saturday crowd that rolls between here and the rest of Rock Island's growing nightlife.\n\nRozz-Tox sits on Rock Island's main drag, in a neighborhood that's quietly built its own identity separate from the bigger Quad Cities pull. It's exactly the kind of place that gets packed on weekends because locals have claimed it—the sort of spot worth a short drive or walk if you're looking for a night out that doesn't feel manufactured. Once you've been, you'll understand why the ratings stay strong and why regulars fiercely defend their corner.",
-      "rating": {
-        "google": "4.8",
-        "google_count": "356",
-        "yelp": "4.6",
-        "yelp_count": "37"
-      },
-      "social": {
-        "google": "https://maps.google.com/?cid=6078707438151195733",
-        "yelp": "https://www.yelp.com/biz/rozz-tox-rock-island",
-        "facebook": "",
-        "instagram": "",
-        "tripadvisor": ""
-      },
-      "photos": {
-        "primary": "entity_photos\\rozz_tox_photo_1.jpg",
-        "all": [
-          "entity_photos\\rozz_tox_photo_1.jpg",
-          "entity_photos\\rozz_tox_photo_2.jpg",
-          "entity_photos\\rozz_tox_photo_3.jpg"
-        ]
-      },
-      "guides": [
-        "hidden-gems"
-      ],
-      "seasonal": [],
-      "featured": false,
-      "sponsor_tier": "none"
-    },
-    {
       "id": "rutabaga_art",
       "type": "business",
       "name": "Rutabaga Art",
