@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T23:54:46.300172+00:00",
+  "generated": "2026-12-22T04:46:57.008628+00:00",
   "total": 491,
   "feeds": [
     {
@@ -221,22 +221,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "org_0b0de44a5db9",
-      "name": "Homeschool Domino Builders Club",
-      "start": "2026-12-21T13:00:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Classes & Lectures",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/16733611",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
-    },
-    {
       "id": "vqc_b099cc266472",
       "name": "Yoga Asana",
       "start": "2026-12-21T16:30:00",
@@ -331,22 +315,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_523582c77748",
-      "name": "Silence please!",
-      "start": "2026-12-21T18:30:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Classes & Lectures",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/17813966",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
     },
     {
       "id": "vqc_4dfe75d27c6e",
@@ -7899,6 +7867,38 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f24e98c28e3b07169b227a1f4f5d73ee",
       "is_free": false,
       "source": "eventbrite.com"
+    },
+    {
+      "id": "org_4c2d3811cc8c",
+      "name": "Tales for Tots",
+      "start": "2027-03-22T10:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17593499",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_3ff606843187",
+      "name": "Homeschool Domino Builders Club",
+      "start": "2027-03-22T13:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17733636",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
     }
   ]
 }
