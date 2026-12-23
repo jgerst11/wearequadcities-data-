@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:14:14.396974+00:00",
+  "updated": "2026-12-23T18:45:39.335770+00:00",
   "items": [
     {
       "source": "WVIK",
@@ -43,6 +43,17 @@
       "url": "https://www.wvik.org/wvik-top-stories/2026-12-08/rock-island-public-library-director-to-leave-for-bigger-job-in-oregon",
       "time": "14d ago",
       "image": "https://npr.brightspotcdn.com/dims4/default/b3b0863/2147483647/strip/false/crop/4032x3024+0+0/resize/704x528!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd4%2F89%2F868b46a94aada7ccd276a84d5c90%2Fripl3.jpg",
+      "category": ""
+    },
+    {
+      "source": "WVIK",
+      "badge": "WVIK",
+      "color": "slate",
+      "headline": "REVIEW: 'The Long Christmas Dinner' at the Black Box Theatre in Moline",
+      "summary": "The Long Christmas Dinner continues at The Black Box Theatre, 1623 – 5th Avenue in Moline, December 11 and 12 at 7:30 p.m. and Sunday December 13 at 2:00 p.m.",
+      "url": "https://www.wvik.org/news/2026-12-07/review-the-long-christmas-dinner-at-the-black-box-theatre-in-moline",
+      "time": "16d ago",
+      "image": "https://npr.brightspotcdn.com/dims4/default/36c0b9e/2147483647/strip/false/crop/2048x1024+0+0/resize/792x396!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2F20%2F04746d264068b59c3418fd5c6403%2Fcast-of-long-dinner.jpg",
       "category": ""
     }
   ]
