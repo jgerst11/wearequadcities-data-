@@ -1,27 +1,104 @@
 {
-  "updated": "2026-12-23T00:12:10.676199+00:00",
+  "updated": "2026-12-23T07:00:05.073896+00:00",
   "items": [
     {
       "source": "WQAD",
       "badge": "8",
       "color": "slate",
-      "headline": "East Moline planning to move its city hall to Avenue of the Cities",
-      "summary": "The city paid about $1.4 million for a former healthcare center at 465 Avenue of the Cities with plans to renovate.",
-      "url": "https://www.wqad.com/article/news/community/east-moline-city-hall-planned-move-avenue-of-the-cities/526-b3e61474-c834-4323-abb5-9fcaa9ebc0b9",
-      "time": "14 min ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/a1a7040c-ad20-4bf4-822e-394a891f446b/20261222T235527/a1a7040c-ad20-4bf4-822e-394a891f446b_750x422.jpg",
+      "headline": "New potential measles exposure locations identified in Ankeny and Altoona, Iowa HHS says",
+      "summary": "The Iowa Department of Health and Human Services has confirmed a case of measles in Polk County as well as potential exposure locations in Ankeny and Altoona.",
+      "url": "https://www.wqad.com/article/news/health/potential-measles-exposure-locations-ankeny-sams-club-altoona-aldi/524-a0af6251-d5ef-4b12-ab82-ecf6d00a0ba5",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WOI/images/a84a654b-f16d-4b36-bd78-d762616a0c26/20261222T181808/a84a654b-f16d-4b36-bd78-d762616a0c26_750x422.jpg",
+      "category": "health"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Iowa Clinic claims UnityPoint 'poaching' physicians ahead of planned end of partnership",
+      "summary": "The entities are set to end a 30-year partnership in which Iowa Clinic physicians staffed UnityPoint's hospitals.",
+      "url": "https://www.wqad.com/article/news/health/iowa-clinic-lawsuit-unity-point-poaching-physicians-partnership-end/524-7cdf2214-1972-4fce-9c54-29c102dda42a",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WOI/images/f7396f6e-e9a0-49df-a509-168b7ffa59e2/20261223T003405/f7396f6e-e9a0-49df-a509-168b7ffa59e2_750x422.jpg",
+      "category": "health"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "What Illinois laws go into effect on Jan. 1? AI regulations, consumer measures among new 2027 laws",
+      "summary": "More than 200 new laws will take effect in Illinois on Jan. 1.",
+      "url": "https://www.wqad.com/article/news/politics/illinois-politics/new-laws-illinois-january-1-2027-effective-date-ai-regulations-consumer-measures/526-9a967bcf-98c2-457a-a9fc-dcb6b60a82d6",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/f97ac695-9299-4e6b-976f-13fdeb1715eb/20261215T200945/f97ac695-9299-4e6b-976f-13fdeb1715eb_750x422.jpg",
+      "category": "illinois-politics"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Proposed temporary concrete mixing site on Milan's Vandruff Island turned down by planning commission",
+      "summary": "The Milan Planning Commission voted unanimously against recommending a special use permit for RiverStone Group's proposed temporary concrete mixing facility.",
+      "url": "https://www.wqad.com/article/news/community/special-use-permit-temporary-concrete-mixing-plant-milan-illinois-vandruff-island/526-9de65374-d629-4965-a534-afb60940823c",
+      "time": "2 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/e5c19c50-b86f-40be-9ca2-7c07e4432b12/20261223T042729/e5c19c50-b86f-40be-9ca2-7c07e4432b12_750x422.jpg",
       "category": "community"
     },
     {
       "source": "WHBF / OurQuadCities",
       "badge": "QC",
       "color": "brick",
-      "headline": "Bettendorf's Gateway Bridge scheduled for official opening",
-      "summary": "At 5:30 p.m. Thursday, Dec. 31, the City of Bettendorf will officially open the nearly 1,000-foot-long Gateway Pedestrian Bridge that spans Middle Road just sou…",
-      "url": "https://www.ourquadcities.com/news/local-news/bettendorfs-gateway-bridge-scheduled-for-official-opening/",
-      "time": "30 min ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/08/DJI_0010-2.jpg?w=900",
+      "headline": "Iowa BLIZZARD WARNING 2 days before Christmas",
+      "summary": "A large section of Iowa is under a Blizzard Warning for heavy snow and strong winds Wednesday. The warning goes through central Iowa from the Minnesota border a…",
+      "url": "https://www.ourquadcities.com/news/local-news/iowa-blizzard-warning-2-days-before-christmas/",
+      "time": "3 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Blizzard-Warning-Winter-storm-warning-Regional.png?w=900",
       "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "QC elementary school seeks partners for food pantry",
+      "summary": "Rock Island-Milan School District 41 celebrated the grand opening of Ridgewood Elementary School’s new food pantry with a ribbon-cutting ceremony on Friday, Dec…",
+      "url": "https://www.ourquadcities.com/news/local-news/elementary-school-seeks-partners-for-pantry/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2023/02/Hal-Reed-middle-at-Blues-in-the-Schools-performance.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Mel Foster Co. provides groceries to 50 families, buys gifts, donates to animal shelter",
+      "summary": "Mel Foster Co. agents and employees provided groceries to 50 Quad Cities families, bought holiday gifts for children and seniors, and donated supplies to local …",
+      "url": "https://www.ourquadcities.com/news/local-news/mel-foster-co-provides-groceries-to-50-families-buys-gifts-donates-to-animal-shelter/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Mel-Foster-2.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "\"Thriftmas\" gains popularity amid high costs",
+      "summary": "DES MOINES, Iowa-- Instead of shopping online or at big-box stores, many people are taking part in \"thriftmas\" — or thrifting for Christmas presents. In many ar…",
+      "url": "https://www.ourquadcities.com/news/local-news/thriftmas-gains-popularity-amid-high-costs/",
+      "time": "6 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/thriftmas.png?w=867",
+      "category": "Local News"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Iowa DOT to close parts of I-35, I-80 ahead of winter storm",
+      "summary": "The Iowa DOT will be closing portions of I-35 and I-80 ahead of winter storms later this week.",
+      "url": "https://www.kwqc.com/2026/12/23/iowa-dot-close-parts-i-35-i-80-ahead-winter-storm/",
+      "time": "6 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//KLEZIDXWQZFRVFIJVHZXDIDU4I.jpeg?auth=8deadd3d25f7979d6ec21344c7e75863b398f75d6f2acc4abc1ae02ea6c2a7f5&smart=false",
+      "category": ""
     },
     {
       "source": "KWQC TV6",
@@ -30,7 +107,7 @@
       "headline": "Christmas tree pickup, extra trash bags: What Davenport residents need to know",
       "summary": "Davenport Public Works has got you covered this holiday season.",
       "url": "https://www.kwqc.com/2026/12/22/christmas-tree-pickup-extra-trash-bags-what-davenport-residents-need-know/",
-      "time": "1 h ago",
+      "time": "8 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//WU3POQ6BCVCQDBFUBRL432BKIY.bmp?auth=4e7327630551e2147ee02f1b396d3cb38930657030bdc34e7825b02e79331d61&smart=false",
       "category": ""
     },
@@ -41,42 +118,9 @@
       "headline": "Quad Cities residents soak up unseasonably warm weather on first full day of winter",
       "summary": "Tuesday was the first full day of winter, but you’d never know it by stepping outside.",
       "url": "https://www.kwqc.com/2026/12/22/quad-cities-residents-soak-up-unseasonably-warm-weather-first-full-day-winter/",
-      "time": "1 h ago",
+      "time": "8 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//V43AMANJSBCURIH6SF2HSZQRPA.png?auth=391f238c2a9cf7564ad5fd041413d87468172b75fc2b768cb667777043681b8f&smart=false",
       "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "QCA contestant Janice Collins hopes The Price Is Right",
-      "summary": "Come on down! Janice Collins sat down with Our Quad Cities News to talk about her experience as a contest on The Price is Right. You can catch The Price is Righ…",
-      "url": "https://www.ourquadcities.com/news/local-news/qca-contestant-janice-collins-hopes-the-price-is-right/",
-      "time": "1 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_93476d.png?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Suit against City of Davenport, former city administrator, settled for $44,000: Attorney",
-      "summary": "A lawsuit naming the City of Davenport among the defendants has been settled, according to attorney Mike Meloy. On Friday, Meloy told Our Quad Cities News the l…",
-      "url": "https://www.ourquadcities.com/news/local-news/suit-against-city-of-davenport-former-city-administrator-settled-for-44000-attorney/",
-      "time": "1 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/06/Davenport-City-Hall.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "What's ahead in 2027 for the Quad Cities Chamber?",
-      "summary": "The Quad Cities Chamber is looking forward to identify key priorities to strengthen our region`s economy and support business growth. Elizabeth Tanner joined Ou…",
-      "url": "https://www.ourquadcities.com/news/local-news/whats-ahead-in-2027-for-the-quad-cities-chamber/",
-      "time": "1 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_39120f.png?w=900",
-      "category": "Local News"
     },
     {
       "source": "KWQC TV6",
@@ -85,53 +129,9 @@
       "headline": "6 new laws to watch: Iowa, Illinois have new rules for property taxes, nicotine, landlords and e-bikes",
       "summary": "Some of the changes will be felt immediately. Others will take longer to implement.",
       "url": "https://www.kwqc.com/2026/12/22/6-new-laws-watch-iowa-illinois-have-new-rules-property-taxes-nicotine-landlords-e-bikes/",
-      "time": "1 h ago",
+      "time": "8 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//SXFCIVNNKZB3DN2UXNLZZPD52M.png?auth=07cbeb36a12ac555bb762c9f8505ec141431be4309321ebbc268114e7ec71476&smart=false",
       "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Snow, floods and storms: Your Christmas travel forecast",
-      "summary": "Iowa is under blizzard warnings, and flood watches stretch from Virginia to Maine. Here's what to expect through Christmas Day.",
-      "url": "https://www.wqad.com/article/news/nation-world/snow-floods-storms-christmas-travel-forecast-around-the-nation/273-a87fa138-e056-4579-bbfd-39e55594de6d",
-      "time": "2 h ago",
-      "image": "https://media.tegna-media.com/assets/KENS/images/ca437fd5-532c-4854-bf50-522af28ac0f7/20261222T214055/ca437fd5-532c-4854-bf50-522af28ac0f7_750x422.jpg",
-      "category": "nation-world"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Rock Island man sentenced to 15 years in marijuana distribution conspiracy",
-      "summary": "A Rock Island man was sentenced to 15 years in prison last week for conspiracy to distribute 100 kilograms of marijuana.",
-      "url": "https://www.kwqc.com/2026/12/22/rock-island-man-sentenced-15-years-marijuana-distribution-conspiracy/",
-      "time": "2 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//D4SD6JM76ZFNDISKDSKKJCNLTY.png?auth=40b91a6a95d255f1f5b0c49e71428a863427826e84129446b9427eec1849cc94&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Muscatine's first natural gas power plant faces nearly $29 million budget increase",
-      "summary": "The increase is attributed to rising construction, material and labor costs with the new plant, which is expected to replace a coal-fired unit going offline in …",
-      "url": "https://www.wqad.com/article/tech/muscatine-power-and-water-natural-gas-coal-fired-power-plant-budget-increase-new-generator-installed-29-million/526-7841a889-9fab-47f8-b38d-6350c3a4ec7f",
-      "time": "3 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/fb9e1cb4-afb8-4cd3-9bd1-025d85ff1675/20261222T200105/fb9e1cb4-afb8-4cd3-9bd1-025d85ff1675_750x422.jpg",
-      "category": "tech"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "1 dead after Rock Island County crash",
-      "summary": "The Rock Island County Sheriff's Office is investigating after one person died in a single vehicle crash Tuesday.",
-      "url": "https://www.wqad.com/article/traffic/incidents/1-dead-after-rock-island-county-crash/526-c0875215-08fa-40d3-a42a-12923e68c7ca",
-      "time": "8 h ago",
-      "image": "https://media.tegna-media.com/assets/WNEP/images/e27bece4-94c2-4e4c-a4d7-27ef33a54ed7/e27bece4-94c2-4e4c-a4d7-27ef33a54ed7_750x422.jpg",
-      "category": "incidents"
     }
   ]
 }
