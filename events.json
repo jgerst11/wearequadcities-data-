@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T22:37:35.170665+00:00",
-  "total": 820,
+  "generated": "2026-12-23T03:57:36.265135+00:00",
+  "total": 822,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -14,7 +14,7 @@
     },
     {
       "source": "mvfair.com",
-      "events": 7,
+      "events": 6,
       "status": "ok"
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "source": "bettendorflibrary.com",
-      "events": 154,
+      "events": 155,
       "status": "ok"
     },
     {
@@ -39,17 +39,17 @@
     },
     {
       "source": "molinelibrary.org",
-      "events": 96,
+      "events": 97,
       "status": "ok"
     },
     {
       "source": "eastmolinelibrary.org",
-      "events": 117,
+      "events": 116,
       "status": "ok"
     },
     {
       "source": "rockislandlibrary.org",
-      "events": 117,
+      "events": 119,
       "status": "ok"
     },
     {
@@ -59,8 +59,8 @@
     },
     {
       "source": "crawfordbrewworks.com",
-      "events": 0,
-      "status": "FAILED ValueError: event list not found on the page"
+      "events": 1,
+      "status": "ok"
     },
     {
       "source": "jenniesboxcar.com",
@@ -74,22 +74,6 @@
     }
   ],
   "events": [
-    {
-      "id": "org_14d37a7c205e",
-      "name": "Tuesday Bingo",
-      "start": "2026-12-22",
-      "end": "",
-      "venue": "Mississippi Valley Fairgrounds",
-      "address": "",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "Festivals & Events",
-      "description": "",
-      "url": "https://mvfair.com/event/tuesday-bingo-112/",
-      "image": "",
-      "is_free": false,
-      "source": "mvfair.com"
-    },
     {
       "id": "vqc_6faee04e5713",
       "name": "Deck the Downtowns in Downtown Davenport",
@@ -171,22 +155,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "org_b71249a51fd0",
-      "name": "3D Design with Tinkercad",
-      "start": "2026-12-22T09:30:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Classes & Lectures",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/17429527",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
-    },
-    {
       "id": "vqc_c251138b98b3",
       "name": "Christmas Quilt Exhibition",
       "start": "2026-12-22T10:00:00",
@@ -265,22 +233,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_dbaee18691c8",
-      "name": "Teen Digital Art Class",
-      "start": "2026-12-22T17:30:00",
-      "end": "",
-      "venue": "East Moline Public Library",
-      "address": "745 16th Avenue",
-      "city": "East Moline",
-      "state": "IL",
-      "category": "Family-Friendly",
-      "description": "",
-      "url": "https://eastmoline.librarycalendar.com/event/teen-png-tentative-16548",
-      "image": "",
-      "is_free": false,
-      "source": "eastmolinelibrary.org"
     },
     {
       "id": "vqc_ddaaa9e0ef73",
@@ -1355,8 +1307,8 @@
       "source": "skylarkqc.com"
     },
     {
-      "id": "org_a13a0af06794",
-      "name": "Comedy show",
+      "id": "org_1dd91e768dca",
+      "name": "Andy Hamilton Live Stand Up",
       "start": "2026-12-26T19:30:00",
       "end": "",
       "venue": "Jennie's Boxcar",
@@ -1371,8 +1323,8 @@
       "source": "jenniesboxcar.com"
     },
     {
-      "id": "org_1dd91e768dca",
-      "name": "Andy Hamilton Live Stand Up",
+      "id": "org_a13a0af06794",
+      "name": "Comedy show",
       "start": "2026-12-26T19:30:00",
       "end": "",
       "venue": "Jennie's Boxcar",
@@ -13193,6 +13145,86 @@
       "image": "",
       "is_free": false,
       "source": "molinelibrary.org"
+    },
+    {
+      "id": "org_3cb863943767",
+      "name": "Preschool Story Time",
+      "start": "2027-03-23T10:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17593122",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_25beb4aafbeb",
+      "name": "Toddler Tales @ Watts-Midtown Branch",
+      "start": "2027-03-23T10:30:00",
+      "end": "",
+      "venue": "Rock Island Public Library (30/31 Branch)",
+      "address": "2715 30th Street",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://www.rockislandlibrary.org/event/toddler-tales-watts-midtown-branch-30692",
+      "image": "",
+      "is_free": false,
+      "source": "rockislandlibrary.org"
+    },
+    {
+      "id": "org_32a20fb2f2ea",
+      "name": "Community Resource & Referral",
+      "start": "2027-03-23T14:00:00",
+      "end": "",
+      "venue": "Moline Public Library",
+      "address": "3210 41st Street",
+      "city": "Moline",
+      "state": "IL",
+      "category": "Classes & Lectures",
+      "description": "",
+      "url": "https://molinelibrary.librarymarket.com/event/community-resource-referral-36861",
+      "image": "",
+      "is_free": false,
+      "source": "molinelibrary.org"
+    },
+    {
+      "id": "org_a8775bb4d21f",
+      "name": "Freedom to Read 'em Book Club -- The Sun Is Also a Star by Nicola Yoon",
+      "start": "2027-03-23T14:00:00",
+      "end": "",
+      "venue": "Rock Island Public Library (Downtown)",
+      "address": "401 19th Street",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://www.rockislandlibrary.org/event/freedom-read-em-book-club-sun-also-star-nicola-yoon-29142",
+      "image": "",
+      "is_free": false,
+      "source": "rockislandlibrary.org"
+    },
+    {
+      "id": "org_3f5173469348",
+      "name": "World Affairs Council",
+      "start": "2027-03-23T19:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Classes & Lectures",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/16585835",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
     }
   ]
 }
