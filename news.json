@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-23T18:45:38.999311+00:00",
+  "updated": "2026-12-23T23:58:58.138246+00:00",
   "items": [
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Author Paul Meincke shares his latest projects",
+      "summary": "Longtime viewers of Quad-City television may be surprised that a familiar face is also now an author. Paul Meincke spoke with Our Quad Cities News about his lat…",
+      "url": "https://www.ourquadcities.com/news/local-news/author-paul-meincke-shares-his-latest-projects/",
+      "time": "1 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Paul-Meincke.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "What Illinois laws go into effect on Jan. 1? AI regulations, consumer measures among new 2027 laws",
+      "summary": "More than 200 new laws will take effect in Illinois on Jan. 1.",
+      "url": "https://www.wqad.com/article/news/politics/illinois-politics/new-laws-illinois-january-1-2027-effective-date-ai-regulations-consumer-measures/526-9a967bcf-98c2-457a-a9fc-dcb6b60a82d6",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/f97ac695-9299-4e6b-976f-13fdeb1715eb/20261215T200945/f97ac695-9299-4e6b-976f-13fdeb1715eb_750x422.jpg",
+      "category": "illinois-politics"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Keep pets safe and comfortable during the holidays with these tips",
+      "summary": "The Scott County Humane Society is reminding people to be mindful of their furry friends during the holidays.",
+      "url": "https://www.kwqc.com/2026/12/23/keep-pets-safe-comfortable-during-holidays-with-these-tips/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//MF3BD5YQCBHHRC5UMWJMXBW7HA.png?auth=f278563a251983647185f15f1de0b41279173a2918839df584078348e937c523&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Bettendorf's Gateway Pedestrian Bridge to open",
+      "summary": "The city announced that the opening and lighting of the bridge will take place on Thursday, Dec. 31.",
+      "url": "https://www.wqad.com/article/news/community/bettendorf-gateway-pedestrian-bridge-opening-date-tbk-bank-sports-complex/526-44d726d8-a3b6-40ef-b6a1-baf5d24220d6",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/dc4154b1-dec6-43c3-8bd3-aea180615ae3/20261223T203443/dc4154b1-dec6-43c3-8bd3-aea180615ae3_750x422.jpg",
+      "category": "community"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Firefighter sustains minor injuries in Galesburg fire",
+      "summary": "A firefighter sustained minor injuries but did not require medical attention following a Galesburg structure fire. According to a release, the Galesburg Fire De…",
+      "url": "https://www.ourquadcities.com/news/local-news/firefighter-sustains-minor-injuries-in-galesburg-fire/",
+      "time": "3 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2022/09/fire-GENERIC.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "$14M pedestrian bridge in Bettendorf to open with New Year’s Eve lighting",
+      "summary": "Bettendorf will open its $14 million Gateway Pedestrian Bridge on New Year’s Eve with a lighting of more than 600 color-changing fixtures.",
+      "url": "https://www.kwqc.com/2026/12/23/14m-pedestrian-bridge-bettendorf-open-with-new-years-eve-lighting/",
+      "time": "3 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//DMTTE3WFOBE7LGVZOZQ3A3TJAA.jpg?auth=d224a46655e4b81f32936584a90cdfe5a3c91a3a3b2467651840c63b9b0cf572&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "1 firefighter injured after Galesburg house fire",
+      "summary": "Galesburg crews responded to a house fire on the 1000 block of Pearl Street early Wednesday morning.",
+      "url": "https://www.wqad.com/article/news/community/1-firefighter-injured-after-galesburg-house-fire/526-4aa400ad-fa81-47e2-946c-f1edf523ddaf",
+      "time": "4 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/c17e355a-8f18-40d1-a1d1-72cc7e5c3fcd/20260201T210111/c17e355a-8f18-40d1-a1d1-72cc7e5c3fcd_750x422.jpg",
+      "category": "community"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Partial roof collapse forces firefighters out of vacant Galesburg house",
+      "summary": "A partial roof collapse forced firefighters to retreat from a vacant Galesburg home Wednesday. One firefighter suffered minor injuries.",
+      "url": "https://www.kwqc.com/2026/12/23/partial-roof-collapse-forces-firefighters-out-vacant-galesburg-house/",
+      "time": "4 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//4RI7QA74JFEEPH7RS7OINY2BPY.png?auth=7289bf5b63f63151373ed02deb7366f08277a6b312e45b8ec7d7f5df6a7b6adb&smart=false",
+      "category": ""
+    },
     {
       "source": "WQAD",
       "badge": "8",
@@ -8,7 +96,7 @@
       "headline": "Durbin returns to Illinois 'as a citizen' after 44 years in federal office",
       "summary": "Illinois' longest serving U.S. senator reflects on his legislative feats and regrets.",
       "url": "https://www.wqad.com/article/news/politics/durbin-returns-to-illinois-as-a-citizen-after-44-years-in-federal-office/526-569bea4c-79c8-48f8-8ab9-95263a3a2592",
-      "time": "21 min ago",
+      "time": "5 h ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/fa667ee5-2928-45d5-9ab2-9c9558832a49/20261223T181501/fa667ee5-2928-45d5-9ab2-9c9558832a49_750x422.jpg",
       "category": "politics"
     },
@@ -19,20 +107,9 @@
       "headline": "New protective vest helps protect Muscatine police K-9",
       "summary": "The Muscatine Police Department’s K-9 officer is a little safer after a body armor donation. A post on the department’s Facebook page said K-9 Six has received …",
       "url": "https://www.ourquadcities.com/news/local-news/new-protective-vest-helps-protect-muscatine-police-k-9/",
-      "time": "1 h ago",
+      "time": "6 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_6b6f8b.png?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "1 dead after Rock Island County crash",
-      "summary": "The Rock Island County Sheriff's Office is investigating after one person died in a single-vehicle crash Tuesday.",
-      "url": "https://www.wqad.com/article/traffic/incidents/1-dead-after-rock-island-county-crash/526-c0875215-08fa-40d3-a42a-12923e68c7ca",
-      "time": "1 h ago",
-      "image": "https://media.tegna-media.com/assets/WNEP/images/e27bece4-94c2-4e4c-a4d7-27ef33a54ed7/e27bece4-94c2-4e4c-a4d7-27ef33a54ed7_750x422.jpg",
-      "category": "incidents"
     },
     {
       "source": "KWQC TV6",
@@ -41,64 +118,9 @@
       "headline": "Keep track of Iowa road conditions",
       "summary": "With several inches of snow impacting Iowa and holiday travel, keep track of the latest road conditions across the state.",
       "url": "https://www.kwqc.com/2026/12/23/keep-track-iowa-road-conditions/",
-      "time": "1 h ago",
+      "time": "7 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//PS3CQQETKJFEPIMNYMKNIGXURU.jpg?auth=fd1b1db54560a15c4938620b84b2bc785ee0e2d0852ac218650517ea16c6bc52&smart=false",
       "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Rock Island police test gunshot detection system in yearlong pilot",
-      "summary": "Rock Island police are testing technology designed to help officers respond to gunshots faster. Chief Tim McCloud said the department has been using the system …",
-      "url": "https://www.kwqc.com/2026/12/23/rock-island-police-test-gunshot-detection-system-one-year-pilot/",
-      "time": "2 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//UHMHJGBQSZD5VNMD5FQBRV37MI.png?auth=51cd030d67e9747eee79ccbb0b9b5837090b13f58f122565614468968befbc13&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "2 men arrested after fight over TV leads to kidnapping charges",
-      "summary": "Two Davenport men were arrested on Tuesday after a fight broke out over a TV leading to kidnapping charges.",
-      "url": "https://www.kwqc.com/2026/12/23/2-men-arrested-after-fight-over-tv-leads-kidnapping-charges/",
-      "time": "2 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//6EZMKJZOCVHOJPC23RVVQYIRS4.png?auth=a3fb5407faad178a43652647617d4c7617003dd11550b1846efd8e1c5e313837&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Drag racing pioneer, Morrison native Arnie Beswick dies at 96",
-      "summary": "Arnie \"The Farmer\" Beswick was known for his decades-long career in drag racing in the Quad Cities area.",
-      "url": "https://www.wqad.com/article/sports/local-sports/drag-racing-pioneer-morrison-native-arnie-beswick-dies-at-96/526-a602fddc-1344-4e65-b722-0d0ed8b86493",
-      "time": "2 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/bc1883f9-958a-41b7-949c-70e7b11c017b/20261223T014518/bc1883f9-958a-41b7-949c-70e7b11c017b_750x422.jpg",
-      "category": "local-sports"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "MercyOne Genesis expert explains SAD symptoms, treatments",
-      "summary": "Seasonal Affective Disorder (SAD) is a type of depression related to seasonal changes. Most people with SAD experience symptoms starting in the fall and continu…",
-      "url": "https://www.ourquadcities.com/news/local-news/mercyone-genesis-expert-explains-sad-symptoms-treatments/",
-      "time": "2 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2023/05/Yes-you-can-suffer-from-seasonal-affective-disorder-in-the-summer-1.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Health officials remind Iowa residents to take precautions against measles",
-      "summary": "With measles cases on the rise, health officials across eastern Iowa are reminding residents of precautions to reduce the risk of illness.",
-      "url": "https://www.wqad.com/article/news/health/health-officials-remind-iowa-residents-to-take-precautions-against-measles/526-7b42c3c1-8e1a-4956-ba43-c50d56903211",
-      "time": "2 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/b4fa7e03-0bfa-4a67-be9f-cfc8a01c5fd9/20261223T155841/b4fa7e03-0bfa-4a67-be9f-cfc8a01c5fd9_750x422.jpg",
-      "category": "health"
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -107,31 +129,9 @@
       "headline": "Have you seen these suspects? Crime Stoppers wants to know!",
       "summary": "Crime Stoppers of the Quad Cities wants your help catching two fugitives.  It’s an Our Quad Cities News exclusive. You can get an elevated reward for informatio…",
       "url": "https://www.ourquadcities.com/news/crime/have-you-seen-these-suspects-crime-stoppers-wants-to-know-238/",
-      "time": "2 h ago",
+      "time": "8 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Dillyn-Lynch-Elias-Sanchez-Diaz-Crime-Stoppers-Mug-shot.jpg?w=900",
       "category": "Crime"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "20-year-old woman identified in fatal Milan crash",
-      "summary": "A Milan, Illinois, woman has been identified as the victim in Tuesday’s fatal crash.",
-      "url": "https://www.kwqc.com/2026/12/23/20-year-old-woman-identified-fatal-milan-crash/",
-      "time": "3 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//R5QGQ4XSLJH5HO3IRSPRJWSTZY.jpg?auth=29ee470f4038b9c7d98e5b8c904573279c21de7813d0ef9dd13f8adb7bc4e4c0&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Major weather changes today for the Quad Cities",
-      "summary": "A huge storm will bring gusty winds, falling temperatures, showers, storms, and a change over to snow to the Quad Cities area today! Thursday will be the coldes…",
-      "url": "https://www.ourquadcities.com/news/local-news/major-weather-changes-today-for-the-quad-cities/",
-      "time": "5 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/518-Radar.jpg?w=900",
-      "category": "Local News"
     }
   ]
 }
