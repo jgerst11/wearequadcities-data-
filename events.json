@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T22:24:43.604675+00:00",
-  "total": 812,
+  "generated": "2026-12-24T04:00:52.961181+00:00",
+  "total": 816,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -29,7 +29,7 @@
     },
     {
       "source": "bettendorflibrary.com",
-      "events": 155,
+      "events": 157,
       "status": "ok"
     },
     {
@@ -39,17 +39,17 @@
     },
     {
       "source": "molinelibrary.org",
-      "events": 97,
+      "events": 98,
       "status": "ok"
     },
     {
       "source": "eastmolinelibrary.org",
-      "events": 115,
+      "events": 116,
       "status": "ok"
     },
     {
       "source": "rockislandlibrary.org",
-      "events": 121,
+      "events": 123,
       "status": "ok"
     },
     {
@@ -60,11 +60,11 @@
     {
       "source": "crawfordbrewworks.com",
       "events": 0,
-      "status": "FAILED ValueError: event list not found on the page"
+      "status": "ok"
     },
     {
       "source": "jenniesboxcar.com",
-      "events": 6,
+      "events": 5,
       "status": "ok"
     },
     {
@@ -235,22 +235,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "org_fb75b31c2da4",
-      "name": "Christmas Trivia",
-      "start": "2026-12-23T16:00:00",
-      "end": "",
-      "venue": "Jennie's Boxcar",
-      "address": "545 12th Avenue",
-      "city": "East Moline",
-      "state": "IL",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://jenniesboxcar.com/east-moline-jennies-boxcar-events",
-      "image": "",
-      "is_free": false,
-      "source": "jenniesboxcar.com"
-    },
-    {
       "id": "vqc_b30cc6765433",
       "name": "HOLIDAY LIGHT DRIVE THRU",
       "start": "2026-12-23T17:00:00",
@@ -361,22 +345,6 @@
       "image": "",
       "is_free": true,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_3d78f4658ec8",
-      "name": "Christmas Eve Eve - Live Music, Levi Craft + Promotions, Holiday Attire",
-      "start": "2026-12-23T19:00:00",
-      "end": "",
-      "venue": "Crawford Brew Works",
-      "address": "3659 Devils Glen Road",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://www.crawfordbrewworks.com/events",
-      "image": "",
-      "is_free": false,
-      "source": "crawfordbrewworks.com"
     },
     {
       "id": "vqc_90acd844ac46",
@@ -13065,6 +13033,102 @@
       "image": "",
       "is_free": false,
       "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_67dca6004942",
+      "name": "Preschool Story Time",
+      "start": "2027-03-24T10:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17593123",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_f9c61c203156",
+      "name": "Toddler Tales @ Southwest Branch",
+      "start": "2027-03-24T11:00:00",
+      "end": "",
+      "venue": "Rock Island Public Library (30/31 Branch)",
+      "address": "2715 30th Street",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://www.rockislandlibrary.org/event/toddler-tales-southwest-branch-30732",
+      "image": "",
+      "is_free": false,
+      "source": "rockislandlibrary.org"
+    },
+    {
+      "id": "org_4ac0c826758a",
+      "name": "Mahjong Club",
+      "start": "2027-03-24T12:30:00",
+      "end": "",
+      "venue": "East Moline Public Library",
+      "address": "745 16th Avenue",
+      "city": "East Moline",
+      "state": "IL",
+      "category": "Classes & Lectures",
+      "description": "",
+      "url": "https://eastmoline.librarycalendar.com/event/mahjong-club-16906",
+      "image": "",
+      "is_free": false,
+      "source": "eastmolinelibrary.org"
+    },
+    {
+      "id": "org_25618b586654",
+      "name": "Southwest Book Club",
+      "start": "2027-03-24T15:00:00",
+      "end": "",
+      "venue": "Rock Island Public Library (Southwest Branch)",
+      "address": "9010 Ridgewood Road",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://www.rockislandlibrary.org/event/southwest-book-club-29981",
+      "image": "",
+      "is_free": false,
+      "source": "rockislandlibrary.org"
+    },
+    {
+      "id": "org_97dfbefa66e4",
+      "name": "After School Kids Lab",
+      "start": "2027-03-24T15:30:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/18049603",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_ae84af6fa682",
+      "name": "Rooting Out Poverty Book Club",
+      "start": "2027-03-24T18:00:00",
+      "end": "",
+      "venue": "Moline Public Library",
+      "address": "3210 41st Street",
+      "city": "Moline",
+      "state": "IL",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://molinelibrary.librarymarket.com/event/rooting-out-poverty-book-club-37277",
+      "image": "",
+      "is_free": false,
+      "source": "molinelibrary.org"
     }
   ]
 }
