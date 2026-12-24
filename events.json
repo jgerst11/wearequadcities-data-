@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T07:01:09.811767+00:00",
+  "generated": "2026-12-24T12:57:00.106999+00:00",
   "total": 793,
   "feeds": [
     {
@@ -60,7 +60,7 @@
     {
       "source": "crawfordbrewworks.com",
       "events": 0,
-      "status": "ok"
+      "status": "FAILED ValueError: event list not found on the page"
     },
     {
       "source": "jenniesboxcar.com",
@@ -1286,7 +1286,7 @@
       "category": "",
       "description": "Join Genesis Hey Krick and Scott Naumann in Bettendorf to talk AI, changing customer expectations, and the relationships that help you grow.",
       "url": "https://www.eventbrite.com/e/impact-partners-how-to-grow-your-business-in-a-changing-world-tickets-2006828750816",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199836559%2F8466754293%2F1%2Foriginal.20261215-153447?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7f97213c3814d19b24c4cb1aeed7b911",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199836559%2F8466754293%2F1%2Foriginal.20261215-153447?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=003557e404ae84bcdcdd8117be38ffec",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -4166,7 +4166,7 @@
       "category": "",
       "description": "A free, peer-led support group for people living with Functional Neurological Disorder (FND) — and the people who love them.",
       "url": "https://www.eventbrite.com/e/quad-cities-fnd-support-group-monthly-meeting-tickets-2005930818075",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=dc257c290352afca1bb76170308c9ad7",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=7d6626d8415ed7c5efb49421c6d3af97",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -8390,7 +8390,7 @@
       "category": "",
       "description": "Taste 8+ varieties of Ukrainian borsch! Enjoy Motanka doll making, a pysanka display, volunteer stories, and authentic souvenirs.",
       "url": "https://www.eventbrite.com/e/taste-of-ukraine-the-annual-quad-cities-borsch-festival-2027-tickets-2006054920268",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199322870%2F1630578988953%2F1%2Foriginal.20261207-101341?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=93b75b008b92f07dc27eadfa025392d7",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199322870%2F1630578988953%2F1%2Foriginal.20261207-101341?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=63bfd885ffc5bff8bfbfed8074a3a92e",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -9846,7 +9846,7 @@
       "category": "",
       "description": "Free Quad Cities seminar for first-time buyers: down payments, pre-approval, closing costs, and the step-by-step path to your first home.",
       "url": "https://www.eventbrite.com/e/keys-to-your-first-home-a-free-first-time-buyer-seminar-tickets-2007535038341",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200343712%2F3023063256398%2F1%2Foriginal.20261224-031335?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=035c9035cf8d92987d7bfbc135f53023",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200343712%2F3023063256398%2F1%2Foriginal.20261224-031335?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a0eba6a7c0f52ace2cb03a50f02b04ca",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -12486,7 +12486,7 @@
       "category": "",
       "description": "Meet local wedding vendors and plan your day at the Forever in Love Davenport Bridal Show. Sunday, March 21, 2027, 11 AM to 2 PM.",
       "url": "https://www.eventbrite.com/e/forever-in-love-davenport-bridal-show-tickets-2005969876901",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=805e9feea801638a049cc933a5d97f60",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4a36a1acf76810adc6df04bbf6536ab3",
       "is_free": false,
       "source": "eventbrite.com"
     },
