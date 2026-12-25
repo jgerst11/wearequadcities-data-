@@ -1,6 +1,116 @@
 {
-  "updated": "2026-12-24T21:05:07.524196+00:00",
+  "updated": "2026-12-25T04:57:41.117686+00:00",
   "items": [
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Al’s Burgers turns Christmas Eve sales into holiday bonus for its employees",
+      "summary": "Customers packed Al’s Burgers on Christmas Eve after the Rock Island restaurant pledged to share Christmas Eve sales with employees, raising nearly $5,000.",
+      "url": "https://www.wqad.com/article/life/holidays/als-burger-christmas-eve-sales-holiday-bonus-employees/526-46ed881f-40af-4731-8576-a249728e82d9",
+      "time": "43 min ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/7f3c47fd-4d76-433c-a75c-11b806ed9da3/20261225T040103/7f3c47fd-4d76-433c-a75c-11b806ed9da3_750x422.jpg",
+      "category": "holidays"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "AAA offers free rides to impaired Iowa drivers",
+      "summary": "Officials said the program is supposed to be used as a last resort and appointments can’t be scheduled in advanced.",
+      "url": "https://www.kwqc.com/2026/12/25/aaa-offers-free-rides-impaired-iowa-drivers/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//H7R7C4ILXNAENP4RX6BINFGIMU.png?auth=74105f812bd76470b56a3cbed8e6eb3654e38c478268e273e7399b861b2ea0b4&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Santa Claus - Christmas Eve update!",
+      "summary": "We're tracking Santa Claus on Christmas Eve - and he's heading toward the Quad Cities! Check out all these kids on the \"Nice List!\"",
+      "url": "https://www.ourquadcities.com/news/local-news/santa-claus-christmas-eve-update/",
+      "time": "1 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_5c3085.png?w=406",
+      "category": "Local News"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Santa brings cheer to children at MercyOne Genesis in Davenport",
+      "summary": "Amid a busy schedule, Santa made sure to stop and visit children and families at the Davenport hospital to make sure everyone had a touch of holiday cheer.",
+      "url": "https://www.wqad.com/article/life/heartwarming/santa-visits-mercyone-genesis-children-davenport-iowa/526-bf76d823-1484-420e-a557-ffef23213a75",
+      "time": "2 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/80487500-0f8d-4765-ba5a-642d2f2ff311/20261225T015640/80487500-0f8d-4765-ba5a-642d2f2ff311_750x422.jpg",
+      "category": "heartwarming"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "‘The reason for the season,’ Santa stops at MercyOne Genesis Pediatrics and Birth Center",
+      "summary": "Santa Claus made a stop in the Quad Cities Thursday morning, before hitting the skies on his trip around the world.",
+      "url": "https://www.kwqc.com/2026/12/25/reason-season-santa-stops-mercyone-genesis-pediatrics-birth-center/",
+      "time": "3 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//XZ7QJR556VGMPETRSU4JYKB2KU.png?auth=931c0ba9a215cc07da1c047ff290ed69fdd091980e0354790788014cb9a8028d&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "$14M pedestrian bridge in Bettendorf to open with New Year’s Eve lighting",
+      "summary": "Bettendorf will open its $14 million Gateway Pedestrian Bridge on New Year’s Eve with a lighting of more than 600 color-changing fixtures.",
+      "url": "https://www.kwqc.com/2026/12/23/14m-pedestrian-bridge-bettendorf-open-with-new-years-eve-lighting/",
+      "time": "4 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//DMTTE3WFOBE7LGVZOZQ3A3TJAA.jpg?auth=d224a46655e4b81f32936584a90cdfe5a3c91a3a3b2467651840c63b9b0cf572&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "2 men arrested after fight over TV leads to kidnapping charges",
+      "summary": "Two Davenport men were arrested on Tuesday after a fight broke out over a TV leading to kidnapping charges.",
+      "url": "https://www.kwqc.com/2026/12/23/2-men-arrested-after-fight-over-tv-leads-kidnapping-charges/",
+      "time": "4 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//6EZMKJZOCVHOJPC23RVVQYIRS4.png?auth=a3fb5407faad178a43652647617d4c7617003dd11550b1846efd8e1c5e313837&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "The Heart of the Story: An odd couple",
+      "summary": "Our Quad Cities News is partnering with award-winning journalist Gary Metivier for The Heart of the Story. Each week, Gary showcases inspiring stories of everyd…",
+      "url": "https://www.ourquadcities.com/the-heart-of-the-story/the-heart-of-the-story-an-odd-couple/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_109100.png?w=900",
+      "category": "The Heart of the Story"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "How storms are affecting holiday travel",
+      "summary": "The countdown is on for travelers to make it to their holiday destinations, but the weather isn't cooperating for many. Our Quad Cities News NewsNation correspo…",
+      "url": "https://www.ourquadcities.com/news/local-news/how-storms-are-affecting-holiday-travel/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_c5d12f.png?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Quad City Rollers plan recruitment skate night in East Moline",
+      "summary": "The Quad City Rollers, the local roller derby league, invites the community to lace up their skates and join them for recruitment skate night from 5-8 p.m. Wedn…",
+      "url": "https://www.ourquadcities.com/news/local-news/quad-city-rollers-plan-recruitment-skate-night-in-east-moline/",
+      "time": "6 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/07/Quad-City-Rollers-GENERIC.jpg?w=900",
+      "category": "Local News"
+    },
     {
       "source": "WQAD",
       "badge": "8",
@@ -8,7 +118,7 @@
       "headline": "Iowa DNR investigating 4,000-gallon manure spill in Taylor County",
       "summary": "The manure flowed into an unnamed tributary, where DNR staff are working to pump it out.",
       "url": "https://www.wqad.com/article/tech/science/environment/iowa-dnr-4000-gallon-manure-taylor-county/524-42f1e805-d998-408c-af05-c685845117bc",
-      "time": "29 min ago",
+      "time": "8 h ago",
       "image": "https://media.tegna-media.com/assets/WOI/images/aeb57f5e-58c7-4f07-80f2-5fcb6773d9a1/20260211T131618/aeb57f5e-58c7-4f07-80f2-5fcb6773d9a1_750x422.jpg",
       "category": "environment"
     },
@@ -19,119 +129,9 @@
       "headline": "New potential measles exposure locations identified in Ankeny and Altoona, Iowa HHS says",
       "summary": "The Iowa Department of Health and Human Services has confirmed a case of measles in Polk County as well as potential exposure locations in Ankeny and Altoona.",
       "url": "https://www.wqad.com/article/news/health/potential-measles-exposure-locations-ankeny-sams-club-altoona-aldi/524-a0af6251-d5ef-4b12-ab82-ecf6d00a0ba5",
-      "time": "29 min ago",
+      "time": "8 h ago",
       "image": "https://media.tegna-media.com/assets/WOI/images/a84a654b-f16d-4b36-bd78-d762616a0c26/20261222T181808/a84a654b-f16d-4b36-bd78-d762616a0c26_750x422.jpg",
       "category": "health"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Officials identify new potential measles exposure locations in southeast Iowa",
-      "summary": "The Iowa Department of Health and Human Services has confirmed 93 cases of measles this year.",
-      "url": "https://www.wqad.com/article/news/health/potential-measles-exposure-locations-southeast-iowa-bloomfield-davis-county/524-7197d3ba-c292-43c2-b501-10b01912dd20",
-      "time": "30 min ago",
-      "image": "https://media.tegna-media.com/assets/WOI/images/13dd5766-7c9f-4532-b692-a46f559c8b25/20261204T235738/13dd5766-7c9f-4532-b692-a46f559c8b25_750x422.jpg",
-      "category": "health"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "East Moline Speedway again searching for new promoter ahead of 2027 racing season",
-      "summary": "Trackside Promotions will no longer be promoting East Moline Speedway's 2027 racing season, leaving the fair board searching for a replacement.",
-      "url": "https://www.wqad.com/article/sports/motor/east-moline-speedway-promoter-drops-out-2027-racing-season/526-330900a2-15e2-4fb9-ba62-5143e34d0fed",
-      "time": "34 min ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/e8b0f561-c369-4888-b4a5-3d8b607db007/20250728T174002/e8b0f561-c369-4888-b4a5-3d8b607db007_750x422.jpg",
-      "category": "motor"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "New measles exposure location identified in Iowa",
-      "summary": "DES MOINES, Iowa -- Officials announced Thursday that they've identified yet another location where Iowans may have been exposed to measles. Iowa Health and Hum…",
-      "url": "https://www.ourquadcities.com/news/local-news/new-measles-exposure-location-identified-in-iowa/",
-      "time": "1 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/11/GettyImages-2152300024-e1746643383295.jpg?w=800",
-      "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Iowa officials celebrate the farm bill",
-      "summary": "The bill expands disaster relief for farmers and ranchers and pauses changes to SNAP. It’s the first farm bill since 2018.",
-      "url": "https://www.kwqc.com/2026/12/24/iowa-officials-celebrate-farm-bill/",
-      "time": "4 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//2KT6QVJLUJHC5OXVK2R7BIHHBI.png?auth=7f5d5c33bc6a2f2223253315a7f6b435dffd1eac71c52fce7e31e424b1f8aa2c&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Davenport 18-year-old charged after argument leaves person shot in thigh",
-      "summary": "A Davenport man has been charged with attempted murder after an argument left a person with a gunshot wound to the thigh.",
-      "url": "https://www.kwqc.com/2026/12/24/18-year-old-charged-with-attempted-murder-after-allegedly-shooting-person-leg/",
-      "time": "4 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//7RGWXGGN2ZES7MFXA67WPHC4YM.png?auth=f4ec063a92e527b75b9428218ac7c077f36fbb6b1a36fda4c6118ae588e79b25&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "DNR considering water use permit in Iowa community plagued with water shortages",
-      "summary": "Environmental groups have criticized the DNR’s process for granting water use permits and assessing beneficial use.",
-      "url": "https://www.kwqc.com/2026/12/24/dnr-considering-water-use-permit-iowa-community-plagued-with-water-shortages/",
-      "time": "6 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//YNJKVQDJQRAVHBOTAUZ2XVY63U.jpg?auth=ad9f75c845cd1c356d579b511260dbf6efed6e480b01820390f6944c4b1dd769&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "How you can help a QCA burger spot spread holiday joy to employees",
-      "summary": "You can help a Quad-City restaurant spread some holiday joy to its employees. AL’s Burgers will give all of its sales from its Rock Island store on Christmas Ev…",
-      "url": "https://www.ourquadcities.com/news/local-news/how-you-can-help-a-qca-burger-spot-spread-holiday-joy-to-employees/",
-      "time": "6 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_46f8b8.png?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Illinois Blue Envelope Program to assist those with autism who get pulled over",
-      "summary": "A law in Illinois that takes effect in 2027 intends to relieve stress for people with autism who get pulled over by police. Under the Blue Envelope Program, a d…",
-      "url": "https://www.ourquadcities.com/news/local-news/illinois-blue-envelope-program-to-assist-those-with-autism-who-get-pulled-over/",
-      "time": "7 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/01/GettyImages-2165608324.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Our Quad Cities Crime Watch Podcast: The most viral crimes of 2026 - Episode 94",
-      "summary": "Watch crime reporters Linda Cook and Sharon Wren talk about crime and courts in our area with the latest episode of the Our Quad Cities Crime Watch Podcast. In …",
-      "url": "https://www.ourquadcities.com/news/local-news/our-qc-crime-watch-podcast-the-most-viral-crimes-of-2026-episode-94/",
-      "time": "18 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/03/qc-crime-watch-tumbnail-3-6-1.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Tips for recycling, trashing, disposing holiday leftover boxes, bows, batteries",
-      "summary": "The Scott County Waste Commission is sharing guidelines on how to properly recycle gift wrap, boxes, string lights, and cooking oil this season.",
-      "url": "https://www.kwqc.com/2026/12/24/tips-recycling-trashing-disposing-holiday-leftover-boxes-bows-batteries/",
-      "time": "20 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//4WDX3WK5BVFD7OD2TWMD3UQMI4.png?auth=3ffdf3c3514a26b5528f01a70d1aa72fc0cf9f7ca7962ab54e45bba739ceac4a&smart=false",
-      "category": ""
     }
   ]
 }
