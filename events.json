@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T07:01:27.092546+00:00",
+  "generated": "2026-12-25T12:48:38.597455+00:00",
   "total": 776,
   "feeds": [
     {
@@ -20,7 +20,7 @@
     {
       "source": "moline.il.us",
       "events": 0,
-      "status": "FAILED URLError: <urlopen error [WinError 10060] A connection attempt failed because the c"
+      "status": "FAILED ParseError: mismatched tag: line 14, column 3"
     },
     {
       "source": "rigov.org",
