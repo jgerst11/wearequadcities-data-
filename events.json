@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T03:45:38.209758+00:00",
-  "total": 780,
+  "generated": "2026-12-26T07:01:03.987870+00:00",
+  "total": 775,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -74,22 +74,6 @@
     }
   ],
   "events": [
-    {
-      "id": "vqc_16ea3eef5ab6",
-      "name": "Christmas Light Drive Thru",
-      "start": "2026-12-25T18:00:00",
-      "end": "",
-      "venue": "Mississippi Valley Fairgrounds",
-      "address": "2815 W Locust Street",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "Seasonal",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13697&sort_cat=",
-      "image": "",
-      "is_free": false,
-      "source": "visitquadcities.com"
-    },
     {
       "id": "eb_23104b25764a",
       "name": "Quad Cities - JumpStart to Generational Wealth thru Real Estate Investing",
@@ -280,70 +264,6 @@
       "url": "https://visitquadcities.com/calendarembed/event?eventid=13797&sort_cat=",
       "image": "",
       "is_free": false,
-      "source": "visitquadcities.com"
-    },
-    {
-      "id": "vqc_5d7c3c487a94",
-      "name": "Display Challenge Deck the Downtowns",
-      "start": "2026-12-27T08:00:00",
-      "end": "",
-      "venue": "",
-      "address": "",
-      "city": "Downtown Rock Island",
-      "state": "IL",
-      "category": "Family-Friendly|Festivals & Events|Free|Seasonal",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13814&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
-      "id": "vqc_97864829d952",
-      "name": "Deck the Downtowns in Downtown Davenport",
-      "start": "2026-12-27T08:00:00",
-      "end": "",
-      "venue": "",
-      "address": "",
-      "city": "Downtown Davenport",
-      "state": "IA",
-      "category": "Family-Friendly|Festivals & Events|Free|Seasonal",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13807&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
-      "id": "vqc_11e091cb9233",
-      "name": "Deck the Downtowns in Downtown Rock Island",
-      "start": "2026-12-27T08:00:00",
-      "end": "",
-      "venue": "",
-      "address": "",
-      "city": "Downtown Rock Island",
-      "state": "IL",
-      "category": "Family-Friendly|Festivals & Events|Free|Seasonal",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13813&sort_cat=",
-      "image": "",
-      "is_free": true,
-      "source": "visitquadcities.com"
-    },
-    {
-      "id": "vqc_962860b7fcea",
-      "name": "Deck the Downtowns in Downtown Bettendorf",
-      "start": "2026-12-27T08:00:00",
-      "end": "",
-      "venue": "",
-      "address": "",
-      "city": "Downtown Bettendorf",
-      "state": "IA",
-      "category": "Family-Friendly|Festivals & Events|Free|Seasonal",
-      "description": "",
-      "url": "https://visitquadcities.com/calendarembed/event?eventid=13818&sort_cat=",
-      "image": "",
-      "is_free": true,
       "source": "visitquadcities.com"
     },
     {
@@ -934,7 +854,7 @@
       "category": "",
       "description": "Join Genesis Hey Krick and Scott Naumann in Bettendorf to talk AI, changing customer expectations, and the relationships that help you grow.",
       "url": "https://www.eventbrite.com/e/impact-partners-how-to-grow-your-business-in-a-changing-world-tickets-2006828750816",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199836559%2F8466754293%2F1%2Foriginal.20261215-153447?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7f97213c3814d19b24c4cb1aeed7b911",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199836559%2F8466754293%2F1%2Foriginal.20261215-153447?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=003557e404ae84bcdcdd8117be38ffec",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -2070,7 +1990,7 @@
       "category": "",
       "description": "4-Day Davenport PMP Training | PMP Exam Prep | 35 Contact Hours | PMBOK 8th Edition | Complimentary 365-Day E-Learning",
       "url": "https://www.eventbrite.com/e/pmp-certification-training-in-davenport-ia-pmp-exam-prep-tickets-2003531872765",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195970074%2F2966728573831%2F1%2Foriginal.20261016-195118?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=1.0&fp-y=0.505&s=f9db34bead5be85561f6b65e71032af9",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195970074%2F2966728573831%2F1%2Foriginal.20261016-195118?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=1.0&fp-y=0.505&s=859c5290c71ea6d089fe3e0c50fc5380",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -3398,7 +3318,7 @@
       "category": "",
       "description": "“Tribute” takes its title from two appealing cello pieces by Casarrubios and Golijov.  Music of Beethoven and Schumann complete the program.",
       "url": "https://www.eventbrite.com/e/chamber-music-quad-cities-presents-tribute-tickets-2005605758814",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198881371%2F239215152002%2F1%2Foriginal.20261129-233131?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=0.082&s=3c9c243f6dd759c456a3177452abc979",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198881371%2F239215152002%2F1%2Foriginal.20261129-233131?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=0.082&s=e20323c3a52d6393fd59772f15af8e6d",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -3814,7 +3734,7 @@
       "category": "",
       "description": "A free, peer-led support group for people living with Functional Neurological Disorder (FND) — and the people who love them.",
       "url": "https://www.eventbrite.com/e/quad-cities-fnd-support-group-monthly-meeting-tickets-2005930818075",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=7d6626d8415ed7c5efb49421c6d3af97",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=dc257c290352afca1bb76170308c9ad7",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -5062,7 +4982,7 @@
       "category": "",
       "description": "Paint & sip in Davenport: create Bear Among the Fall Forest at Great River Brewery. All supplies included, no experience needed. 21+.",
       "url": "https://www.eventbrite.com/e/paint-nite-great-river-brewery-davenport-tickets-1996822506871",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200182724%2F308992333961%2F1%2Foriginal.20261221-000810?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=63157646ed963a8bc5692d28abdc7b91",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200380882%2F308992333961%2F1%2Foriginal.20261225-125145?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=d8c284d6997a7526f6706b40cd0ca9bc",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -8038,7 +7958,7 @@
       "category": "",
       "description": "Taste 8+ varieties of Ukrainian borsch! Enjoy Motanka doll making, a pysanka display, volunteer stories, and authentic souvenirs.",
       "url": "https://www.eventbrite.com/e/taste-of-ukraine-the-annual-quad-cities-borsch-festival-2027-tickets-2006054920268",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199322870%2F1630578988953%2F1%2Foriginal.20261207-101341?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=63bfd885ffc5bff8bfbfed8074a3a92e",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199322870%2F1630578988953%2F1%2Foriginal.20261207-101341?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=93b75b008b92f07dc27eadfa025392d7",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -9494,7 +9414,7 @@
       "category": "",
       "description": "Free Quad Cities seminar for first-time buyers: down payments, pre-approval, closing costs, and the step-by-step path to your first home.",
       "url": "https://www.eventbrite.com/e/keys-to-your-first-home-a-free-first-time-buyer-seminar-tickets-2007535038341",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200343712%2F3023063256398%2F1%2Foriginal.20261224-031335?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0348dcaba2bf284c19ecd0887720dcd0",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200343712%2F3023063256398%2F1%2Foriginal.20261224-031335?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a0eba6a7c0f52ace2cb03a50f02b04ca",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -9830,7 +9750,7 @@
       "category": "",
       "description": "Family-friendly reptile & exotic pet expo in Davenport, IA! Shop breeders, feeders & supplies at The Golden Leaf Banquet and Convention.",
       "url": "https://www.eventbrite.com/e/show-me-reptile-show-davenport-ia-feb-21-2027-tickets-2007779823500",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200330640%2F2964610057301%2F1%2Foriginal.20261223-210755?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b2c9f8edc43d85c59da2c485fe02b647",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200330640%2F2964610057301%2F1%2Foriginal.20261223-210755?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=299573e497344877ef728d4293607256",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -12134,7 +12054,7 @@
       "category": "",
       "description": "Meet local wedding vendors and plan your day at the Forever in Love Davenport Bridal Show. Sunday, March 21, 2027, 11 AM to 2 PM.",
       "url": "https://www.eventbrite.com/e/forever-in-love-davenport-bridal-show-tickets-2005969876901",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=805e9feea801638a049cc933a5d97f60",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4a36a1acf76810adc6df04bbf6536ab3",
       "is_free": false,
       "source": "eventbrite.com"
     },
