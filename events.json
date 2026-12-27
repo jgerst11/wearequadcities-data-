@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T12:19:30.969226+00:00",
-  "total": 766,
+  "generated": "2026-12-27T21:41:11.468003+00:00",
+  "total": 767,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -60,7 +60,7 @@
     {
       "source": "crawfordbrewworks.com",
       "events": 0,
-      "status": "ok"
+      "status": "FAILED ValueError: event list not found on the page"
     },
     {
       "source": "jenniesboxcar.com",
@@ -630,7 +630,7 @@
       "category": "",
       "description": "Join Genesis Hey Krick and Scott Naumann in Bettendorf to talk AI, changing customer expectations, and the relationships that help you grow.",
       "url": "https://www.eventbrite.com/e/impact-partners-how-to-grow-your-business-in-a-changing-world-tickets-2006828750816",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199836559%2F8466754293%2F1%2Foriginal.20261215-153447?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=003557e404ae84bcdcdd8117be38ffec",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199836559%2F8466754293%2F1%2Foriginal.20261215-153447?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7f97213c3814d19b24c4cb1aeed7b911",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -1238,23 +1238,7 @@
       "category": "",
       "description": "Join us this New Years Eve at 9:30pm for a HILARIOUS comedy showcase to bring in the new year!",
       "url": "https://www.eventbrite.com/e/nye-comedy-at-front-steet-brewery-taproom-tickets-2004467201358",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197401350%2F2715140741111%2F1%2Foriginal.20261106-025803?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.479&fp-y=0.339&s=8f4cf9eac743406d5fafe01ff363b6a9",
-      "is_free": false,
-      "source": "eventbrite.com"
-    },
-    {
-      "id": "eb_0a8703e6f3cc",
-      "name": "UP Skybar's All - Inclusive NYE Celebration",
-      "start": "2026-12-31",
-      "end": "2027-01-01",
-      "venue": "UP Skybar & Lounge",
-      "address": "215 North Main Street",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "",
-      "description": "Ring in the New Year at UP Skybar with an all-inclusive night of great food, drinks, and unforgettable views!",
-      "url": "https://www.eventbrite.com/e/up-skybars-all-inclusive-nye-celebration-tickets-2006213125464",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199435822%2F967190187433%2F1%2Foriginal.20261208-204111?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4efac23294af68b1c8872874988bd173",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197401350%2F2715140741111%2F1%2Foriginal.20261106-025803?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.479&fp-y=0.339&s=912c5157b86d42db3651d5fa6bb48415",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -1769,6 +1753,22 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
+    },
+    {
+      "id": "eb_5f86f11a3fb6",
+      "name": "PMP Certification Training in Davenport, IA | PMP Exam Prep",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "venue": "4620 E 53rd St ste 200",
+      "address": "4620 East 53rd Street",
+      "city": "Davenport",
+      "state": "IA",
+      "category": "",
+      "description": "4-Day Davenport PMP Training | PMP Exam Prep | 35 Contact Hours | PMBOK 8th Edition | Complimentary 365-Day E-Learning",
+      "url": "https://www.eventbrite.com/e/pmp-certification-training-in-davenport-ia-pmp-exam-prep-tickets-2003531872765",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195970074%2F2966728573831%2F1%2Foriginal.20261016-195118?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=1.0&fp-y=0.505&s=f9db34bead5be85561f6b65e71032af9",
+      "is_free": false,
+      "source": "eventbrite.com"
     },
     {
       "id": "vqc_a29e81db5180",
@@ -3510,7 +3510,7 @@
       "category": "",
       "description": "A free, peer-led support group for people living with Functional Neurological Disorder (FND) — and the people who love them.",
       "url": "https://www.eventbrite.com/e/quad-cities-fnd-support-group-monthly-meeting-tickets-2005930818075",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=dc257c290352afca1bb76170308c9ad7",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=7d6626d8415ed7c5efb49421c6d3af97",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -9238,7 +9238,7 @@
       "category": "",
       "description": "Free Quad Cities seminar for first-time buyers: down payments, pre-approval, closing costs, and the step-by-step path to your first home.",
       "url": "https://www.eventbrite.com/e/keys-to-your-first-home-a-free-first-time-buyer-seminar-tickets-2007535038341",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200343712%2F3023063256398%2F1%2Foriginal.20261224-031335?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=035c9035cf8d92987d7bfbc135f53023",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200343712%2F3023063256398%2F1%2Foriginal.20261224-031335?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a0eba6a7c0f52ace2cb03a50f02b04ca",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -9561,6 +9561,22 @@
       "image": "",
       "is_free": false,
       "source": "molinelibrary.org"
+    },
+    {
+      "id": "eb_7cb21a98ad58",
+      "name": "Show Me Reptile Show - Davenport, IA (Feb 21, 2027)",
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "venue": "The Golden Leaf Banquet and Convention",
+      "address": "2902 E Kimberly Rd",
+      "city": "Davenport",
+      "state": "IA",
+      "category": "",
+      "description": "Family-friendly reptile & exotic pet expo in Davenport, IA! Shop breeders, feeders & supplies at The Golden Leaf Banquet and Convention.",
+      "url": "https://www.eventbrite.com/e/show-me-reptile-show-davenport-ia-feb-21-2027-tickets-2007779823500",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200330640%2F2964610057301%2F1%2Foriginal.20261223-210755?crop=focalpoint&fit=crop&w=267&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6178062b5e711569287723c263b8728c",
+      "is_free": false,
+      "source": "eventbrite.com"
     },
     {
       "id": "org_bee342f8227a",
@@ -11862,7 +11878,7 @@
       "category": "",
       "description": "Meet local wedding vendors and plan your day at the Forever in Love Davenport Bridal Show. Sunday, March 21, 2027, 11 AM to 2 PM.",
       "url": "https://www.eventbrite.com/e/forever-in-love-davenport-bridal-show-tickets-2005969876901",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4a36a1acf76810adc6df04bbf6536ab3",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=805e9feea801638a049cc933a5d97f60",
       "is_free": false,
       "source": "eventbrite.com"
     },
