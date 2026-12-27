@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-27T15:08:02.362961+00:00",
+  "updated": "2026-12-27T20:26:11.595532+00:00",
   "items": [
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Man arrested following Carbon Cliff shooting",
+      "summary": "A man was taken into custody on aggravated battery with a firearm charges. According to a release from the Rock Island County Sheriff’s Office, Rock Island Coun…",
+      "url": "https://www.ourquadcities.com/news/local-news/man-arrested-following-carbon-cliff-shooting/",
+      "time": "1 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Emanuel-Kennedy-mug-shot.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Animal Emergency Center of the Quad Cities closes due to high demand",
+      "summary": "After having their doors open for 24 hours a day for four days in a row for two weeks, the Animal Emergency Center of the Quad Cities will close Monday and Tues…",
+      "url": "https://www.wqad.com/article/life/animals/animal-emergency-center-of-the-quad-cities-closes-due-to-high-demand/526-168d5707-6d0f-4230-969d-2caf20795481",
+      "time": "2 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/fc452186-a7cf-439f-9ff7-3a4bddcce9fa/20261227T171615/fc452186-a7cf-439f-9ff7-3a4bddcce9fa_750x422.jpg",
+      "category": "animals"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Man charged with shooting through door at University of Iowa lab, firing at driver in traffic",
+      "summary": "Patton is faces several charges including intimidation with a dangerous weapon and reckless use of a firearm. The damage to the building is estimated to be arou…",
+      "url": "https://www.kwqc.com/2026/12/27/man-charged-with-shooting-through-door-university-iowa-lab-firing-driver-traffic/",
+      "time": "3 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//UB4JYNZMONEYDJZPRYKRZ2BF3I.jpg?auth=364f26c99b7d656567ce515359d0ae302b30fab7bcfae490398c10d552f91166&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Arrest made after woman shot at hotel, attempted carjackings in Rock Island Co.",
+      "summary": "There was a heavy police presence Saturday night at the Comfort Inn & Suites just off John Deere Road in East Moline.",
+      "url": "https://www.kwqc.com/2026/12/27/heavy-police-presence-reported-saturday-night-east-moline-hotel/",
+      "time": "4 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//L4IXCIVUVZBMJLUZ63BLXEI4AA.jpg?auth=df7b660d22790fb90e24eac25746718146e42741e5d93243c58330bdf1a5df43&smart=false",
+      "category": ""
+    },
     {
       "source": "WQAD",
       "badge": "8",
@@ -8,7 +52,7 @@
       "headline": "Fire spreads from garage into Bettendorf home, 3 occupants treated at scene",
       "summary": "Three people were treated at the scene after a fire spread from an attached garage into a Bettendorf home Saturday afternoon.",
       "url": "https://www.wqad.com/article/news/community/fire-spreads-from-garage-into-bettendorf-home-3-occupants-treated-at-scene/526-db5f4af6-cd59-462d-933e-f0a6678e1a75",
-      "time": "13 h ago",
+      "time": "18 h ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/dfde485d-b84e-42f8-8daf-ddd26751bb0e/20261227T013637/dfde485d-b84e-42f8-8daf-ddd26751bb0e_750x422.jpg",
       "category": "community"
     },
@@ -19,7 +63,7 @@
       "headline": "Large blaze leaves Bettendorf home heavily damaged",
       "summary": "Several crews in the Quad Cities responded a Bettendorf home Saturday afternoon for reports of a fire that spread from a garage.",
       "url": "https://www.kwqc.com/2026/12/27/large-blaze-leaves-bettendorf-home-heavily-damaged/",
-      "time": "14 h ago",
+      "time": "19 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//KCZYSKM3PBB5HFQZXZM2LKFU34.jpeg?auth=326c2b781c0f3db6d9a6ff7372de966d9c0a7edd3db2f0cc18b7a5f0c5025713&smart=false",
       "category": ""
     },
@@ -30,7 +74,7 @@
       "headline": "Quiet weather for the Quad Cities",
       "summary": "Temperatures will continue to run above average for the last days of the year. After a light wintry mix Saturday night, quiet and dry weather is in the forecast…",
       "url": "https://www.ourquadcities.com/news/local-news/quiet-weather-for-the-quad-cities/",
-      "time": "14 h ago",
+      "time": "20 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/01/Weekend-Forecast-GENERIC.jpg?w=900",
       "category": "Local News"
     },
@@ -41,7 +85,7 @@
       "headline": "Bettendorf fire damages home and cars",
       "summary": "UPDATE: According to a release from the Bettendorf Fire Department, crews were dispatched to a reported structure fire in the 3200 block of Marynoel Ave. Decemb…",
       "url": "https://www.ourquadcities.com/news/local-news/bettendorf-fire-damages-home-and-car/",
-      "time": "14 h ago",
+      "time": "20 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_66b119.png?w=900",
       "category": "Local News"
     },
@@ -52,19 +96,8 @@
       "headline": "Three children among six hurt in Highway 30 crash on Christmas Eve",
       "summary": "Six people hurt in central Iowa crash on Christmas Eve.",
       "url": "https://www.kwqc.com/2026/12/25/three-children-among-six-hurt-highway-30-crash-christmas-eve/",
-      "time": "22 h ago",
+      "time": "1d ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//BZNG5B53QZHJHCRFTEY4HQL7TM.png?auth=11ccf7850337e3788c199efdad187a3a22cfb8d16e61af6da8cca7398cc4b8da&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Illinois to start Dane Eisenmenger against North Carolina in Duke’s Mayo Bowl",
-      "summary": "Illinois will turn to quarterback Dane Eisenmenger when the Fighting Illini face North Carolina in the Duke’s Mayo Bowl on Dec. 26.",
-      "url": "https://www.kwqc.com/2026/12/26/illinois-start-dane-eisenmenger-against-north-carolina-dukes-mayo-bowl/",
-      "time": "23 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//XWPJWFULKRB2DJBX6XEAE66I5E.jpg?auth=4882d68bcb08b3a72aff2a88a329f70e4ba4aee44b5370f1c2181b7c468767fc&smart=false",
       "category": ""
     },
     {
@@ -74,19 +107,8 @@
       "headline": "Rock Island offering free Christmas tree pickup",
       "summary": "Rock Island is offering free Christmas tree collection for residents from January 4 - 15. Trees should be placed at the normal garbage set out location on resid…",
       "url": "https://www.ourquadcities.com/news/local-news/rock-island-offering-free-christmas-tree-pickup/",
-      "time": "23 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2024/12/GettyImages-1895736848.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "City of Muscatine encourages recycling at transfer station",
-      "summary": "The City of Muscatine encourages residents to “think green” this holiday season by making environmentally friendly choices, reducing unnecessary waste, and recy…",
-      "url": "https://www.ourquadcities.com/news/local-news/city-of-muscatine-encourages-recycling-at-transfer-station/",
       "time": "1d ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2022/11/GettyImages-1284904849.jpg?w=900",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2024/12/GettyImages-1895736848.jpg?w=900",
       "category": "Local News"
     },
     {
@@ -101,17 +123,6 @@
       "category": "community"
     },
     {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Davenport woman accused of stabbing person near boat ramp, police say",
-      "summary": "A Davenport woman is accused of stabbing someone near the Marquette Boat Ramp early Christmas morning, police said.",
-      "url": "https://www.kwqc.com/2026/12/25/davenport-woman-accused-stabbing-person-near-boat-ramp-police-say/",
-      "time": "1d ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//T6TAHGL46RB4FOFI7Y6A2OXFM4.jpg?auth=b58f896f1f8c582c8c383d23081f56f36b1197b9a72183b6b705fe27776aea39&smart=false",
-      "category": ""
-    },
-    {
       "source": "WQAD",
       "badge": "8",
       "color": "slate",
@@ -121,17 +132,6 @@
       "time": "1d ago",
       "image": "https://media.tegna-media.com/assets/WTOL/images/b762883b-1059-49a1-acac-511c7f9c2337/20241208T171058/b762883b-1059-49a1-acac-511c7f9c2337_750x422.jpg",
       "category": "local"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "East Moline Speedway again searching for new promoter ahead of 2027 racing season",
-      "summary": "Trackside Promotions will no longer be promoting East Moline Speedway's 2027 racing season, leaving the fair board searching for a replacement.",
-      "url": "https://www.wqad.com/article/sports/motor/east-moline-speedway-promoter-drops-out-2027-racing-season/526-330900a2-15e2-4fb9-ba62-5143e34d0fed",
-      "time": "2d ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/e8b0f561-c369-4888-b4a5-3d8b607db007/20250728T174002/e8b0f561-c369-4888-b4a5-3d8b607db007_750x422.jpg",
-      "category": "motor"
     }
   ]
 }
