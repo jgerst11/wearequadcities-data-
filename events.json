@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T21:12:50.447747+00:00",
-  "total": 775,
+  "generated": "2026-12-27T03:18:54.418972+00:00",
+  "total": 771,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -14,7 +14,7 @@
     },
     {
       "source": "mvfair.com",
-      "events": 6,
+      "events": 4,
       "status": "ok"
     },
     {
@@ -29,12 +29,12 @@
     },
     {
       "source": "bettendorflibrary.com",
-      "events": 159,
+      "events": 160,
       "status": "ok"
     },
     {
       "source": "skylarkqc.com",
-      "events": 1,
+      "events": 0,
       "status": "ok"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "source": "eastmolinelibrary.org",
-      "events": 117,
+      "events": 118,
       "status": "ok"
     },
     {
@@ -64,12 +64,12 @@
     },
     {
       "source": "jenniesboxcar.com",
-      "events": 5,
+      "events": 3,
       "status": "ok"
     },
     {
       "source": "blackboxtheatre.littleboxoffice.com",
-      "events": 1,
+      "events": 0,
       "status": "ok"
     }
   ],
@@ -89,38 +89,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F883923233%2F400465664237%2F1%2Foriginal.20241026-124511?w=400&auto=format%2Ccompress&q=75&sharp=10&s=6d9bd199685ecb869d9c6a38c87fddac",
       "is_free": false,
       "source": "eventbrite.com"
-    },
-    {
-      "id": "org_6e122e36b197",
-      "name": "Holiday Bounce House Extraveganza",
-      "start": "2026-12-26",
-      "end": "",
-      "venue": "Mississippi Valley Fairgrounds",
-      "address": "",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "Festivals & Events",
-      "description": "",
-      "url": "https://mvfair.com/event/holiday-bounce-house-extraveganza-2/",
-      "image": "",
-      "is_free": false,
-      "source": "mvfair.com"
-    },
-    {
-      "id": "org_df272805f54d",
-      "name": "Bettendorf Public Library Chess Club",
-      "start": "2026-12-26T13:30:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Classes & Lectures",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/15606387",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
     },
     {
       "id": "vqc_7377017bcd4d",
@@ -155,22 +123,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "org_0f3aa200002d",
-      "name": "Mistletoe Mixer Pop Up Bar Shed",
-      "start": "2026-12-26T17:00:00",
-      "end": "",
-      "venue": "Mississippi Valley Fairgrounds",
-      "address": "",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "Festivals & Events",
-      "description": "",
-      "url": "https://mvfair.com/event/mistletoe-mixer-pop-up-bar-shed-10/",
-      "image": "",
-      "is_free": false,
-      "source": "mvfair.com"
-    },
-    {
       "id": "vqc_476015e5f267",
       "name": "Christmas Light Drive Thru",
       "start": "2026-12-26T18:00:00",
@@ -185,70 +137,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_c4ec296752db",
-      "name": "Austin Ingels Alive at Skylark Underground",
-      "start": "2026-12-26T19:30:00",
-      "end": "",
-      "venue": "Skylark",
-      "address": "4401 7th Ave",
-      "city": "Rock Island",
-      "state": "IL",
-      "category": "Comedy",
-      "description": "",
-      "url": "https://skylarkqc.com/",
-      "image": "",
-      "is_free": false,
-      "source": "skylarkqc.com"
-    },
-    {
-      "id": "org_a13a0af06794",
-      "name": "Comedy show",
-      "start": "2026-12-26T19:30:00",
-      "end": "",
-      "venue": "Jennie's Boxcar",
-      "address": "545 12th Avenue",
-      "city": "East Moline",
-      "state": "IL",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://jenniesboxcar.com/east-moline-jennies-boxcar-events",
-      "image": "",
-      "is_free": false,
-      "source": "jenniesboxcar.com"
-    },
-    {
-      "id": "org_1dd91e768dca",
-      "name": "Andy Hamilton Live Stand Up",
-      "start": "2026-12-26T19:30:00",
-      "end": "",
-      "venue": "Jennie's Boxcar",
-      "address": "545 12th Avenue",
-      "city": "East Moline",
-      "state": "IL",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://jenniesboxcar.com/east-moline-jennies-boxcar-events",
-      "image": "",
-      "is_free": false,
-      "source": "jenniesboxcar.com"
-    },
-    {
-      "id": "org_5614fcf14a21",
-      "name": "GIT Improv",
-      "start": "2026-12-26T19:30:00",
-      "end": "",
-      "venue": "The Black Box Theatre",
-      "address": "1623 5th Avenue",
-      "city": "Moline",
-      "state": "IL",
-      "category": "Theatre, Dance & Film",
-      "description": "",
-      "url": "https://blackboxtheatre.littleboxoffice.com/events/148600",
-      "image": "",
-      "is_free": false,
-      "source": "blackboxtheatre.littleboxoffice.com"
     },
     {
       "id": "vqc_af29a0eadcf6",
@@ -12473,6 +12361,54 @@
       "image": "",
       "is_free": false,
       "source": "eastmolinelibrary.org"
+    },
+    {
+      "id": "org_ea2cdd3e9558",
+      "name": "Child's Play",
+      "start": "2027-03-27T10:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17593764",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_ac31fb6ec7a2",
+      "name": "Sensory Playtime",
+      "start": "2027-03-27T10:30:00",
+      "end": "",
+      "venue": "East Moline Public Library",
+      "address": "745 16th Avenue",
+      "city": "East Moline",
+      "state": "IL",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://eastmoline.librarycalendar.com/event/sensory-playtime-17592",
+      "image": "",
+      "is_free": false,
+      "source": "eastmolinelibrary.org"
+    },
+    {
+      "id": "org_4a0ed46a0964",
+      "name": "Iowa's Lost History from the Titanic",
+      "start": "2027-03-27T13:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Classes & Lectures",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17675499",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
     }
   ]
 }
