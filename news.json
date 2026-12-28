@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-27T20:26:11.595532+00:00",
+  "updated": "2026-12-28T05:09:02.480072+00:00",
   "items": [
     {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Man arrested following Carbon Cliff shooting",
-      "summary": "A man was taken into custody on aggravated battery with a firearm charges. According to a release from the Rock Island County Sheriff’s Office, Rock Island Coun…",
-      "url": "https://www.ourquadcities.com/news/local-news/man-arrested-following-carbon-cliff-shooting/",
-      "time": "1 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Emanuel-Kennedy-mug-shot.jpg?w=900",
-      "category": "Local News"
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Tips for recycling, trashing, disposing holiday leftover boxes, bows, batteries",
+      "summary": "The Scott County Waste Commission is sharing guidelines on how to properly recycle gift wrap, boxes, string lights, and cooking oil this season.",
+      "url": "https://www.kwqc.com/2026/12/24/tips-recycling-trashing-disposing-holiday-leftover-boxes-bows-batteries/",
+      "time": "39 min ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//4WDX3WK5BVFD7OD2TWMD3UQMI4.png?auth=3ffdf3c3514a26b5528f01a70d1aa72fc0cf9f7ca7962ab54e45bba739ceac4a&smart=false",
+      "category": ""
     },
     {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Animal Emergency Center of the Quad Cities closes due to high demand",
-      "summary": "After having their doors open for 24 hours a day for four days in a row for two weeks, the Animal Emergency Center of the Quad Cities will close Monday and Tues…",
-      "url": "https://www.wqad.com/article/life/animals/animal-emergency-center-of-the-quad-cities-closes-due-to-high-demand/526-168d5707-6d0f-4230-969d-2caf20795481",
-      "time": "2 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/fc452186-a7cf-439f-9ff7-3a4bddcce9fa/20261227T171615/fc452186-a7cf-439f-9ff7-3a4bddcce9fa_750x422.jpg",
-      "category": "animals"
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "East Moline woman accused of driving wrong way, hitting vehicle, tree stump",
+      "summary": "A East Moline woman is accused of driving the wrong way on West 15th Street, hitting another vehicle and a tree stump, deputies say.",
+      "url": "https://www.kwqc.com/2026/12/28/east-moline-woman-accused-driving-wrong-way-hitting-vehicle-tree-stump/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//OJK5RN4FV5GJ3HUMOAPIMVHVSI.jpg?auth=c8179b6241a9b4512fc461b0ddfcbc1330bd121c88d0118c352cb51c149eee43&smart=false",
+      "category": ""
     },
     {
       "source": "KWQC TV6",
@@ -35,15 +35,37 @@
       "category": ""
     },
     {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Animal Emergency Center of the Quad Cities closes due to high demand",
+      "summary": "After having their doors open for 24 hours a day for four days in a row for two weeks, the Animal Emergency Center of the Quad Cities will close Monday and Tues…",
+      "url": "https://www.wqad.com/article/life/animals/animal-emergency-center-of-the-quad-cities-closes-due-to-high-demand/526-168d5707-6d0f-4230-969d-2caf20795481",
+      "time": "5 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/fc452186-a7cf-439f-9ff7-3a4bddcce9fa/20261227T171615/fc452186-a7cf-439f-9ff7-3a4bddcce9fa_750x422.jpg",
+      "category": "animals"
+    },
+    {
       "source": "KWQC TV6",
       "badge": "6",
       "color": "brand",
-      "headline": "Arrest made after woman shot at hotel, attempted carjackings in Rock Island Co.",
-      "summary": "There was a heavy police presence Saturday night at the Comfort Inn & Suites just off John Deere Road in East Moline.",
-      "url": "https://www.kwqc.com/2026/12/27/heavy-police-presence-reported-saturday-night-east-moline-hotel/",
-      "time": "4 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//L4IXCIVUVZBMJLUZ63BLXEI4AA.jpg?auth=df7b660d22790fb90e24eac25746718146e42741e5d93243c58330bdf1a5df43&smart=false",
+      "headline": "Counselor accused of having sex with a former client or patient",
+      "summary": "State regulators have charged another Iowa mental health counselor with having sex with a former client or patient.",
+      "url": "https://www.kwqc.com/2026/12/27/counselor-accused-having-sex-with-former-client-or-patient/",
+      "time": "6 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//WSBFZM4GFJBVTA2S6EIXXICYBM.jpg?auth=37a174d0f77b1c839b2ab4e1a4197dcb596ea6c36d44a32e987dfb671acf000a&smart=false",
       "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Man arrested after Carbon Cliff shooting",
+      "summary": "A 39-year-old man faces a charge of aggravated battery with a firearm after gun-related incidents and a car hijacking, according to a news release from the Rock…",
+      "url": "https://www.ourquadcities.com/news/local-news/man-arrested-following-carbon-cliff-shooting/",
+      "time": "10 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Emanuel-Kennedy-mug-shot.jpg?w=900",
+      "category": "Local News"
     },
     {
       "source": "WQAD",
@@ -52,20 +74,9 @@
       "headline": "Fire spreads from garage into Bettendorf home, 3 occupants treated at scene",
       "summary": "Three people were treated at the scene after a fire spread from an attached garage into a Bettendorf home Saturday afternoon.",
       "url": "https://www.wqad.com/article/news/community/fire-spreads-from-garage-into-bettendorf-home-3-occupants-treated-at-scene/526-db5f4af6-cd59-462d-933e-f0a6678e1a75",
-      "time": "18 h ago",
+      "time": "1d ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/dfde485d-b84e-42f8-8daf-ddd26751bb0e/20261227T013637/dfde485d-b84e-42f8-8daf-ddd26751bb0e_750x422.jpg",
       "category": "community"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Large blaze leaves Bettendorf home heavily damaged",
-      "summary": "Several crews in the Quad Cities responded a Bettendorf home Saturday afternoon for reports of a fire that spread from a garage.",
-      "url": "https://www.kwqc.com/2026/12/27/large-blaze-leaves-bettendorf-home-heavily-damaged/",
-      "time": "19 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//KCZYSKM3PBB5HFQZXZM2LKFU34.jpeg?auth=326c2b781c0f3db6d9a6ff7372de966d9c0a7edd3db2f0cc18b7a5f0c5025713&smart=false",
-      "category": ""
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -74,7 +85,7 @@
       "headline": "Quiet weather for the Quad Cities",
       "summary": "Temperatures will continue to run above average for the last days of the year. After a light wintry mix Saturday night, quiet and dry weather is in the forecast…",
       "url": "https://www.ourquadcities.com/news/local-news/quiet-weather-for-the-quad-cities/",
-      "time": "20 h ago",
+      "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/01/Weekend-Forecast-GENERIC.jpg?w=900",
       "category": "Local News"
     },
@@ -85,20 +96,9 @@
       "headline": "Bettendorf fire damages home and cars",
       "summary": "UPDATE: According to a release from the Bettendorf Fire Department, crews were dispatched to a reported structure fire in the 3200 block of Marynoel Ave. Decemb…",
       "url": "https://www.ourquadcities.com/news/local-news/bettendorf-fire-damages-home-and-car/",
-      "time": "20 h ago",
+      "time": "1d ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_66b119.png?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Three children among six hurt in Highway 30 crash on Christmas Eve",
-      "summary": "Six people hurt in central Iowa crash on Christmas Eve.",
-      "url": "https://www.kwqc.com/2026/12/25/three-children-among-six-hurt-highway-30-crash-christmas-eve/",
-      "time": "1d ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//BZNG5B53QZHJHCRFTEY4HQL7TM.png?auth=11ccf7850337e3788c199efdad187a3a22cfb8d16e61af6da8cca7398cc4b8da&smart=false",
-      "category": ""
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -118,7 +118,7 @@
       "headline": "Quad Cities first responders spend Christmas away from families",
       "summary": "While many families gather for the holidays, first responders are on duty, serving their communities instead of spending time with loved ones.",
       "url": "https://www.wqad.com/article/news/community/quad-cities-first-responders-spend-christmas-away-from-families/526-1ff03696-691d-419f-8e9a-28ac1a8e975f",
-      "time": "1d ago",
+      "time": "2d ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/ca82c0ba-ea1d-4fe3-9b24-fc41b7418e0b/20261226T043514/ca82c0ba-ea1d-4fe3-9b24-fc41b7418e0b_750x422.jpg",
       "category": "community"
     },
@@ -129,7 +129,7 @@
       "headline": "Davenport woman charged after Christmas Day stabbing near boat ramp",
       "summary": "A Davenport woman faces a felony charge after police say she stabbed someone during an argument inside a tent near the Marquette Boat Ramp on Christmas morning.",
       "url": "https://www.wqad.com/article/news/local/davenport-woman-charged-after-christmas-day-stabbing/526-fdddf8f4-0eb0-4549-9a3e-cc02e4e3030e",
-      "time": "1d ago",
+      "time": "2d ago",
       "image": "https://media.tegna-media.com/assets/WTOL/images/b762883b-1059-49a1-acac-511c7f9c2337/20241208T171058/b762883b-1059-49a1-acac-511c7f9c2337_750x422.jpg",
       "category": "local"
     }
