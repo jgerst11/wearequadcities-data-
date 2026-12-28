@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T21:41:11.468003+00:00",
-  "total": 767,
+  "generated": "2026-12-28T03:49:37.095803+00:00",
+  "total": 766,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -14,7 +14,7 @@
     },
     {
       "source": "mvfair.com",
-      "events": 4,
+      "events": 3,
       "status": "ok"
     },
     {
@@ -39,7 +39,7 @@
     },
     {
       "source": "molinelibrary.org",
-      "events": 98,
+      "events": 99,
       "status": "ok"
     },
     {
@@ -60,11 +60,11 @@
     {
       "source": "crawfordbrewworks.com",
       "events": 0,
-      "status": "FAILED ValueError: event list not found on the page"
+      "status": "ok"
     },
     {
       "source": "jenniesboxcar.com",
-      "events": 3,
+      "events": 2,
       "status": "ok"
     },
     {
@@ -74,22 +74,6 @@
     }
   ],
   "events": [
-    {
-      "id": "org_a73dab853079",
-      "name": "Sunday Bingo",
-      "start": "2026-12-27",
-      "end": "",
-      "venue": "Mississippi Valley Fairgrounds",
-      "address": "",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "Festivals & Events",
-      "description": "",
-      "url": "https://mvfair.com/event/sunday-bingo-66/",
-      "image": "",
-      "is_free": false,
-      "source": "mvfair.com"
-    },
     {
       "id": "vqc_11e091cb9233",
       "name": "Deck the Downtowns in Downtown Rock Island",
@@ -201,22 +185,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_b44dff0af58a",
-      "name": "Sip and Paint",
-      "start": "2026-12-27T13:00:00",
-      "end": "",
-      "venue": "Jennie's Boxcar",
-      "address": "545 12th Avenue",
-      "city": "East Moline",
-      "state": "IL",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://jenniesboxcar.com/east-moline-jennies-boxcar-events",
-      "image": "",
-      "is_free": false,
-      "source": "jenniesboxcar.com"
     },
     {
       "id": "vqc_3951aab1e4f0",
@@ -12345,6 +12313,22 @@
       "image": "",
       "is_free": false,
       "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_914aaa642224",
+      "name": "Easter",
+      "start": "2027-03-28T00:00:00",
+      "end": "",
+      "venue": "Moline Public Library",
+      "address": "3210 41st Street",
+      "city": "Moline",
+      "state": "IL",
+      "category": "Classes & Lectures",
+      "description": "",
+      "url": "https://molinelibrary.librarymarket.com/event/easter-36691",
+      "image": "",
+      "is_free": false,
+      "source": "molinelibrary.org"
     }
   ]
 }
