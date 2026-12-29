@@ -1,6 +1,127 @@
 {
-  "updated": "2026-12-28T18:41:06.685881+00:00",
+  "updated": "2026-12-29T02:48:06.861953+00:00",
   "items": [
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Update: Woman arrested 3 times in 3 days in Davenport",
+      "summary": "A Nebraska woman was arrested three times in three days in Davenport, including hours after being released from jail, according to police records.",
+      "url": "https://www.kwqc.com/2026/12/28/update-woman-arrested-3-times-3-days-davenport/",
+      "time": "44 min ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//RBY46EOB4VGG7HRJJLT3HLSMJI.png?auth=007f5e1885a943ec1c84a2700228471c1b556f519fc3f1cc74d24c8fe4a33c98&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Illinois leaders react to US strikes on Cuba",
+      "summary": "The U.S. launched airstrikes on Cuba overnight.",
+      "url": "https://www.wqad.com/article/news/politics/national-politics/illinois-politicians-speak-on-cuba-strikes/526-853b78e1-7faa-45fa-a695-f46aab6e44a8",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/CCT/images/dba68937-9986-4169-a9e0-07eb43d81cb4/20261228T145927/dba68937-9986-4169-a9e0-07eb43d81cb4_750x422.jpg",
+      "category": "national-politics"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Historic Black church to be demolished in Clinton after standing for over 140 years",
+      "summary": "A proposed memorial would feature pieces of Bethel’s stained glass and tell the stories of Black residents who helped shape Clinton.",
+      "url": "https://www.wqad.com/article/news/community/bethen-african-methodist-episcopal-church-clinton-iowa-demolition-memorial-planned/526-c990f2c2-eb75-499c-a58d-d43971387d20",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/97db5e50-9581-48bc-be10-88a81e72d4bd/20261229T004759/97db5e50-9581-48bc-be10-88a81e72d4bd_750x422.jpg",
+      "category": "community"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Year in review: 6 major breaking news stories that defined 2026 across the Quad Cities area",
+      "summary": "Take a look back at the biggest breaking news headlines across eastern Iowa and western Illinois that shaped our communities throughout 2026.",
+      "url": "https://www.kwqc.com/2026/12/29/year-review-6-major-breaking-news-stories-that-defined-2026-across-quad-cities-area/",
+      "time": "1 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//RHRIEHMHY5B5LLEBDVASLFYCKE.png?auth=86519da16df6ba5b33e9ea8d12026f4fb6d54b4ff25695f10efce9ea39b0eec9&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Illinois groups seek more funding for security grants amid rise in hate crimes",
+      "summary": "A state program has been seeing less annual funding since its inception.",
+      "url": "https://www.wqad.com/article/news/state/groups-seek-more-funding-for-security-grants-amid-rise-in-hate-crimes/526-5fe9dec7-62b4-41a7-b250-f93bdd412405",
+      "time": "3 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/b0426f7d-dff6-4f46-9599-1df03d39546e/20261228T130044/b0426f7d-dff6-4f46-9599-1df03d39546e_750x422.jpg",
+      "category": "state"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Motel worker shared cigarette with man before he shot her, court documents show",
+      "summary": "The man accused of shooting a woman at a Rock Island County motel Saturday, shot her after she gave a cigarette to him, court documents show.",
+      "url": "https://www.kwqc.com/2026/12/28/motel-worker-shared-cigarette-with-man-before-he-shot-her-court-documents-show/",
+      "time": "3 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//TGCLGLSH6FGGDOBAERAGVOO7S4.jpg?auth=12e82cab777637eb79c01b2bb899f58bccb3543d2c677102c230351a49e08cb0&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "City of Davenport pays nearly $45K to settle public records violation complaint",
+      "summary": "The lawsuit concerns a public records request for a city administrator candidate's resume that was heavily redacted.",
+      "url": "https://www.wqad.com/article/news/local/city-of-davenport-public-records-violation-complaint-settlement-allen-diercks-resume/526-18120a50-91b5-43b6-9597-e15b04ec4299",
+      "time": "3 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/adf05675-ce7d-43af-ac80-7cccac4ace26/20261223T030536/adf05675-ce7d-43af-ac80-7cccac4ace26_750x422.jpg",
+      "category": "local"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Moline man sentenced in connection with escape, gun, ammunition charges",
+      "summary": "A Moline man was sentenced to eight years in prison for escape, gun- and ammunition-related charges, according to a news release. Public court records show that…",
+      "url": "https://www.ourquadcities.com/news/local-news/moline-man-sentenced-in-connection-with-escape-gun-ammunition-charges/",
+      "time": "3 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/08/GettyImages-1056779176_89b6c0-e1762472667988.jpg?w=800",
+      "category": "Local News"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "QC Dumpster offering free holiday clutter drop-off in Bettendorf",
+      "summary": "The drop-off site is at 3280 Middle Road in Bettendorf.",
+      "url": "https://www.kwqc.com/2026/12/28/qc-dumpster-offering-free-holiday-clutter-drop-off-bettendorf/",
+      "time": "4 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//F42R5G2QDJH4NKMVZBFDBY6ALE.jpg?auth=bc195893c97da262fa709ec47a5b290b76ca6cafed6184855e0488a82bf05611&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Shady Creek Recreation Area to close for the season",
+      "summary": "Shady Creek Recreation Area in Muscatine will close for the season Monday, January 4 for a majority of the winter months. According to a release from the U.S. A…",
+      "url": "https://www.ourquadcities.com/news/local-news/shady-creek-recreation-area-to-close-for-the-season/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_30ca47.png?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Illinois middle school students will be able to earn high school credit beginning in 2027",
+      "summary": "Beginning January 1, some middle schoolers in Illinois will be able to take high school level courses. House Bill 4239 will allow students in 7th and 8th grades…",
+      "url": "https://www.ourquadcities.com/news/local-news/illinois-middle-school-students-will-be-able-to-earn-high-school-credit-beginning-in-2027/",
+      "time": "5 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/02/Illinois-schools-school-GENERIC-classroom-classrooms.jpg?w=900",
+      "category": "Local News"
+    },
     {
       "source": "WHBF / OurQuadCities",
       "badge": "QC",
@@ -8,130 +129,9 @@
       "headline": "Illinois law for tornado safety plans begins in 2027",
       "summary": "An Illinois law for tornado safety plans begins in the new year. The Illinois Warehouse Tornado Preparedness Act (House Bill 2987) fully goes into effect Januar…",
       "url": "https://www.ourquadcities.com/news/local-news/illinois-law-for-tornado-safety-plans-begins-in-2027/",
-      "time": "12 min ago",
+      "time": "8 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_18a0be.png?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Is reducing social media use on your list of New Year's resolutions?",
-      "summary": "From exercise to finances, you may have a long list of resolutions for the new year, but what about social media use? Our Quad Cities News correspondent Jewell …",
-      "url": "https://www.ourquadcities.com/news/local-news/is-reducing-social-media-use-on-your-list-of-new-years-resolutions/",
-      "time": "55 min ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_67704c.png?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "No injuries reported after storage container fire in Muscatine",
-      "summary": "Officials said the container was fully engulfed in flames and the cause of the fire remains under investigation.",
-      "url": "https://www.wqad.com/article/news/community/no-injuries-reported-after-storage-container-fire-in-muscatine/526-ea157fd5-9719-4274-8695-ed074954d4c2",
-      "time": "1 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/f972ba9b-4f57-4cd9-9388-85856780f7b0/20261228T144032/f972ba9b-4f57-4cd9-9388-85856780f7b0_750x422.jpg",
-      "category": "community"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Moline offers Christmas tree collection in January",
-      "summary": "The City of Moline Public Works Department is offering free Christmas tree disposal. According to a release from the City of Moline, collection will take place …",
-      "url": "https://www.ourquadcities.com/news/local-news/moline-offers-christmas-tree-collection-in-january/",
-      "time": "1 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2021/12/ChristmasTreeGettyImages-1197710127.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Illinois politicians speak on Cuba strikes",
-      "summary": "The U.S. launched airstrikes on Cuba Monday and area politicians are speaking out.",
-      "url": "https://www.wqad.com/article/news/politics/national-politics/illinois-politicians-speak-on-cuba-strikes/526-853b78e1-7faa-45fa-a695-f46aab6e44a8",
-      "time": "1 h ago",
-      "image": "https://media.tegna-media.com/assets/CCT/images/dba68937-9986-4169-a9e0-07eb43d81cb4/20261228T145927/dba68937-9986-4169-a9e0-07eb43d81cb4_750x422.jpg",
-      "category": "national-politics"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Iowa center Andrew McKeever sidelined for back surgery",
-      "summary": "The fourth-year will be sidelined for at least six weeks.",
-      "url": "https://www.kwqc.com/2026/12/28/iowa-center-andrew-mckeever-sidelined-back-surgery/",
-      "time": "1 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//C3767HLUNVHC3FEPU7EFVID67M.jpg?auth=f65f066cd0f6d18bde5b17e765f1521e7673a4267058a14b46fd05ca6786f427&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Sen. Ernst says high diesel prices turned Iowa blue",
-      "summary": "Retiring Iowa Republican U.S. Senator Joni Ernst says the Iran War and higher diesel prices are why Republicans did so poorly in Iowa.",
-      "url": "https://www.kwqc.com/2026/12/28/sen-ernst-says-high-diesel-prices-turned-iowa-blue/",
-      "time": "1 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//PVT4QM35MNH2DB3GJIBO5F4D5Y.png?auth=4d9fbb3afc161194c787bba56cb4e07571187723abfdc3d182c8b98eefe0814f&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Two cats rescued from Clinton house fire",
-      "summary": "No injuries were reported following a fire in Clinton. According to a release from the Clinton Fire Department, crews were dispatched to a structure fire in the…",
-      "url": "https://www.ourquadcities.com/news/local-news/two-cats-rescued-from-clinton-house-fire/",
-      "time": "1 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2022/11/brush-field-fire-GENERIC.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Free collection of Christmas trees in Rock Island and Moline",
-      "summary": "The city of Rock Island and Moline will have free Christmas tree collection starting Jan. 4, 2027.",
-      "url": "https://www.wqad.com/article/life/holidays/free-christmas-tree-collection-quad-cities/526-33641b85-1aa9-47f2-a8e2-fe1b82667071",
-      "time": "3 h ago",
-      "image": "https://media.tegna-media.com/assets/KENS/images/ce27af7a-3f8b-460e-b213-71751232c824/20241116T035847/ce27af7a-3f8b-460e-b213-71751232c824_750x422.jpg",
-      "category": "holidays"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Tips for recycling, trashing, disposing holiday leftover boxes, bows, batteries",
-      "summary": "The Scott County Waste Commission is sharing guidelines on how to properly recycle gift wrap, boxes, string lights, and cooking oil this season.",
-      "url": "https://www.kwqc.com/2026/12/24/tips-recycling-trashing-disposing-holiday-leftover-boxes-bows-batteries/",
-      "time": "14 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//4WDX3WK5BVFD7OD2TWMD3UQMI4.png?auth=3ffdf3c3514a26b5528f01a70d1aa72fc0cf9f7ca7962ab54e45bba739ceac4a&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "East Moline woman accused of driving wrong way, hitting vehicle, tree stump",
-      "summary": "A East Moline woman is accused of driving the wrong way on West 15th Street, hitting another vehicle and a tree stump, deputies say.",
-      "url": "https://www.kwqc.com/2026/12/28/east-moline-woman-accused-driving-wrong-way-hitting-vehicle-tree-stump/",
-      "time": "15 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//OJK5RN4FV5GJ3HUMOAPIMVHVSI.jpg?auth=c8179b6241a9b4512fc461b0ddfcbc1330bd121c88d0118c352cb51c149eee43&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Animal Emergency Center of the Quad Cities closes due to high demand",
-      "summary": "After having their doors open for 24 hours a day for four days in a row for two weeks, the Animal Emergency Center of the Quad Cities will close Monday and Tues…",
-      "url": "https://www.wqad.com/article/life/animals/animal-emergency-center-of-the-quad-cities-closes-due-to-high-demand/526-168d5707-6d0f-4230-969d-2caf20795481",
-      "time": "18 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/fc452186-a7cf-439f-9ff7-3a4bddcce9fa/20261227T171615/fc452186-a7cf-439f-9ff7-3a4bddcce9fa_750x422.jpg",
-      "category": "animals"
     }
   ]
 }
