@@ -1,82 +1,16 @@
 {
-  "updated": "2026-12-29T22:01:34.841323+00:00",
+  "updated": "2026-12-30T05:21:37.566131+00:00",
   "items": [
     {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Illinois warehouse tornado safety law brings new inspector requirements",
-      "summary": "Most warehouse safety provisions took effect in 2025. New certification requirements for certain building inspectors begin Jan. 1, 2027.",
-      "url": "https://www.kwqc.com/2026/12/29/illinois-warehouse-tornado-safety-law-brings-new-inspector-requirements/",
-      "time": "27 min ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//OLXQ4WSZD5DDFDZQWBZ4EZIHUA.jpg?auth=bfce7e0df64646a5342a0d8ab3d63ad7aa5eff48526fd79a9c31ba129f676dbe&smart=false",
-      "category": ""
-    },
-    {
       "source": "WQAD",
       "badge": "8",
       "color": "slate",
-      "headline": "Free collection of Christmas trees available in the Quad Cities",
-      "summary": "Christmas tree taking up too much space with the holiday in the rearview mirror? Find out how you can have yours collected.",
-      "url": "https://www.wqad.com/article/life/holidays/free-christmas-tree-collection-quad-cities/526-33641b85-1aa9-47f2-a8e2-fe1b82667071",
-      "time": "44 min ago",
-      "image": "https://media.tegna-media.com/assets/KENS/images/ce27af7a-3f8b-460e-b213-71751232c824/20241116T035847/ce27af7a-3f8b-460e-b213-71751232c824_750x422.jpg",
-      "category": "holidays"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Year in Review: Quad Cities economy saw major investments, job losses in 2026",
-      "summary": "Transportation projects were at the center of the investments.",
-      "url": "https://www.kwqc.com/2026/12/29/quad-cities-economy-saw-major-investments-job-losses-2026/",
-      "time": "44 min ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//L5EGYTWHCNBKBN3CSUSEPGW5MQ.png?auth=35f0dda84934ebc254a29ca04e6be4b8b86f6d0d02d38e2d446304274a1d7fad&smart=false",
-      "category": ""
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Police confirm officer-involved shooting in Davenport",
-      "summary": "The Davenport Police Department's public information officer confirmed an officer-involved shooting in Davenport on Tuesday afternoon.",
+      "headline": "Davenport police shoot person who was reportedly armed with hatchet",
+      "summary": "Police said the person was taken to a local hospital for treatment but did not provide any additional information on their condition.",
       "url": "https://www.wqad.com/article/news/crime/shooting-davenport-iowa-police-14th-street-main-street/526-86c27ac1-64fc-41bb-971b-6d5ef96c5509",
-      "time": "47 min ago",
+      "time": "56 min ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/c8bbd03d-9656-4135-b34b-ec63bf93ec27/20261229T192201/c8bbd03d-9656-4135-b34b-ec63bf93ec27_750x422.jpg",
       "category": "crime"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Davenport fire chief to resign",
-      "summary": "Chief Jeff VanderWiere's resignation is effective Monday, Jan. 4.",
-      "url": "https://www.wqad.com/article/news/local/public-safety/jeff-vanderwiere-davenport-fire-chief-resignation/526-b6bd8997-f156-4ef9-856f-eca4bf98a99b",
-      "time": "48 min ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/fbcf42ca-b6cd-4a48-9963-eb0eff6f8aa4/20261229T195159/fbcf42ca-b6cd-4a48-9963-eb0eff6f8aa4_750x422.jpg",
-      "category": "public-safety"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Davenport fire chief resigns",
-      "summary": "Davenport's fire chief has resigned. According to a Facebook post by the Davenport Fire Department: The City of Davenport has accepted Fire Chief Jeff VanderWie…",
-      "url": "https://www.ourquadcities.com/news/local-news/davenport-fire-chief-resigns/",
-      "time": "52 min ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Jeff-VanderWiere-1.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "The Last Picture House to host Cotton Bowl watch-party",
-      "summary": "The Last Picture House is hosting a free watch-party for Iowa’s Cotton Bowl debut against Notre Dame Friday.",
-      "url": "https://www.kwqc.com/2026/12/29/last-picture-house-host-cotton-bowl-watch-party/",
-      "time": "1 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//DTUXONLZARBDBGWXZGEHRCMORA.jpg?auth=b38d2173c83a5171947c02e9e69be6ebf53cdc6df0e52187018eaa89f55e704a&smart=false",
-      "category": ""
     },
     {
       "source": "WQAD",
@@ -85,53 +19,119 @@
       "headline": "Sen.-elect Juliana Stratton receives committee assignments",
       "summary": "Stratton was elected to fill outgoing Sen. Dick Durbin's seat. She has served as Illinois lieutenant governor since 2019.",
       "url": "https://www.wqad.com/article/news/politics/illinois-politics/new-congress-committee-assignments-senator-elect-juliana-stratton-illinois/526-23bddef3-6f68-42b0-9c1d-a076bf574c39",
-      "time": "1 h ago",
+      "time": "57 min ago",
       "image": "https://media.tegna-media.com/assets/WQAD/images/e0a1fb0f-fe27-4959-9a7e-cae87f1d62de/20261229T194541/e0a1fb0f-fe27-4959-9a7e-cae87f1d62de_750x422.jpg",
       "category": "illinois-politics"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Fireworks in Iowa for New Year's Eve: What to know",
+      "summary": "As 2026 comes to a close and 2027 begins, you may want to celebrate the new year and set off fireworks. If you're in Iowa, there are some things you need to kno…",
+      "url": "https://www.ourquadcities.com/news/local-news/fireworks-in-iowa-for-new-years-eve-what-to-know/",
+      "time": "1 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_44864e.png?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Milestones Area on Aging has new caregiver support groups in Clinton, Muscatine",
+      "summary": "Milestones Area Agency on Aging provides support for caregivers of adults ages 60 or older in 17 eastern and southeastern Iowa counties. Providing free caregive…",
+      "url": "https://www.ourquadcities.com/news/local-news/milestones-area-on-aging-has-new-caregiver-support-groups-in-clinton-muscatine/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Milestones-Area-on-Aging.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Muscatine offers Christmas tree collection in January",
+      "summary": "Muscatine is offering free Christmas tree disposal. According to a release from the City of Muscatine, the Muscatine Solid Waste Division will collect unflocked…",
+      "url": "https://www.ourquadcities.com/news/local-news/muscatine-offers-christmas-tree-collection-in-january/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2024/12/GettyImages-1895736848.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Davenport fire chief to resign",
+      "summary": "Chief Jeff VanderWiere's resignation is effective Monday, Jan. 4.",
+      "url": "https://www.wqad.com/article/news/local/public-safety/jeff-vanderwiere-davenport-fire-chief-resignation/526-b6bd8997-f156-4ef9-856f-eca4bf98a99b",
+      "time": "4 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/fbcf42ca-b6cd-4a48-9963-eb0eff6f8aa4/20261229T195159/fbcf42ca-b6cd-4a48-9963-eb0eff6f8aa4_750x422.jpg",
+      "category": "public-safety"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Humane Society of Scott County prepares to open new Lost Pet and Resource Center",
+      "summary": "The Humane Society of Scott County hopes to move into its new building within the next month as it works to expand services and renovate its current building.",
+      "url": "https://www.wqad.com/article/life/pets/humane-society-scott-county-new-lost-pet-and-resource-center-opening/526-49d9e1c0-2827-4e6c-bd06-63d19c04c547",
+      "time": "5 h ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/c42c845e-53ad-4ec0-bd22-ba96781827e1/20261229T232506/c42c845e-53ad-4ec0-bd22-ba96781827e1_750x422.jpg",
+      "category": "pets"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Man suffers life-threatening injuries after being shot by Davenport police",
+      "summary": "A man suffered life-threatening injuries after being shot by police responding to reports of someone with a hatchet attacking people and cars in Davenport. Our …",
+      "url": "https://www.ourquadcities.com/news/local-news/man-suffers-life-threatening-injuries-after-being-shot-by-davenport-police/",
+      "time": "5 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_0fd19f.png?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Illinois warehouse tornado safety law brings new inspector requirements",
+      "summary": "Most warehouse safety provisions took effect in 2025. New certification requirements for certain building inspectors begin Jan. 1, 2027.",
+      "url": "https://www.kwqc.com/2026/12/29/illinois-warehouse-tornado-safety-law-brings-new-inspector-requirements/",
+      "time": "7 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//OLXQ4WSZD5DDFDZQWBZ4EZIHUA.jpg?auth=bfce7e0df64646a5342a0d8ab3d63ad7aa5eff48526fd79a9c31ba129f676dbe&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Year in Review: Quad Cities economy saw major investments, job losses in 2026",
+      "summary": "Transportation projects were at the center of the investments.",
+      "url": "https://www.kwqc.com/2026/12/29/quad-cities-economy-saw-major-investments-job-losses-2026/",
+      "time": "8 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//L5EGYTWHCNBKBN3CSUSEPGW5MQ.png?auth=35f0dda84934ebc254a29ca04e6be4b8b86f6d0d02d38e2d446304274a1d7fad&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "The Last Picture House to host Cotton Bowl watch-party",
+      "summary": "The Last Picture House is hosting a free watch-party for Iowa’s Cotton Bowl debut against Notre Dame Friday.",
+      "url": "https://www.kwqc.com/2026/12/29/last-picture-house-host-cotton-bowl-watch-party/",
+      "time": "8 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//DTUXONLZARBDBGWXZGEHRCMORA.jpg?auth=b38d2173c83a5171947c02e9e69be6ebf53cdc6df0e52187018eaa89f55e704a&smart=false",
+      "category": ""
     },
     {
       "source": "KWQC TV6",
       "badge": "6",
       "color": "brand",
       "headline": "Man shot by Davenport police after reported hatchet attacks",
-      "summary": "There is currently a heavy police presence at 14th and Main in Davenport near Third Missionary Baptist Church.",
+      "summary": "According to police on scene, they were called just before noon for a man who was attacking people and cars with a hatchet.",
       "url": "https://www.kwqc.com/2026/12/29/heavy-police-presence-reported-14th-street-near-third-missionary-baptist/",
-      "time": "3 h ago",
+      "time": "10 h ago",
       "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//DKS7BIHCWFDE5G7AXXIJULKTKE.jpeg?auth=d91dfdc4c5bfe583672339dcef18e81f1f375691035a1d198f25d9c1df644031&smart=false",
       "category": ""
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Clinton's Building Safety Division will relocate from fire station to city hall",
-      "summary": "The City of Clinton has announced that the Building Safety Division will relocate from the Central Fire Station, 344 3rd Ave. S., to City Hall, 611 S. 3rd St., …",
-      "url": "https://www.ourquadcities.com/news/local-news/clintons-building-safety-division-will-relocate-from-fire-station-to-city-hall/",
-      "time": "7 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2023/03/City-of-Clinton.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Frozen pizza recalled in Illinois over reports of 'embedded' plastic",
-      "summary": "The company said consumers had reported finding bits of orange plastic in some of the pizza.",
-      "url": "https://www.ourquadcities.com/news/local-news/frozen-pizza-recalled-in-illinois-over-reports-of-embedded-plastic/",
-      "time": "7 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_20a1db.png?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Illinois Sale Price Ad Act to help shoppers on digital coupons",
-      "summary": "Beginning January 1, shoppers in Illinois will have new protection on digital coupons. The Illinois Sale Price Ad Act will require qualifying in-store retailers…",
-      "url": "https://www.ourquadcities.com/news/local-news/illinois-sale-price-ad-act-to-help-shoppers-on-digital-coupons/",
-      "time": "14 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_5ed44b.png?w=900",
-      "category": "Local News"
     }
   ]
 }
