@@ -1,16 +1,126 @@
 {
-  "updated": "2026-12-30T15:50:37.161178+00:00",
+  "updated": "2026-12-30T21:51:50.773125+00:00",
   "items": [
     {
       "source": "WQAD",
       "badge": "8",
       "color": "slate",
-      "headline": "Iowa laws addressing taxes, Medicaid and more go into effect Jan. 1",
-      "summary": "Multiple laws will also replace or establish new rules for certain businesses.",
-      "url": "https://www.wqad.com/article/news/local/iowa-laws-go-into-effect-january-1-new-year-medicaid-snap-property-taxes/524-ecebe569-29af-49f1-9583-060e325cb34d",
+      "headline": "Davenport police shoot person who was reportedly armed with hatchet",
+      "summary": "Police said the person was taken to a local hospital for treatment but did not provide any additional information on their condition.",
+      "url": "https://www.wqad.com/article/news/crime/shooting-davenport-iowa-police-14th-street-main-street/526-86c27ac1-64fc-41bb-971b-6d5ef96c5509",
+      "time": "10 min ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/c8bbd03d-9656-4135-b34b-ec63bf93ec27/20261229T192201/c8bbd03d-9656-4135-b34b-ec63bf93ec27_750x422.jpg",
+      "category": "crime"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Hundreds of dogs needing treatment after federal court alleges southeast Iowa dog breeder falsely reported veterinary care",
+      "summary": "The breeder is accused of providing falsified records and not giving proper treatment for dogs' injuries.",
+      "url": "https://www.wqad.com/article/life/animals/southeast-iowa-dog-breeder-federal-court-lawsuit-falsified-veterinary-care-reports-records/526-29bb9d1a-4082-4e32-88ec-c0f8797c569f",
+      "time": "14 min ago",
+      "image": "https://media.tegna-media.com/assets/WATN/images/a8a185b4-c39e-4378-ba2e-2ef544804f89/a8a185b4-c39e-4378-ba2e-2ef544804f89_750x422.jpeg",
+      "category": "animals"
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Officials identify man fatally shot by Davenport police on Tuesday",
+      "summary": "According to the Iowa Division of Criminal Investigation, 47-year-old Douglas Erdmann Jr. died at the hospital. He was reportedly armed with a hatchet.",
+      "url": "https://www.wqad.com/article/news/crime/davenport-police-shooting-tuesday-afternoon-man-killed-identified/526-7cf2fb7d-b7f0-4792-a48a-c2b8e0aaaaea",
+      "time": "15 min ago",
+      "image": "https://media.tegna-media.com/assets/WQAD/images/0f6369de-7db9-43d5-b18f-7c0387e8098b/20261230T040611/0f6369de-7db9-43d5-b18f-7c0387e8098b_750x422.jpg",
+      "category": "crime"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Man shot by Davenport police after reported hatchet attack dies",
+      "summary": "The man who was shot by Davenport police after he allegedly attacked people and cars with a hatchet has died.",
+      "url": "https://www.kwqc.com/2026/12/30/man-shot-by-davenport-police-after-reported-hatchet-attack-dies/",
+      "time": "15 min ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//GCLGPPW2WVGJTITVZ4BQ3NLZLA.jpeg?auth=6f2d44d037faffd819fbb4b0665f55e3ed0eaeae136f1b40c9250b78a7ad75e4&smart=false",
+      "category": ""
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "Hundreds of dogs to receive treatment after court orders Iowa breeder to get vet",
+      "summary": "100s of dogs will get medical treatment after a federal judge ordered an Iowa dog breeder to get a veterinarian.",
+      "url": "https://www.kwqc.com/2026/12/30/hundreds-dogs-receive-treatment-after-court-orders-iowa-breeder-get-vet/",
+      "time": "25 min ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//VO4NT4PTFJFLFGZ2NI365D3ZV4.jpg?auth=7030b0f98f8807d5162d8b4ccf4b018da8a2569c4e53b14ba1c472935f360a46&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WQAD",
+      "badge": "8",
+      "color": "slate",
+      "headline": "Who is Fatou Traore? Federal judge considering whether woman deported to Sierra Leone can return to Iowa",
+      "summary": "A judge at the U.S. Courthouse in Des Moines is considering whether Traore can reunite with her husband and four children in the U.S. while her lawsuit proceeds…",
+      "url": "https://www.wqad.com/article/news/politics/immigration-news/fatou-traore-deportation-sierra-leone-court-case-des-moines-iowa/524-08743fa1-13fc-43ff-9d7e-2f16ed1c6a8f",
+      "time": "1 h ago",
+      "image": "https://media.tegna-media.com/assets/WOI/images/e02788bf-b120-4f7e-a249-46aacf33df5e/20261230T182534/e02788bf-b120-4f7e-a249-46aacf33df5e_750x422.jpg",
+      "category": "immigration-news"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "What you need to know about New Year’s Eve fireworks",
+      "summary": "In Iowa, private fireworks are allowed from 9 a.m. Thursday until 12:30 a.m. Friday.",
+      "url": "https://www.kwqc.com/2026/12/30/what-you-need-know-about-new-years-eve-fireworks/",
+      "time": "2 h ago",
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//KN7RNJ6FWBAANEU2ZCKKEGWIOU.jpg?auth=d6f7f2b1971651c0309e474e518fcea8b7d839addf808f715734abe3537d1db1&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Ringing in the new year with fireworks in Illinois? Here's what you should know",
+      "summary": "Planning to ring in 2027 with fireworks in Illinois? Here are some things you need to know. According to the Office of the Illinois State Fire Marshal, here is …",
+      "url": "https://www.ourquadcities.com/news/local-news/ringing-in-the-new-year-with-fireworks-in-illinois-heres-what-you-should-know/",
+      "time": "2 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2025/07/GettyImages-149005064.jpg?w=724",
+      "category": "Local News"
+    },
+    {
+      "source": "KWQC TV6",
+      "badge": "6",
+      "color": "brand",
+      "headline": "AAA offers free ride service for impaired drivers in Iowa",
+      "summary": "AAA’s free Tow to Go service is available in Iowa and Nebraska through Jan. 4 for impaired drivers with no safe way home.",
+      "url": "https://www.kwqc.com/2026/12/30/aaa-offers-free-ride-service-impaired-drivers-iowa/",
       "time": "3 h ago",
-      "image": "https://media.tegna-media.com/assets/WOI/images/e402716f-8cd6-4d06-9554-1b8b8665a20b/20260410T015314/e402716f-8cd6-4d06-9554-1b8b8665a20b_750x422.jpg",
-      "category": "local"
+      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//GEOVZPVBUNEC5BTATFNOIQFOKU.jpg?auth=6fce7ec1057276fd5ff368721d4ad5b53d7fd1170c580d1ca13dbde4eb937253&smart=false",
+      "category": ""
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Multi-vehicle crash closes I-280 in Scott County",
+      "summary": "An accident involving multiple vehicles closed eastbound Interstate 280 in Scott County. According to a release from the City of Davenport, the Davenport Police…",
+      "url": "https://www.ourquadcities.com/news/local-news/multi-vehicle-crash-closes-i-280-in-scott-county/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2024/07/crash-GENERIC.jpg?w=900",
+      "category": "Local News"
+    },
+    {
+      "source": "WHBF / OurQuadCities",
+      "badge": "QC",
+      "color": "brick",
+      "headline": "Have you seen these suspects? Crime Stoppers wants to know!",
+      "summary": "Crime Stoppers of the Quad Cities wants your help catching two fugitives.  It’s an Our Quad Cities News exclusive. You can get an elevated reward for informatio…",
+      "url": "https://www.ourquadcities.com/news/crime/have-you-seen-these-suspects-crime-stoppers-wants-to-know-239/",
+      "time": "4 h ago",
+      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Juelian-Martinez-Clint-Roe-Crime-Stoppers-Mug-shot.jpg?w=900",
+      "category": "Crime"
     },
     {
       "source": "WHBF / OurQuadCities",
@@ -19,119 +129,9 @@
       "headline": "Mild to warm days ahead",
       "summary": "Temperatures in the Quad Cities will continue to run above average into 2027. Rain chances hold off until later in the weekend. Here's your full 7-day forecast.",
       "url": "https://www.ourquadcities.com/news/local-news/mild-to-warm-days-ahead/",
-      "time": "3 h ago",
+      "time": "9 h ago",
       "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/05/dry-GENERIC-weather.jpg?w=900",
       "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Bald Eagle Days soars back into QCCA Expo Center, Rock Island",
-      "summary": "The Quad City Conservation Alliance will hosts its annual Quad City Bald Eagle Days from Jan. 8-10 at the QCCA Expo Center, Rock Island. Presented with support …",
-      "url": "https://www.ourquadcities.com/news/local-news/bald-eagle-days-soars-back-into-qcca-expo-center-rock-island/",
-      "time": "3 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2016/12/Bald20Eagle20Days20to20celebrate2030th20year20in202017_15486075_ver1.0.jpg?w=854",
-      "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Davenport police shoot person who was reportedly armed with hatchet",
-      "summary": "Police said the person was taken to a local hospital for treatment but did not provide any additional information on their condition.",
-      "url": "https://www.wqad.com/article/news/crime/shooting-davenport-iowa-police-14th-street-main-street/526-86c27ac1-64fc-41bb-971b-6d5ef96c5509",
-      "time": "11 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/c8bbd03d-9656-4135-b34b-ec63bf93ec27/20261229T192201/c8bbd03d-9656-4135-b34b-ec63bf93ec27_750x422.jpg",
-      "category": "crime"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Sen.-elect Juliana Stratton receives committee assignments",
-      "summary": "Stratton was elected to fill outgoing Sen. Dick Durbin's seat. She has served as Illinois lieutenant governor since 2019.",
-      "url": "https://www.wqad.com/article/news/politics/illinois-politics/new-congress-committee-assignments-senator-elect-juliana-stratton-illinois/526-23bddef3-6f68-42b0-9c1d-a076bf574c39",
-      "time": "11 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/e0a1fb0f-fe27-4959-9a7e-cae87f1d62de/20261229T194541/e0a1fb0f-fe27-4959-9a7e-cae87f1d62de_750x422.jpg",
-      "category": "illinois-politics"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Fireworks in Iowa for New Year's Eve: What to know",
-      "summary": "As 2026 comes to a close and 2027 begins, you may want to celebrate the new year and set off fireworks. If you're in Iowa, there are some things you need to kno…",
-      "url": "https://www.ourquadcities.com/news/local-news/fireworks-in-iowa-for-new-years-eve-what-to-know/",
-      "time": "11 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/image_44864e.png?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WHBF / OurQuadCities",
-      "badge": "QC",
-      "color": "brick",
-      "headline": "Milestones Area on Aging has new caregiver support groups in Clinton, Muscatine",
-      "summary": "Milestones Area Agency on Aging provides support for caregivers of adults ages 60 or older in 17 eastern and southeastern Iowa counties. Providing free caregive…",
-      "url": "https://www.ourquadcities.com/news/local-news/milestones-area-on-aging-has-new-caregiver-support-groups-in-clinton-muscatine/",
-      "time": "14 h ago",
-      "image": "https://www.ourquadcities.com/wp-content/uploads/sites/19/2026/12/Milestones-Area-on-Aging.jpg?w=900",
-      "category": "Local News"
-    },
-    {
-      "source": "WQAD",
-      "badge": "8",
-      "color": "slate",
-      "headline": "Davenport fire chief to resign",
-      "summary": "Chief Jeff VanderWiere's resignation is effective Monday, Jan. 4.",
-      "url": "https://www.wqad.com/article/news/local/public-safety/jeff-vanderwiere-davenport-fire-chief-resignation/526-b6bd8997-f156-4ef9-856f-eca4bf98a99b",
-      "time": "14 h ago",
-      "image": "https://media.tegna-media.com/assets/WQAD/images/fbcf42ca-b6cd-4a48-9963-eb0eff6f8aa4/20261229T195159/fbcf42ca-b6cd-4a48-9963-eb0eff6f8aa4_750x422.jpg",
-      "category": "public-safety"
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Illinois warehouse tornado safety law brings new inspector requirements",
-      "summary": "Most warehouse safety provisions took effect in 2025. New certification requirements for certain building inspectors begin Jan. 1, 2027.",
-      "url": "https://www.kwqc.com/2026/12/29/illinois-warehouse-tornado-safety-law-brings-new-inspector-requirements/",
-      "time": "18 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//OLXQ4WSZD5DDFDZQWBZ4EZIHUA.jpg?auth=bfce7e0df64646a5342a0d8ab3d63ad7aa5eff48526fd79a9c31ba129f676dbe&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Year in Review: Quad Cities economy saw major investments, job losses in 2026",
-      "summary": "Transportation projects were at the center of the investments.",
-      "url": "https://www.kwqc.com/2026/12/29/quad-cities-economy-saw-major-investments-job-losses-2026/",
-      "time": "18 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//L5EGYTWHCNBKBN3CSUSEPGW5MQ.png?auth=35f0dda84934ebc254a29ca04e6be4b8b86f6d0d02d38e2d446304274a1d7fad&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "The Last Picture House to host Cotton Bowl watch-party",
-      "summary": "The Last Picture House is hosting a free watch-party for Iowa’s Cotton Bowl debut against Notre Dame Friday.",
-      "url": "https://www.kwqc.com/2026/12/29/last-picture-house-host-cotton-bowl-watch-party/",
-      "time": "18 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//DTUXONLZARBDBGWXZGEHRCMORA.jpg?auth=b38d2173c83a5171947c02e9e69be6ebf53cdc6df0e52187018eaa89f55e704a&smart=false",
-      "category": ""
-    },
-    {
-      "source": "KWQC TV6",
-      "badge": "6",
-      "color": "brand",
-      "headline": "Man shot by Davenport police after reported hatchet attacks",
-      "summary": "According to police on scene, they were called just before noon for a man who was attacking people and cars with a hatchet.",
-      "url": "https://www.kwqc.com/2026/12/29/heavy-police-presence-reported-14th-street-near-third-missionary-baptist/",
-      "time": "21 h ago",
-      "image": "https://gray-kwqc-prod.gtv-cdn.com/resizer/v2//DKS7BIHCWFDE5G7AXXIJULKTKE.jpeg?auth=d91dfdc4c5bfe583672339dcef18e81f1f375691035a1d198f25d9c1df644031&smart=false",
-      "category": ""
     }
   ]
 }
