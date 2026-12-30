@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T22:57:02.962914+00:00",
-  "total": 761,
+  "generated": "2026-12-30T04:02:41.718664+00:00",
+  "total": 760,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -14,7 +14,7 @@
     },
     {
       "source": "mvfair.com",
-      "events": 3,
+      "events": 2,
       "status": "ok"
     },
     {
@@ -44,12 +44,12 @@
     },
     {
       "source": "eastmolinelibrary.org",
-      "events": 115,
+      "events": 114,
       "status": "ok"
     },
     {
       "source": "rockislandlibrary.org",
-      "events": 130,
+      "events": 131,
       "status": "ok"
     },
     {
@@ -121,22 +121,6 @@
       "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199836559%2F8466754293%2F1%2Foriginal.20261215-153447?crop=focalpoint&fit=crop&w=267&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ef879fb6da69fb0ad592c332046ab111",
       "is_free": false,
       "source": "eventbrite.com"
-    },
-    {
-      "id": "org_b9716ecf5c0c",
-      "name": "Tuesday Bingo",
-      "start": "2026-12-29",
-      "end": "",
-      "venue": "Mississippi Valley Fairgrounds",
-      "address": "",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "Festivals & Events",
-      "description": "",
-      "url": "https://mvfair.com/event/tuesday-bingo-113/",
-      "image": "",
-      "is_free": false,
-      "source": "mvfair.com"
     },
     {
       "id": "vqc_e9e9a58cf90c",
@@ -219,22 +203,6 @@
       "source": "visitquadcities.com"
     },
     {
-      "id": "org_3e4436bb8dcf",
-      "name": "Playdough Palooza",
-      "start": "2026-12-29T10:30:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Classes & Lectures",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/17534022",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
-    },
-    {
       "id": "vqc_eec70bc8fabb",
       "name": "Tinys Eat Free Tuesdays",
       "start": "2026-12-29T11:00:00",
@@ -297,38 +265,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_8501d3436655",
-      "name": "Teen Retro Movie Night",
-      "start": "2026-12-29T17:30:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Theatre, Dance & Film",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/17526567",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
-    },
-    {
-      "id": "org_2173dba82b57",
-      "name": "Tween Digital Art Class",
-      "start": "2026-12-29T17:30:00",
-      "end": "",
-      "venue": "East Moline Public Library",
-      "address": "745 16th Avenue",
-      "city": "East Moline",
-      "state": "IL",
-      "category": "Family-Friendly",
-      "description": "",
-      "url": "https://eastmoline.librarycalendar.com/event/tween-png-tentative-16549",
-      "image": "",
-      "is_free": false,
-      "source": "eastmolinelibrary.org"
     },
     {
       "id": "vqc_9ee9c1236193",
@@ -12246,6 +12182,54 @@
       "category": "Family-Friendly",
       "description": "",
       "url": "https://www.rockislandlibrary.org/event/cinema-southwest-30901",
+      "image": "",
+      "is_free": false,
+      "source": "rockislandlibrary.org"
+    },
+    {
+      "id": "org_6eed30dfadd6",
+      "name": "Preschool Story Time",
+      "start": "2027-03-30T10:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17593124",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_ee757b192a7d",
+      "name": "Memory Circle",
+      "start": "2027-03-30T10:30:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Classes & Lectures",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/18271738",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_2561b9d5c6e6",
+      "name": "Toddler Tales @ Watts-Midtown Branch",
+      "start": "2027-03-30T10:30:00",
+      "end": "",
+      "venue": "Rock Island Public Library (30/31 Branch)",
+      "address": "2715 30th Street",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://www.rockislandlibrary.org/event/toddler-tales-watts-midtown-branch-30693",
       "image": "",
       "is_free": false,
       "source": "rockislandlibrary.org"
