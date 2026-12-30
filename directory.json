@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T15:34:51.067228",
+  "generated": "2026-12-30T12:10:05.480743",
   "total": 422,
   "entities": [
     {
@@ -2157,7 +2157,7 @@
       "hours": "Monday: 10:00 AM – 5:00 PM | Tuesday: 10:00 AM – 5:00 PM | Wednesday: 10:00 AM – 5:00 PM | Thursday: 10:00 AM – 5:00 PM | Friday: 10:00 AM – 5:00 PM | Saturday: 10:00 AM – 2:00 PM | Sunday: Closed | By appointment: Also open by appointment outside these hours, especially weekends. Please email, call or text ahead, as the museum is staffed by volunteers.",
       "lat": "41.5214676",
       "lng": "-90.5747038",
-      "description": "The shrine to Davenport's jazz prodigy and the sound that defined an era.\n\nWalk into the Bix Beiderbecke Museum and you're stepping into the life of a cornet player who burned bright and brief — a Davenport kid who became a legend before he turned 28. The archive holds his instruments, recordings, photographs, and the kind of granular details that obsessive jazz fans live for: you can hear the particular ache in his tone, see the sheet music he marked up, understand why musicians still argue about whether anyone's ever played it better. It's a small, focused museum, but it doesn't feel cramped — it feels like a conversation with someone who knew exactly what he wanted to say.\n\nThe Bix Museum sits in Downtown Davenport, steps from the riverfront and the other cultural anchors that make this neighborhood worth an afternoon. Bix Beiderbecke is Davenport's most famous son, and this museum is where his story lives — not as a tourist attraction, but as a genuine archive tended by people who care deeply. If you're into jazz, American music history, or just the kind of hyper-local cultural institutions that reveal what a place actually values, this one belongs on your list.",
+      "description": "The Bix Beiderbecke Museum and Archives tells the story of Davenport's famous jazz cornetist.\n\nIts downtown exhibits include rare photos, letters, videos, recordings and the last piano Bix played in his New York apartment.",
       "rating": {
         "google": "4.6",
         "google_count": "13",
@@ -4597,7 +4597,7 @@
       "hours": "Monday: 11:00 AM – 9:00 PM | Tuesday: 11:00 AM – 10:00 PM | Wednesday: 11:00 AM – 10:00 PM | Thursday: 11:00 AM – 10:00 PM | Friday: 11:00 AM – 11:00 PM | Saturday: 11:00 AM – 11:00 PM | Sunday: 11:00 AM – 9:00 PM",
       "lat": "41.5597462",
       "lng": "-90.4829807",
-      "description": "Brewpub where the beer is taken seriously and the food actually matches.\n\nCrawford Brew Works does that rare thing — makes its own beer and doesn't treat the kitchen as an afterthought. The taproom hums with the kind of energy that happens when locals know the head brewer by name, and the kitchen turns out the kind of food that makes you linger over a second pour. Grab a seat at the bar to watch the taps, or claim a table and work through their rotating specials; either way, you're tasting something made steps away from where you're sitting.\n\nCrawford sits in Bettendorf's growing dining corridor, close enough to the river that a walk before or after feels natural. It's become one of those places the QC keeps coming back to — the kind of brewpub that actually earns its reputation rather than coasting on novelty. Once you've been, you'll understand why it shows up in conversation about where to take out-of-town guests.",
+      "description": "Crawford Brew Works is a microbrewery, taproom and kitchen on Devils Glen Road in Bettendorf, open since May 2018.\n\nIt pours flagship and seasonal beers, plus wine, cider, mixed drinks and soda. The kitchen is open daily, and there's a patio with a fire pit.",
       "rating": {
         "google": "4.6",
         "google_count": "269",
@@ -17643,7 +17643,7 @@
       "hours": "Monday: Closed | Tuesday: Closed | Wednesday: Closed | Thursday: 5:00 – 8:00 PM | Friday: Final Friday artist reception (monthly) | Saturday: Second Saturday 5:00 – 8:00 PM | Sunday: Closed | Third Thursday: Quickie Sessions 5:00 – 8:00 PM",
       "lat": "41.4975085",
       "lng": "-90.5458548",
-      "description": "A pottery studio where you can get your hands literally dirty on Thursday nights.\n\nThe ARTery opens its doors Thursday evenings, plus Second Saturdays and Final Friday artist receptions each month — limited hours that somehow make it feel like an invitation rather than a schedule. The space hums with the particular energy of people learning to throw clay: the soft thud of centering, the smell of wet earth, the quiet focus that comes when you're trying to keep a spinning wheel from wobbling. You walk out with clay under your fingernails and the muscle memory of something you just made.\n\nTucked in the KeyStone neighborhood on Rock Island's quieter side, The ARTery is the kind of place that reveals itself slowly — you won't stumble on it by accident, but once you know it exists, you'll wonder why more people aren't there. It's the real thing: a working studio for people who want to learn, not a tourist experience dressed up as art. That's exactly why it belongs in our guides.",
+      "description": "The ARTery is a pottery studio and gallery in Rock Island's KeyStone neighborhood.\n\nIt's open Thursday evenings and Second Saturdays, with Quickie Sessions on Third Thursdays and artist receptions on Final Fridays.",
       "rating": {
         "google": "4.6",
         "google_count": "26",
@@ -18529,7 +18529,7 @@
       "hours": "Monday: 3:00 PM – 12:00 AM | Tuesday: 3:00 PM – 12:00 AM | Wednesday: 3:00 PM – 12:00 AM | Thursday: 3:00 PM – 12:00 AM | Friday: 1:00 PM – 1:00 AM | Saturday: 10:30 AM – 1:00 AM | Sunday: 10:30 AM – 12:00 AM",
       "lat": "41.5210058",
       "lng": "-90.5699523",
-      "description": "A speakeasy-style bar hiding behind a vintage movie theater façade.\n\nThe Last Picture House doesn't announce itself—you walk past the old marquee and through heavy doors into a dim, moody space that feels pulled from another era. The bartenders know their classics, and the crowd is the kind that lingers over cocktails on Friday nights, not rushing through. There's an earnestness to the place that rewards staying longer than you planned.\n\nDowntown Davenport has quietly become a destination for nights out, and The Last Picture House sits at the heart of that shift—a bar that takes itself seriously without being pretentious. It's the kind of spot that shows up on our guides because it's genuinely good at what it does, and once you've found it, you'll keep coming back.",
+      "description": "The Last Picture House is a boutique cinema and cocktail lounge in downtown Davenport.\n\nIt opened in 2023, founded by Scott Beck and Bryan Woods, the Bettendorf natives who co-wrote \"A Quiet Place.\" A rooftop bar opens in the warmer months.",
       "rating": {
         "google": "4.8",
         "google_count": "288",
