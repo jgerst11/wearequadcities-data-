@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T07:00:55.233922+00:00",
+  "generated": "2026-12-31T13:39:18.003149+00:00",
   "total": 742,
   "feeds": [
     {
@@ -59,8 +59,8 @@
     },
     {
       "source": "crawfordbrewworks.com",
-      "events": 7,
-      "status": "ok"
+      "events": 0,
+      "status": "FAILED ValueError: event list not found on the page"
     },
     {
       "source": "jenniesboxcar.com",
@@ -86,7 +86,7 @@
       "category": "",
       "description": "Join us this New Years Eve at 9:30pm for a HILARIOUS comedy showcase to bring in the new year!",
       "url": "https://www.eventbrite.com/e/nye-comedy-at-front-steet-brewery-taproom-tickets-2004467201358",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197401350%2F2715140741111%2F1%2Foriginal.20261106-025803?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.479&fp-y=0.339&s=8f4cf9eac743406d5fafe01ff363b6a9",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197401350%2F2715140741111%2F1%2Foriginal.20261106-025803?crop=focalpoint&fit=crop&w=267&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.479&fp-y=0.339&s=d5b9d15cc0a529438758e0b67d84fdda",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -534,7 +534,7 @@
       "category": "",
       "description": "4-Day Davenport PMP Training | PMP Exam Prep | 35 Contact Hours | PMBOK 8th Edition | Complimentary 365-Day E-Learning",
       "url": "https://www.eventbrite.com/e/pmp-certification-training-in-davenport-ia-pmp-exam-prep-tickets-2003531872765",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195970074%2F2966728573831%2F1%2Foriginal.20261016-195118?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=1.0&fp-y=0.505&s=859c5290c71ea6d089fe3e0c50fc5380",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195970074%2F2966728573831%2F1%2Foriginal.20261016-195118?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=1.0&fp-y=0.505&s=f9db34bead5be85561f6b65e71032af9",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -2358,7 +2358,7 @@
       "category": "",
       "description": "A free, peer-led support group for people living with Functional Neurological Disorder (FND) — and the people who love them.",
       "url": "https://www.eventbrite.com/e/quad-cities-fnd-support-group-monthly-meeting-tickets-2005930818075",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=7d6626d8415ed7c5efb49421c6d3af97",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=dc257c290352afca1bb76170308c9ad7",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -8838,7 +8838,7 @@
       "category": "",
       "description": "Family-friendly reptile & exotic pet expo in Davenport, IA! Shop breeders, feeders & supplies at The Golden Leaf Banquet and Convention.",
       "url": "https://www.eventbrite.com/e/show-me-reptile-show-davenport-ia-feb-21-2027-tickets-2007779823500",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200330640%2F2964610057301%2F1%2Foriginal.20261223-210755?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=299573e497344877ef728d4293607256",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200330640%2F2964610057301%2F1%2Foriginal.20261223-210755?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c623e6441ac67cfbcf23ab66c36b2092",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -11238,7 +11238,7 @@
       "category": "",
       "description": "Meet local wedding vendors and plan your day at the Forever in Love Davenport Bridal Show. Sunday, March 21, 2027, 11 AM to 2 PM.",
       "url": "https://www.eventbrite.com/e/forever-in-love-davenport-bridal-show-tickets-2005969876901",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f24e98c28e3b07169b227a1f4f5d73ee",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&w=267&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5273d9902b343f481f9bc212b877db7a",
       "is_free": false,
       "source": "eventbrite.com"
     },
