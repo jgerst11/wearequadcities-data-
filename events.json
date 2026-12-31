@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T23:04:34.440382+00:00",
-  "total": 752,
+  "generated": "2026-12-31T04:14:22.449277+00:00",
+  "total": 756,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -29,7 +29,7 @@
     },
     {
       "source": "bettendorflibrary.com",
-      "events": 164,
+      "events": 165,
       "status": "ok"
     },
     {
@@ -39,17 +39,17 @@
     },
     {
       "source": "molinelibrary.org",
-      "events": 104,
+      "events": 105,
       "status": "ok"
     },
     {
       "source": "eastmolinelibrary.org",
-      "events": 113,
+      "events": 115,
       "status": "ok"
     },
     {
       "source": "rockislandlibrary.org",
-      "events": 131,
+      "events": 132,
       "status": "ok"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "source": "jenniesboxcar.com",
-      "events": 3,
+      "events": 2,
       "status": "ok"
     },
     {
@@ -233,38 +233,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "org_c83ddf7b61df",
-      "name": "New Years Eve , Eve Trivia",
-      "start": "2026-12-30T18:00:00",
-      "end": "",
-      "venue": "Jennie's Boxcar",
-      "address": "545 12th Avenue",
-      "city": "East Moline",
-      "state": "IL",
-      "category": "Live Music",
-      "description": "",
-      "url": "https://jenniesboxcar.com/east-moline-jennies-boxcar-events",
-      "image": "",
-      "is_free": false,
-      "source": "jenniesboxcar.com"
-    },
-    {
-      "id": "org_9615f59c7463",
-      "name": "Family Fort Building and Story Time",
-      "start": "2026-12-30T18:30:00",
-      "end": "",
-      "venue": "Bettendorf Public Library",
-      "address": "2950 Learning Campus Dr",
-      "city": "Bettendorf",
-      "state": "IA",
-      "category": "Family-Friendly",
-      "description": "",
-      "url": "https://bettendorflibrary.libnet.info/event/17511814",
-      "image": "",
-      "is_free": false,
-      "source": "bettendorflibrary.com"
     },
     {
       "id": "vqc_144bb346f056",
@@ -12105,6 +12073,102 @@
       "image": "",
       "is_free": false,
       "source": "rockislandlibrary.org"
+    },
+    {
+      "id": "org_e1079f1e3daa",
+      "name": "Preschool Story Time",
+      "start": "2027-03-31T10:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17593125",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_b9bcdf81e96d",
+      "name": "Toddler Tales @ Southwest Branch",
+      "start": "2027-03-31T11:00:00",
+      "end": "",
+      "venue": "Rock Island Public Library (30/31 Branch)",
+      "address": "2715 30th Street",
+      "city": "Rock Island",
+      "state": "IL",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://www.rockislandlibrary.org/event/toddler-tales-southwest-branch-30733",
+      "image": "",
+      "is_free": false,
+      "source": "rockislandlibrary.org"
+    },
+    {
+      "id": "org_6735484b28f4",
+      "name": "Mahjong Club",
+      "start": "2027-03-31T12:30:00",
+      "end": "",
+      "venue": "East Moline Public Library",
+      "address": "745 16th Avenue",
+      "city": "East Moline",
+      "state": "IL",
+      "category": "Classes & Lectures",
+      "description": "",
+      "url": "https://eastmoline.librarycalendar.com/event/mahjong-club-16907",
+      "image": "",
+      "is_free": false,
+      "source": "eastmolinelibrary.org"
+    },
+    {
+      "id": "org_3ae1d7c347a4",
+      "name": "Plug & Play",
+      "start": "2027-03-31T15:00:00",
+      "end": "",
+      "venue": "Moline Public Library",
+      "address": "3210 41st Street",
+      "city": "Moline",
+      "state": "IL",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://molinelibrary.librarymarket.com/event/plug-play-35430",
+      "image": "",
+      "is_free": false,
+      "source": "molinelibrary.org"
+    },
+    {
+      "id": "org_3168866b116f",
+      "name": "After School Kids Lab",
+      "start": "2027-03-31T15:30:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/17984729",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
+      "id": "org_a2ba2d118dc7",
+      "name": "Teen Cafe",
+      "start": "2027-03-31T16:00:00",
+      "end": "",
+      "venue": "East Moline Public Library",
+      "address": "745 16th Avenue",
+      "city": "East Moline",
+      "state": "IL",
+      "category": "Family-Friendly",
+      "description": "",
+      "url": "https://eastmoline.librarycalendar.com/event/teen-cafe-17374",
+      "image": "",
+      "is_free": false,
+      "source": "eastmolinelibrary.org"
     }
   ]
 }
