@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T13:39:18.003149+00:00",
-  "total": 742,
+  "generated": "2026-12-31T22:57:09.315131+00:00",
+  "total": 744,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -29,7 +29,7 @@
     },
     {
       "source": "bettendorflibrary.com",
-      "events": 165,
+      "events": 166,
       "status": "ok"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "source": "blackboxtheatre.littleboxoffice.com",
-      "events": 0,
+      "events": 2,
       "status": "ok"
     }
   ],
@@ -86,7 +86,7 @@
       "category": "",
       "description": "Join us this New Years Eve at 9:30pm for a HILARIOUS comedy showcase to bring in the new year!",
       "url": "https://www.eventbrite.com/e/nye-comedy-at-front-steet-brewery-taproom-tickets-2004467201358",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197401350%2F2715140741111%2F1%2Foriginal.20261106-025803?crop=focalpoint&fit=crop&w=267&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.479&fp-y=0.339&s=d5b9d15cc0a529438758e0b67d84fdda",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197401350%2F2715140741111%2F1%2Foriginal.20261106-025803?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.479&fp-y=0.339&s=8f4cf9eac743406d5fafe01ff363b6a9",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -534,7 +534,7 @@
       "category": "",
       "description": "4-Day Davenport PMP Training | PMP Exam Prep | 35 Contact Hours | PMBOK 8th Edition | Complimentary 365-Day E-Learning",
       "url": "https://www.eventbrite.com/e/pmp-certification-training-in-davenport-ia-pmp-exam-prep-tickets-2003531872765",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195970074%2F2966728573831%2F1%2Foriginal.20261016-195118?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=1.0&fp-y=0.505&s=f9db34bead5be85561f6b65e71032af9",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195970074%2F2966728573831%2F1%2Foriginal.20261016-195118?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=1.0&fp-y=0.505&s=859c5290c71ea6d089fe3e0c50fc5380",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -1926,7 +1926,7 @@
       "category": "",
       "description": "“Tribute” takes its title from two appealing cello pieces by Casarrubios and Golijov.  Music of Beethoven and Schumann complete the program.",
       "url": "https://www.eventbrite.com/e/chamber-music-quad-cities-presents-tribute-tickets-2005605758814",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198881371%2F239215152002%2F1%2Foriginal.20261129-233131?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=0.082&s=3c9c243f6dd759c456a3177452abc979",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198881371%2F239215152002%2F1%2Foriginal.20261129-233131?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=0.082&s=09aef623e00642d37c6b61cdc27111bf",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -2358,7 +2358,7 @@
       "category": "",
       "description": "A free, peer-led support group for people living with Functional Neurological Disorder (FND) — and the people who love them.",
       "url": "https://www.eventbrite.com/e/quad-cities-fnd-support-group-monthly-meeting-tickets-2005930818075",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=dc257c290352afca1bb76170308c9ad7",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165371%2F3022927588323%2F1%2Foriginal.20261203-221644?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.457&fp-y=0.958&s=7d6626d8415ed7c5efb49421c6d3af97",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -3641,22 +3641,6 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
-    },
-    {
-      "id": "eb_045c291f7efa",
-      "name": "Paint Nite • Great River Brewery • Davenport",
-      "start": "2027-01-20",
-      "end": "2027-01-20",
-      "venue": "Great River Brewery",
-      "address": "332 E 2nd",
-      "city": "Davenport",
-      "state": "IA",
-      "category": "",
-      "description": "Paint & sip in Davenport: create Bear Among the Fall Forest at Great River Brewery. All supplies included, no experience needed. 21+.",
-      "url": "https://www.eventbrite.com/e/paint-nite-great-river-brewery-davenport-tickets-1996822506871",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200380882%2F308992333961%2F1%2Foriginal.20261225-125145?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=d8c284d6997a7526f6706b40cd0ca9bc",
-      "is_free": false,
-      "source": "eventbrite.com"
     },
     {
       "id": "vqc_e686354089d1",
@@ -6806,7 +6790,7 @@
       "category": "",
       "description": "Taste 8+ varieties of Ukrainian borsch! Enjoy Motanka doll making, a pysanka display, volunteer stories, and authentic souvenirs.",
       "url": "https://www.eventbrite.com/e/taste-of-ukraine-the-annual-quad-cities-borsch-festival-2027-tickets-2006054920268",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199322870%2F1630578988953%2F1%2Foriginal.20261207-101341?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=63bfd885ffc5bff8bfbfed8074a3a92e",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199322870%2F1630578988953%2F1%2Foriginal.20261207-101341?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=93b75b008b92f07dc27eadfa025392d7",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -7979,6 +7963,22 @@
       "source": "bettendorflibrary.com"
     },
     {
+      "id": "org_f9218e77952c",
+      "name": "Iowa Sons of Union Veterans of the Civil War",
+      "start": "2027-02-13T14:00:00",
+      "end": "",
+      "venue": "Bettendorf Public Library",
+      "address": "2950 Learning Campus Dr",
+      "city": "Bettendorf",
+      "state": "IA",
+      "category": "Classes & Lectures",
+      "description": "",
+      "url": "https://bettendorflibrary.libnet.info/event/18335234",
+      "image": "",
+      "is_free": false,
+      "source": "bettendorflibrary.com"
+    },
+    {
       "id": "vqc_2dfbdde34168",
       "name": "TAIZE Prayer Retreat in Illinois with Silence Lent 2027",
       "start": "2027-02-13T15:30:00",
@@ -8827,6 +8827,22 @@
       "source": "molinelibrary.org"
     },
     {
+      "id": "org_704c30ac7f1d",
+      "name": "GIT Improv",
+      "start": "2027-02-20T19:30:00",
+      "end": "",
+      "venue": "The Black Box Theatre",
+      "address": "1623 5th Avenue",
+      "city": "Moline",
+      "state": "IL",
+      "category": "Theatre, Dance & Film",
+      "description": "",
+      "url": "https://blackboxtheatre.littleboxoffice.com/events/192017",
+      "image": "",
+      "is_free": false,
+      "source": "blackboxtheatre.littleboxoffice.com"
+    },
+    {
       "id": "eb_7cb21a98ad58",
       "name": "Show Me Reptile Show - Davenport, IA (Feb 21, 2027)",
       "start": "2027-02-21",
@@ -8838,7 +8854,7 @@
       "category": "",
       "description": "Family-friendly reptile & exotic pet expo in Davenport, IA! Shop breeders, feeders & supplies at The Golden Leaf Banquet and Convention.",
       "url": "https://www.eventbrite.com/e/show-me-reptile-show-davenport-ia-feb-21-2027-tickets-2007779823500",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200330640%2F2964610057301%2F1%2Foriginal.20261223-210755?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c623e6441ac67cfbcf23ab66c36b2092",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200330640%2F2964610057301%2F1%2Foriginal.20261223-210755?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=299573e497344877ef728d4293607256",
       "is_free": false,
       "source": "eventbrite.com"
     },
@@ -11227,6 +11243,22 @@
       "source": "qcso.org"
     },
     {
+      "id": "org_77c1400b891e",
+      "name": "GIT Improv",
+      "start": "2027-03-20T19:30:00",
+      "end": "",
+      "venue": "The Black Box Theatre",
+      "address": "1623 5th Avenue",
+      "city": "Moline",
+      "state": "IL",
+      "category": "Theatre, Dance & Film",
+      "description": "",
+      "url": "https://blackboxtheatre.littleboxoffice.com/events/192020",
+      "image": "",
+      "is_free": false,
+      "source": "blackboxtheatre.littleboxoffice.com"
+    },
+    {
       "id": "eb_50be4f0ead98",
       "name": "Forever in Love: Davenport Bridal Show",
       "start": "2027-03-21",
@@ -11238,7 +11270,7 @@
       "category": "",
       "description": "Meet local wedding vendors and plan your day at the Forever in Love Davenport Bridal Show. Sunday, March 21, 2027, 11 AM to 2 PM.",
       "url": "https://www.eventbrite.com/e/forever-in-love-davenport-bridal-show-tickets-2005969876901",
-      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&w=267&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5273d9902b343f481f9bc212b877db7a",
+      "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199198870%2F2796803365831%2F1%2Foriginal.20261204-141109?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f24e98c28e3b07169b227a1f4f5d73ee",
       "is_free": false,
       "source": "eventbrite.com"
     },
