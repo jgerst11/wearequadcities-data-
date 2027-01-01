@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T14:08:12.241527+00:00",
-  "total": 720,
+  "generated": "2027-01-01T22:59:33.629928+00:00",
+  "total": 721,
   "feeds": [
     {
       "source": "commonchordqc.org",
@@ -64,7 +64,7 @@
     },
     {
       "source": "jenniesboxcar.com",
-      "events": 1,
+      "events": 2,
       "status": "ok"
     },
     {
@@ -1465,6 +1465,22 @@
       "image": "",
       "is_free": false,
       "source": "visitquadcities.com"
+    },
+    {
+      "id": "org_444229ef8391",
+      "name": "Free Concert at the Rustbelt",
+      "start": "2027-01-09T18:00:00",
+      "end": "",
+      "venue": "Jennie's Boxcar",
+      "address": "545 12th Avenue",
+      "city": "East Moline",
+      "state": "IL",
+      "category": "Live Music",
+      "description": "",
+      "url": "https://jenniesboxcar.com/east-moline-jennies-boxcar-events",
+      "image": "",
+      "is_free": false,
+      "source": "jenniesboxcar.com"
     },
     {
       "id": "org_09cd28dd5d59",
